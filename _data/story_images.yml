@@ -95,3 +95,27 @@
   width: 1440
   height: 810
   alt: "A light teal moth spreads its patterned forewings above darker, tapering hindwings on a blue-black field."
+"/images/editorial/give-an-audio-reactive-ring-room-to-breathe.jpg":
+  base: /images/story-covers/give-an-audio-reactive-ring-room-to-breathe
+  widths: [480, 960]
+  width: 1440
+  height: 900
+  alt: "Three square canvases show an amber ring at radii of 0.12, 0.22 and 0.32. Four connected nodes apply RMS analysis, range mapping, clamping and asymmetric lag."
+"/images/editorial/what-the-transparent-edge-is-hiding.jpg":
+  base: /images/story-covers/what-the-transparent-edge-is-hiding
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "The same translucent ribbon appears over dark blue, pale cream and violet backgrounds. Its soft edge blends into each colour."
+"/images/editorial/give-video-feedback-an-ending.jpg":
+  base: /images/story-covers/give-video-feedback-an-ending
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Amber rectangular edges and a turquoise corner recur at smaller scales, twisting into a spiral around a dark centre."
+"/images/editorial/mary-ellen-butes-repertoire-of-light.jpg":
+  base: /images/story-covers/mary-ellen-butes-repertoire-of-light
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Three luminous Lissajous curves in amber, teal and violet share a 3:2 frequency ratio at different phase offsets."
