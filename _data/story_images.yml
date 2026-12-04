@@ -47,3 +47,27 @@
   width: 445
   height: 250
   alt: Purple Mapping Festival poster announcing its May 18–28, 2023 program in Geneva.
+"/images/how-steina-played-video-with-a-violin.jpg":
+  base: /images/story-covers/how-steina-played-video-with-a-violin
+  widths: [480, 960]
+  width: 1440
+  height: 1122
+  alt: Steina Vasulka speaking into a microphone at the University at Buffalo in 2009.
+"/images/a-paper-mountain-on-the-dance-floor.jpg":
+  base: /images/story-covers/a-paper-mountain-on-the-dance-floor
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: A white paper accordion taped to black card, with seven ridges lit from one side and blue shadows across their opposite faces.
+"/images/when-the-bass-comes-back-open-the-frame.jpg":
+  base: /images/story-covers/when-the-bass-comes-back-open-the-frame
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: Three views progress from the curved red rim of a seat to rows of empty stadium seats beside a concrete aisle.
+"/images/a-vj-loop-for-a-ribbon-and-two-towers.jpg":
+  base: /images/story-covers/a-vj-loop-for-a-ribbon-and-two-towers
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: An amber dot crosses a blue LED ribbon above two portrait towers. Arrows trace its route up the left tower, across the ribbon and down the right tower.
