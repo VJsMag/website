@@ -23,7 +23,11 @@ layout: default
         {% endif %}
   
         {% if page.description %}
-        <div class="post__description">{{ page.description }}</div>
+        <p class="post__description">{{ page.description | escape }}</p>
+        {% endif %}
+        {% assign writer = site.authors | where: 'username', page.author | first %}
+        {% if writer %}
+          <p class="post__byline">By <a href="{{ writer.url | relative_url }}">{{ writer.name | escape }}</a></p>
         {% endif %}
       </div>
 
@@ -35,21 +39,13 @@ layout: default
 <div class="container">
 
   <div class="row">
-    <div class="sidebar-left col col-3 col-w-4 col-d-12">
-      <aside class="sidebar">
-        {% include sidebar-widgets/widget-post-author.html %}
-        {% include sidebar-widgets/widget-featured-posts.html %}
-        {% include sidebar-widgets/widget-tags.html %}
-      </aside>
-    </div>
-
     <div class="col col-9 col-w-8 col-d-12">
       <article class="post">
     
         {% if page.video_embed %}
         <div class="post-video">
           <div class="post-video__wrap">
-            <iframe src="{{ page.video_embed }}" loading="lazy" width="640" height="360" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+            <iframe src="{{ page.video_embed | escape }}" title="{{ page.title | escape }} video" loading="lazy" width="640" height="360" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
           </div>
         </div>
 
@@ -57,7 +53,7 @@ layout: default
 
         {%if page.image %}
         <div class="post-image">
-          <img class="lazy" data-src="{{site.baseurl}}{{page.image}}" alt="{{page.title}}">
+          {% include story-image.html src=page.image image_alt=page.image_alt describe=true sizes="(max-width: 1024px) 100vw, 960px" priority=true %}
         </div>
         {%endif %}
 
@@ -70,6 +66,14 @@ layout: default
         {% include share-buttons.html %}
 
       </article>
+    </div>
+
+    <div class="sidebar-left col col-3 col-w-4 col-d-12">
+      <aside class="sidebar" aria-label="Writer and related topics">
+        {% include sidebar-widgets/widget-post-author.html %}
+        {% include sidebar-widgets/widget-featured-posts.html %}
+        {% include sidebar-widgets/widget-tags.html %}
+      </aside>
     </div>
 
   </div>

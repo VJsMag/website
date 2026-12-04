@@ -9,7 +9,7 @@ layout: default
     {% assign post_count = site.posts | where: 'author', page.username %}
 
     <div class="author__content">
-      <div class="author__image"><img class="lazy" data-src="{{ page.image }}" alt="{{ page.name }}"></div>
+      <div class="author__image"><img src="{{ page.image | relative_url | escape }}" alt="{{ page.name | escape }}" loading="lazy"></div>
       <h1 class="author__name">{{ page.name }}</h1>
 
       <div class="author__info">
@@ -38,15 +38,20 @@ layout: default
 
   {% if post_count.size >= 1 %}
   <div class="container">
-    <h2 class="author__posts__count">{{ post_count.size }}{% if post_count.size < 2 %}Post{% else %} Posts{% endif %}</h2>
+    <h2 class="author__posts__count">{{ post_count.size }} {% if post_count.size == 1 %}article{% else %}articles{% endif %}</h2>
     <div class="row animate">
       {% for post in post_count %}
       <div class="col col-4 col-d-6 col-t-12">
-        {% include article.html %}
+        {% include article.html heading="h3" %}
       </div>
       {% endfor %}
     </div>
   </div>
+  {% else %}
+    <div class="container">
+      <p>No articles by {{ page.name | escape }} have been published yet.</p>
+      <div class="archive-links"><a href="{{ '/latest/' | relative_url }}">Browse magazine articles</a></div>
+    </div>
   {% endif %}
 
 </section>

@@ -1,18 +1,11 @@
-{% assign postCount = site.posts | size %}
-{% assign postsCovered = site.paginate | plus:offset %}
-{% if postsCovered < postCount %}
-<!-- begin pagination -->
-<div class="container animate">
-  <div class="pagination">
-    <button class="load-more-posts button button--big">Load more posts</button>
-  </div>
-</div>
-<!-- end pagination -->
+{% if paginator.total_pages > 1 %}
+  <nav class="pagination" aria-label="Article archive pages">
+    {% if paginator.previous_page %}
+      <a rel="prev" href="{{ paginator.previous_page_path | relative_url }}">Newer articles</a>
+    {% endif %}
+    <span>Page {{ paginator.page }} of {{ paginator.total_pages }}</span>
+    {% if paginator.next_page %}
+      <a rel="next" href="{{ paginator.next_page_path | relative_url }}">Older articles</a>
+    {% endif %}
+  </nav>
 {% endif %}
-
-<script>
-  var base_url = "",
-    pagination_next_url = base_url + '/latest/page2',
-    pagination_next_page_number = '{{ paginator.next_page }}',
-    pagination_available_pages_number = '{{ paginator.total_pages }}';
-</script>

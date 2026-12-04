@@ -1,20 +1,25 @@
-<!-- begin search -->
-<div class="search">
-  <div class="container">
-    <div class="row">
-      <div class="col col-12">
-        <div class="search__box">
-          <div class="search__group">
-            <i class="search-input-icon ion ion-ios-search"></i>
-            <i class="icon__search__close ion ion-md-close"></i>
-            <label for="js-search-input" class="screen-reader-text">Search for Blog</label>
-            <input type="text" id="js-search-input" class="search__text" autocomplete="off" placeholder="Type to search...">
-          </div>
-          <div class="search-results-list" id="js-results-container"></div>
-        </div>
-      </div>
-    </div>
+<dialog class="search" id="article-search" aria-labelledby="search-label" data-index="{{ '/search.json' | relative_url }}">
+  <div class="search__group">
+    <label for="js-search-input" id="search-label">Search articles</label>
+    <form method="dialog">
+      <button class="search__close" aria-label="Close search">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 5 14 14M19 5 5 19"/></svg>
+      </button>
+    </form>
+    <input type="search" id="js-search-input" class="search__text" autocomplete="off" placeholder="Title, topic or writer" autofocus>
   </div>
-  <div class="search__overlay"></div>
-</div>
-<!-- end search -->
+  <p class="search__status" role="status" aria-atomic="true"></p>
+  <ul class="search-results-list list-reset" role="list" id="js-results-container"></ul>
+  <a class="search__browse" href="{{ '/latest/' | relative_url }}">Browse all articles</a>
+  <template id="search-result">
+    <li>
+      <a class="search-results__link">
+        <picture>
+          <source type="image/webp">
+          <img class="search-results__image" alt="" width="64" height="48" loading="lazy">
+        </picture>
+        <span><span class="search-results-title"></span><time class="search-results-date"></time></span>
+      </a>
+    </li>
+  </template>
+</dialog>

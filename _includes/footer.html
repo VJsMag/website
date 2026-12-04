@@ -9,8 +9,8 @@
           {% if site.data.settings.social %}
           <div class="vjsmag-footer__social">
             {% for social in site.data.settings.social %}
-            <a href="{{ social.link }}" target="_blank" rel="noopener" title="{{ social.icon | capitalize }}">
-              <i class="ion ion-logo-{{ social.icon }}"></i>
+            <a href="{% if social.icon == 'rss' %}{{ '/feed.xml' | relative_url }}{% else %}{{ social.link | escape }}{% endif %}">
+              {% if social.icon == 'rss' %}RSS{% else %}{{ social.icon | capitalize }}{% endif %}
             </a>
             {% endfor %}
           </div>
@@ -19,33 +19,35 @@
 
         <div class="vjsmag-footer__col">
           <div class="vjsmag-footer__heading">Magazine</div>
-          <a href="/">Home</a>
-          <a href="/latest/">Latest</a>
-          <a href="/authors/">Authors</a>
-          <a href="/videos/">Videos</a>
-          <a href="/submit/">Submit</a>
+          <a href="{{ '/' | relative_url }}">Home</a>
+          <a href="{{ '/latest/' | relative_url }}">Latest</a>
+          <a href="{{ '/authors/' | relative_url }}">Authors</a>
+          <a href="{{ '/videos/' | relative_url }}">Videos</a>
+          <a href="{{ '/submit/' | relative_url }}">Submit news</a>
         </div>
 
         <div class="vjsmag-footer__col">
           <div class="vjsmag-footer__heading">Discover</div>
           {% for item in site.data.settings.tags_section.tags %}
-          <a href="/tags/?tag={{ item.tag | downcase | url_encode }}">{{ item.tag | capitalize }}</a>
+          {% if site.tags[item.tag].size > 0 %}<a href="{{ '/tags/' | relative_url }}?tag={{ item.tag | url_encode }}">{{ item.tag | capitalize | escape }}</a>{% endif %}
           {% endfor %}
+          <a href="{{ '/tags/' | relative_url }}">All topics</a>
         </div>
 
         <div class="vjsmag-footer__col">
           <div class="vjsmag-footer__heading">Network</div>
-          <a href="https://vjstv.com" target="_blank" rel="noopener">VJs TV <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:0.7em; height:0.7em; display:inline-block; vertical-align:middle; margin-left:3px;"><path d="M7 17L17 7M17 7H9M17 7v8"/></svg></a>
-          <a href="/about/">About</a>
-          <a href="/partners/">Partners</a>
-          <a href="/contact/">Contact</a>
+          <a href="https://vjstv.com" >VJs TV <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:0.7em; height:0.7em; display:inline-block; vertical-align:middle; margin-left:3px;"><path d="M7 17L17 7M17 7H9M17 7v8"/></svg></a>
+          <a href="{{ '/about/' | relative_url }}">About</a>
+          <a href="{{ '/partners/' | relative_url }}">Partners</a>
+          <a href="{{ '/contact/' | relative_url }}">Contact</a>
         </div>
 
       </div>
     </div>
   </div>
 
-  {% if site.data.settings.mailchimp_settings.enable == true %}
+  {% assign mail = site.data.settings.mailchimp_settings %}
+  {% if mail.enable and mail.mailchimp_identifier != empty %}
   <div class="vjsmag-footer__newsletter">
     <div class="container">
       <div class="vjsmag-footer__newsletter-inner">
@@ -53,21 +55,26 @@
           <span class="vjsmag-footer__newsletter-title">{{ site.data.settings.mailchimp_settings.mailchimp_title }}</span>
           <span class="vjsmag-footer__newsletter-sub">{{ site.data.settings.mailchimp_settings.mailchimp_description }}</span>
         </div>
-        <form class="vjsmag-footer__newsletter-form" action="https://vjsmag.us22.list-manage.com/subscribe?u=04b35b1905693c4daca7b592a&id=89e5d17e3e" method="POST" target="_blank" novalidate>
-          <input type="email" name="EMAIL" placeholder="{{ site.data.settings.mailchimp_settings.mailchimp_input_text }}" required>
+        <form class="vjsmag-footer__newsletter-form" action="{{ mail.mailchimp_identifier | escape }}" method="post">
+          <label class="screen-reader-text" for="newsletter-email">Email address</label>
+          <input id="newsletter-email" type="email" name="EMAIL" autocomplete="email" placeholder="{{ site.data.settings.mailchimp_settings.mailchimp_input_text }}" required>
           <button type="submit">{{ site.data.settings.mailchimp_settings.mailchimp_button_text }}</button>
         </form>
       </div>
     </div>
   </div>
+  {% else %}
+  <div class="vjsmag-footer__newsletter"><div class="container"><a class="vjsmag-footer__feed" href="{{ '/feed.xml' | relative_url }}">Follow new articles via RSS</a></div></div>
   {% endif %}
 
   <div class="vjsmag-footer__bar">
     <div class="container">
       <div class="vjsmag-footer__bar-inner">
-        <span class="vjsmag-footer__copyright">{{ site.time | date: '%Y' }} &copy; <a href="/">{{ site.data.settings.title }}</a>. All Rights Reserved.</span>
+        <span class="vjsmag-footer__copyright">{{ site.time | date: '%Y' }} &copy; <a href="{{ '/' | relative_url }}">{{ site.data.settings.title }}</a>. All Rights Reserved.</span>
         <div class="vjsmag-footer__bar-right">
-          <div class="top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px; height:14px;"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div>
+          <a href="{{ '/privacy-policy/' | relative_url }}">Privacy</a>
+          <a href="{{ '/terms-conditions/' | relative_url }}">Terms</a>
+          <a href="#page-top">Back to top ↑</a>
         </div>
       </div>
     </div>

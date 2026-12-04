@@ -1,0 +1,26 @@
+{% if include.kind == 'tip' %}
+  {% assign form_action = 'https://formspree.io/f/mblrjddz' %}
+  {% assign message_label = 'Story link and details' %}
+  {% assign send_label = 'Send news tip' %}
+{% else %}
+  {% assign form_action = 'https://formspree.io/f/xqazkezo' %}
+  {% assign message_label = 'Message' %}
+  {% assign send_label = 'Send message' %}
+{% endif %}
+<form class="form" action="{{ form_action }}" method="post">
+  <p class="form__help">All fields are required.</p>
+  <div class="form__group">
+    <label class="form__label" for="form-name">Your name</label>
+    <input class="form__input" id="form-name" type="text" name="name" autocomplete="name" required>
+  </div>
+  <div class="form__group">
+    <label class="form__label" for="form-email">Email address</label>
+    <input class="form__input" id="form-email" type="email" name="_replyto" autocomplete="email" required>
+  </div>
+  <div class="form__group">
+    <label class="form__label" for="form-text">{{ message_label }}</label>
+    {% if include.kind == 'tip' %}<p class="form__help" id="tip-help">Include a link and tell us who is involved, what is happening, and when.</p>{% endif %}
+    <textarea class="form__input" id="form-text" name="text" rows="5"{% if include.kind == 'tip' %} aria-describedby="tip-help"{% endif %} required></textarea>
+  </div>
+  <button class="button button--big" type="submit">{{ send_label }}</button>
+</form>

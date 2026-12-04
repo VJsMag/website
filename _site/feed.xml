@@ -3,10 +3,10 @@
     <channel>
         <title>VJs Mag</title>
         <description>The press and media platform for live visual performances, VJ culture, and audiovisual art</description>
-        <link>http://0.0.0.0:5000/</link>
-        <atom:link href="http://0.0.0.0:5000/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 21 Mar 2026 10:07:29 +0000</pubDate>
-        <lastBuildDate>Sat, 21 Mar 2026 10:07:29 +0000</lastBuildDate>
+        <link>https://vjsmag.com/</link>
+        <atom:link href="https://vjsmag.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <pubDate>Fri, 04 Dec 2026 15:59:19 +0200</pubDate>
+        <lastBuildDate>Fri, 04 Dec 2026 15:59:19 +0200</lastBuildDate>
         <generator>Jekyll v4.4.1</generator>
         
             <item>
@@ -71,9 +71,9 @@
   &lt;li&gt;&lt;a href=&quot;https://lowtechlab.org/en/tools/calendar/event-rec7aZZhye4nyPH7v&quot;&gt;Low Tech Lab - Mapping Festival&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-                <pubDate>Sun, 07 May 2023 12:01:35 +0000</pubDate>
-                <link>http://0.0.0.0:5000/latest/mapping-festival-2023</link>
-                <guid isPermaLink="true">http://0.0.0.0:5000/latest/mapping-festival-2023</guid>
+                <pubDate>Sun, 07 May 2023 15:01:35 +0300</pubDate>
+                <link>https://vjsmag.com/latest/mapping-festival-2023</link>
+                <guid isPermaLink="true">https://vjsmag.com/latest/mapping-festival-2023</guid>
                 
                 <category>news</category>
                 
@@ -101,17 +101,17 @@
 
 &lt;div class=&quot;gallery-box&quot;&gt;
   &lt;div class=&quot;gallery&quot;&gt;
-    &lt;img src=&quot;/images/vjbooking-event-recruitment-2.png&quot; loading=&quot;lazy&quot; /&gt;
-    &lt;img src=&quot;/images/vjbooking-event-recruitment-3.png&quot; loading=&quot;lazy&quot; /&gt;
-    &lt;img src=&quot;/images/vjbooking-event-recruitment-4.png&quot; loading=&quot;lazy&quot; /&gt;
-    &lt;img src=&quot;/images/vjbooking-event-recruitment-5.png&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;img src=&quot;/images/vjbooking-event-recruitment-2.png&quot; alt=&quot;Colorful abstract visuals surround a room on wall screens and the ceiling&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;img src=&quot;/images/vjbooking-event-recruitment-3.png&quot; alt=&quot;Colored patterns projected along the walls of a vaulted hall&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;img src=&quot;/images/vjbooking-event-recruitment-4.png&quot; alt=&quot;Multicolored geometric projections across angular stage panels&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;img src=&quot;/images/vjbooking-event-recruitment-5.png&quot; alt=&quot;A city scene projected across several freestanding stage screens&quot; loading=&quot;lazy&quot; /&gt;
   &lt;/div&gt;
   &lt;em&gt;Gallery / &lt;a href=&quot;https://www.guillaumelauzier.com&quot; target=&quot;_blank&quot;&gt;Guillaume Lauzier&lt;/a&gt;&lt;/em&gt;
 &lt;/div&gt;
 </description>
-                <pubDate>Sun, 07 May 2023 12:01:35 +0000</pubDate>
-                <link>http://0.0.0.0:5000/latest/vjbooking-event-recruitment</link>
-                <guid isPermaLink="true">http://0.0.0.0:5000/latest/vjbooking-event-recruitment</guid>
+                <pubDate>Sun, 07 May 2023 15:01:35 +0300</pubDate>
+                <link>https://vjsmag.com/latest/vjbooking-event-recruitment</link>
+                <guid isPermaLink="true">https://vjsmag.com/latest/vjbooking-event-recruitment</guid>
                 
                 <category>spotlight</category>
                 
@@ -156,9 +156,9 @@
 
 &lt;p&gt;The Bright Festival 2023, taking place from 28th to 30th April, offers a unique opportunity for attendees to engage with digital creativity, learn from industry experts, and experience immersive art installations and performances. With its diverse program and commitment to fostering innovation, the festival is an unmissable event for anyone interested in digital art, multimedia experiences, and electronic music.&lt;/p&gt;
 </description>
-                <pubDate>Tue, 28 Mar 2023 14:01:35 +0000</pubDate>
-                <link>http://0.0.0.0:5000/latest/bright-festival-florence-2023</link>
-                <guid isPermaLink="true">http://0.0.0.0:5000/latest/bright-festival-florence-2023</guid>
+                <pubDate>Tue, 28 Mar 2023 16:01:35 +0200</pubDate>
+                <link>https://vjsmag.com/latest/bright-festival-florence-2023</link>
+                <guid isPermaLink="true">https://vjsmag.com/latest/bright-festival-florence-2023</guid>
                 
                 <category>news</category>
                 
@@ -173,7 +173,7 @@
 
 &lt;h2 id=&quot;lzx-industries-visionary&quot;&gt;LZX Industries Visionary&lt;/h2&gt;
 
-&lt;p&gt;&lt;img src=&quot;/images/LZX-Industries-Visionary.jpeg&quot; alt=&quot;Salad&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/LZX-Industries-Visionary.jpeg&quot; alt=&quot;Controls on the yellow LZX Industries Visionary video synthesizer&quot; /&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;a href=&quot;#lzx-industries-visionary&quot;&gt;LZX Industries Visionary&lt;/a&gt; is a video synthesizer that allows users to create and manipulate video signals in real-time. It has a modular design, with a range of different modules available for generating and processing video signals. Some of the modules available include:&lt;/p&gt;
 
@@ -345,9 +345,9 @@
   &lt;li&gt;&lt;a href=&quot;https://medium.com/modular-synthesis/basic-concepts-in-video-synthesis-83b76f726856&quot;&gt;Medium - Key Concepts in Video Synthesis&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 </description>
-                <pubDate>Sat, 07 Jan 2023 12:01:35 +0000</pubDate>
-                <link>http://0.0.0.0:5000/latest/10-popular-video-synthesizers</link>
-                <guid isPermaLink="true">http://0.0.0.0:5000/latest/10-popular-video-synthesizers</guid>
+                <pubDate>Sat, 07 Jan 2023 14:01:35 +0200</pubDate>
+                <link>https://vjsmag.com/latest/10-popular-video-synthesizers</link>
+                <guid isPermaLink="true">https://vjsmag.com/latest/10-popular-video-synthesizers</guid>
                 
                 <category>technology</category>
                 
@@ -422,8 +422,8 @@
 
 &lt;div class=&quot;gallery-box&quot;&gt;
   &lt;div class=&quot;gallery&quot;&gt;
-    &lt;img src=&quot;/images/Q32.jpg&quot; loading=&quot;lazy&quot; /&gt;
-    &lt;img src=&quot;/images/Unknown.jpg&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;img src=&quot;/images/Q32.jpg&quot; alt=&quot;Front panel of the Avolites Ai rackmount media server&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;img src=&quot;/images/Unknown.jpg&quot; alt=&quot;Ai software showing a curved screen layout and a grid of test patterns&quot; loading=&quot;lazy&quot; /&gt;
   &lt;/div&gt;
   &lt;em&gt;Gallery / &lt;a href=&quot;https://www.guillaumelauzier.com&quot; target=&quot;_blank&quot;&gt;Guillaume Lauzier&lt;/a&gt;&lt;/em&gt;
 &lt;/div&gt;
@@ -438,9 +438,9 @@
 &lt;/ul&gt;
 
 </description>
-                <pubDate>Fri, 30 Dec 2022 12:01:35 +0000</pubDate>
-                <link>http://0.0.0.0:5000/latest/ai-server-the-powerhouse-media-server-software</link>
-                <guid isPermaLink="true">http://0.0.0.0:5000/latest/ai-server-the-powerhouse-media-server-software</guid>
+                <pubDate>Fri, 30 Dec 2022 14:01:35 +0200</pubDate>
+                <link>https://vjsmag.com/latest/ai-server-the-powerhouse-media-server-software</link>
+                <guid isPermaLink="true">https://vjsmag.com/latest/ai-server-the-powerhouse-media-server-software</guid>
                 
                 <category>technology</category>
                 
@@ -529,9 +529,9 @@
   &lt;li&gt;&lt;a href=&quot;https://videoking.eu/shop/roland-v-600uhd-4k-hdr-multi-format-video-switcher/&quot;&gt;VideoKing - V-600UHD&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-                <pubDate>Thu, 03 Nov 2022 12:01:35 +0000</pubDate>
-                <link>http://0.0.0.0:5000/latest/experience-high-quality-video-with-the-v-600uhd</link>
-                <guid isPermaLink="true">http://0.0.0.0:5000/latest/experience-high-quality-video-with-the-v-600uhd</guid>
+                <pubDate>Thu, 03 Nov 2022 14:01:35 +0200</pubDate>
+                <link>https://vjsmag.com/latest/experience-high-quality-video-with-the-v-600uhd</link>
+                <guid isPermaLink="true">https://vjsmag.com/latest/experience-high-quality-video-with-the-v-600uhd</guid>
                 
                 <category>technology</category>
                 
@@ -597,9 +597,9 @@
   &lt;li&gt;&lt;a href=&quot;https://tentonraygun.com&quot;&gt;TenTon Raygun&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-                <pubDate>Fri, 30 Sep 2022 12:01:35 +0000</pubDate>
-                <link>http://0.0.0.0:5000/latest/videopong-community</link>
-                <guid isPermaLink="true">http://0.0.0.0:5000/latest/videopong-community</guid>
+                <pubDate>Fri, 30 Sep 2022 14:01:35 +0200</pubDate>
+                <link>https://vjsmag.com/latest/videopong-community</link>
+                <guid isPermaLink="true">https://vjsmag.com/latest/videopong-community</guid>
                 
                 <category>spotlight</category>
                 
@@ -608,7 +608,7 @@
         
             <item>
                 <title>LPM 2022 Rome, A Celebration of Audio Visual Performing Arts</title>
-                <description>&lt;h1 id=&quot;the-23rd-edition-of-the-live-performers-meeting-lpm&quot;&gt;The 23rd Edition of the Live Performers Meeting (LPM)&lt;/h1&gt;
+                <description>&lt;h2 id=&quot;the-23rd-edition-of-the-live-performers-meeting-lpm&quot;&gt;The 23rd Edition of the Live Performers Meeting (LPM)&lt;/h2&gt;
 
 &lt;p&gt;The 23rd edition of the Live Performers Meeting (LPM) made a triumphant return to Rome from June 9th to 12th, 2022, at the Nuovo Cinema Aquila. As a significant gathering of artists from the AVnode network, LPM provided a unique opportunity for the public to immerse themselves in the world of Audio Visual Performing Arts. The four-day event featured an extensive program, spanning from Thursday to Sunday, with activities taking place from 15:00 until late at night.&lt;/p&gt;
 
@@ -650,9 +650,9 @@
   &lt;li&gt;&lt;a href=&quot;https://avnode.net/performances&quot;&gt;AV Performances&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-                <pubDate>Wed, 15 Jun 2022 12:01:35 +0000</pubDate>
-                <link>http://0.0.0.0:5000/latest/lpm-2022-rome</link>
-                <guid isPermaLink="true">http://0.0.0.0:5000/latest/lpm-2022-rome</guid>
+                <pubDate>Wed, 15 Jun 2022 14:01:35 +0200</pubDate>
+                <link>https://vjsmag.com/latest/lpm-2022-rome</link>
+                <guid isPermaLink="true">https://vjsmag.com/latest/lpm-2022-rome</guid>
                 
                 <category>news</category>
                 

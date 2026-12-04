@@ -40,18 +40,22 @@
 .vjsmag-footer__tagline {
   font-size: 13px;
   line-height: 1.6;
-  color: #7070a0;
+  color: #aaaac7;
   margin-bottom: 16px;
 }
 
 .vjsmag-footer__social {
   display: flex;
   align-items: center;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 4px 12px;
 
   a {
-    color: #7070a0;
-    font-size: 16px;
+    color: #aaaac7;
+    font-size: 13px;
+    padding: 4px 0;
+    text-decoration: underline;
+    text-underline-offset: 3px;
     transition: color 0.2s ease;
 
     &:hover {
@@ -68,7 +72,7 @@
   a {
     font-family: 'Inter', sans-serif;
     font-size: 13px;
-    color: #7070a0;
+    color: #aaaac7;
     text-decoration: none;
     transition: color 0.15s ease;
     line-height: 1.8;
@@ -124,7 +128,7 @@
 
 .vjsmag-footer__newsletter-sub {
   font-size: 13px;
-  color: #7070a0;
+  color: #aaaac7;
 }
 
 .vjsmag-footer__newsletter-form {
@@ -146,7 +150,7 @@
     transition: border-color 0.2s ease;
 
     &::placeholder {
-      color: #7070a0;
+      color: #aaaac7;
     }
 
     &:focus {
@@ -197,10 +201,10 @@
 
 .vjsmag-footer__copyright {
   font-size: 12px;
-  color: #7070a0;
+  color: #aaaac7;
 
   a {
-    color: #7070a0;
+    color: #aaaac7;
     text-decoration: none;
 
     &:hover {
@@ -209,18 +213,20 @@
   }
 }
 
-.vjsmag-footer__bar-right {
-  .top {
-    display: flex;
-    align-items: center;
-    color: #7070a0;
-    cursor: pointer;
-    transition: color 0.2s ease;
+.vjsmag-footer__bar-inner {
+  flex-wrap: wrap;
+  gap: 12px;
+}
 
-    &:hover {
-      color: #e8e8f8;
-    }
-  }
+.vjsmag-footer__bar-right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 14px;
+}
+.vjsmag-footer__feed, .vjsmag-footer__bar-right a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* Hide legacy footer elements */
@@ -235,7 +241,7 @@
 
 /* Legacy social override */
 .social .social__link {
-  color: #7070a0;
+  color: #aaaac7;
   &:hover {
     color: #e8e8f8;
   }

@@ -1,61 +1,44 @@
-/* Tags */
+/* Topic archive */
+.tags__title {
+  margin: 40px 0 16px;
+}
+
+.topic-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 6px 16px;
+    border: 1px solid var(--border-color);
+    background: var(--background-alt-color);
+    color: var(--heading-font-color);
+  }
+
+  a[aria-current="page"],
+  a:hover {
+    border-color: var(--vjs-electric-blue);
+    color: var(--vjs-electric-blue);
+  }
+}
+
 .tags__inner {
-
-  &.is-hidden {
-    display: none;
-  }
-
-  .tag__info {
-    margin: 48px 0;
-  }
+  margin-bottom: 32px;
+  scroll-margin-top: 6rem;
 
   .tag__title {
-    position: relative;
-    margin-bottom: 0;
-    font-family: 'Barlow Condensed', sans-serif;
-    font-size: 42px;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.02em;
-    color: #e8e8f8;
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 20px;
   }
 
   .tag__counter {
-    position: absolute;
-    top: -10px;
-    padding: 2px 8px;
-    min-width: 26px;
-    min-height: 26px;
-    font-family: 'Barlow Condensed', sans-serif;
-    font-size: 12px;
-    font-weight: 700;
-    line-height: 1.4;
-    text-align: center;
-    border-radius: 0;
-    color: #fff;
-    background-color: #9d00ff;
-  }
-
-  @media (max-width: $tablet) {
-    .tag__info {
-      margin: 16px 0 32px;
-    }
-
-    .tag__title {
-      font-size: 32px;
-    }
-
-    .tag__counter {
-      padding: 2px 6px;
-      min-width: 20px;
-      min-height: 20px;
-      font-size: 11px;
-    }
-  }
-
-  @media (max-width: $mobile) {
-    .tag__title {
-      font-size: 28px;
-    }
+    font: 500 14px/1.5 $base-font-family;
+    color: var(--text-color);
   }
 }

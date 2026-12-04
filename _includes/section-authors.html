@@ -1,33 +1,20 @@
-{% if site.data.settings.authors_section.enable == true %}
-<!-- begin section-authors -->
-<section class="section section-authors animate">
-  <div class="container">
-    <div class="row">
-      <div class="col col-12">
-        <div class="section-authors__inner">
-
-          {% if site.data.settings.authors_section.section_title %}
-          <h3 class="section-authors__title">{{ site.data.settings.authors_section.section_title }}</h3>
-          {% endif %}
-
-          <div class="section-authors__content">
-            <div class="section-authors__box">
-            {% for author in site.authors limit:5 %}
-            {% assign post_count = site.posts | where:"author", author.username %}
-              <a href="{{ author.url }}" class="section-authors__image">
-                <img class="lazy" data-src="{{ author.image }}" alt="{{ author.name }}">
-              </a>
-            {% endfor %}
-            </div>
-            {% if site.authors.size > 5 %}
-            <a href="/authors/" class="section-authors__link">See all authors</a>
+{% if site.data.settings.authors_section.enable and site.authors.size > 0 %}
+  <section class="section section-authors">
+    <div class="container">
+      <div class="section__info section__head">
+        <h2 class="section__title">{{ site.data.settings.authors_section.section_title | default: 'Writers' | escape }}</h2>
+        <a class="section__link" href="{{ '/authors/' | relative_url }}">All writers</a>
+      </div>
+      <div class="section-authors__box">
+        {% for author in site.authors limit:5 %}
+          <a href="{{ author.url | relative_url }}">
+            {% if author.image %}
+              <img src="{{ author.image | relative_url | escape }}" width="64" height="64" loading="lazy" alt="">
             {% endif %}
-          </div>
-
-        </div>
+            <span>{{ author.name | escape }}</span>
+          </a>
+        {% endfor %}
       </div>
     </div>
-  </div>
-</section>
-<!-- end section-authors -->
+  </section>
 {% endif %}

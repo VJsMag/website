@@ -82,13 +82,14 @@ social:
 - {icon: "linkedin", link: "https://linkedin.com/company/vjsmag"}
 - {icon: "youtube", link: "https://www.youtube.com/user/vjstv"}
 - {icon: "vimeo", link: "https://vimeo.com/vjstv"}
-- {icon: "rss", link: "https://www.vjsmag.com/feed"}
+- {icon: "rss", link: "/feed.xml"}
 
 
 #-------------------------------
 # Newsletter Settings
 mailchimp_settings:
-  enable: true
+  # Enable after a new signup form action has been verified.
+  enable: false
   mailchimp_title: Stay in the loop
   mailchimp_description: New articles, artist features & live performance coverage — straight to your inbox.
   mailchimp_identifier: https://vjsmag.us22.list-manage.com/subscribe?u=04b35b1905693c4daca7b592a&id=89e5d17e3e
@@ -100,7 +101,6 @@ mailchimp_settings:
 # Contact Settings
 contact:
   email: vjsmag@gmail.com
-  description: We are always happy to hear from our customers, partners, and visitors. Whether you have a question, comment, suggestion, or just want to say hello, we are here to listen. Our dedicated team is ready to assist you with any inquiries or concerns you may have. Please don't hesitate to reach out to us using the form provided on this page, or through the contact information listed below. We look forward to connecting with you!
 
 
 #-------------------------------

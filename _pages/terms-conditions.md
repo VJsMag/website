@@ -5,8 +5,6 @@ permalink: /terms-conditions/
 image: '/images/vjsmag_terms-conditions.png'
 ---
 
-# Terms & Conditions for VJs Mag
-
 ## Terms of Use
 Welcome to VJs Mag. By accessing or using our website, you agree to these Terms of Use. If you do not agree, please do not use our website.
 
@@ -91,7 +89,7 @@ Follow this format for articles:
 
 ### Submitting Your Article
 1. Add a collaborator to your repository.
-2. Add a webhook with the provided URL.
+2. Send the editor your draft link through the [news submission form]({{ "/submit/" | relative_url }}).
 
 ### Review and Approval Process
 1. Initial quality check.

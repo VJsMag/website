@@ -1,12 +1,13 @@
 ---
 layout: default
-image: '/images/11.jpg'
+image: '/images/mapping-festival-2023.jpg'
 ---
 
-{% include section-hero.html %}
+{% if site.data.settings.hero.enable %}
+  {% assign lead_story = site.posts | first %}
+  {% include section-hero.html %}
+{% endif %}
 
 {% include section-featured-posts.html %}
-
 {% include section-tags.html %}
-
 {% include section-authors.html %}

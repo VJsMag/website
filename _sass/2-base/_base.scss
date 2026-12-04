@@ -227,3 +227,19 @@ table td {
 .lightense-backdrop {
   background-color: var(--background-color) !important;
 }
+/* Keep keyboard focus visible over the dark reading surface. */
+:focus-visible {
+  outline: 2px solid var(--vjs-electric-blue);
+  outline-offset: 3px;
+}
+
+:target { scroll-margin-top: 4rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

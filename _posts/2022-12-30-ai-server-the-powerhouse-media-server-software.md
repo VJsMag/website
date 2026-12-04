@@ -74,8 +74,8 @@ AI Server v12 is a versatile and powerful media server software, ideal for large
 
 <div class="gallery-box">
   <div class="gallery">
-    <img src="/images/Q32.jpg" loading="lazy">
-    <img src="/images/Unknown.jpg" loading="lazy">
+    <img src="/images/Q32.jpg" alt="Front panel of the Avolites Ai rackmount media server" loading="lazy">
+    <img src="/images/Unknown.jpg" alt="Ai software showing a curved screen layout and a grid of test patterns" loading="lazy">
   </div>
   <em>Gallery / <a href="https://www.guillaumelauzier.com" target="_blank">Guillaume Lauzier</a></em>
 </div>
