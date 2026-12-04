@@ -5,8 +5,6 @@ permalink: /privacy-policy/
 image: '/images/audio_visual_performance.png'
 ---
 
-# Privacy Policy
-
 ## Introduction
 Welcome to our Privacy Policy page. This policy outlines how we handle your personal information at [VJs Mag](https://vjsmag.com/) & [VJs TV](https://vjstv.com/), hosted on GitHub Pages. We are committed to protecting your privacy and ensuring your personal data is handled securely and responsibly.
 
@@ -77,4 +75,4 @@ We take the security of your data seriously. All information is stored securely 
 We may update our privacy policy from time to time. Any changes will be posted on this page with an updated revision date.
 
 ## Contact Us
-If you have any questions about this Privacy Policy, please contact us at [Your Contact Information].
+If you have any questions about this Privacy Policy, please contact us through our [contact page]({{ "/contact/" | relative_url }}).

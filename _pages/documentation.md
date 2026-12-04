@@ -13,7 +13,7 @@ Welcome to VJs Mag, your platform for sharing insights, articles, and visual con
 3. [Creating Your Content](#3)
   - [Create a Markdown (.md) File](#3.1)
   - [Add a Header to Your Markdown File](#3.2)
-  - [Article copyrights](#3.2)
+  - [Article copyrights](#article-copyrights)
 4. [Adding Content](#4)
   - [Paragraphs](#4.1)
   - [Headings](#4.2)
@@ -44,11 +44,9 @@ Welcome to VJs Mag, your platform for sharing insights, articles, and visual con
 
 <a name="1"></a>
 
-# How to Create an Account on GitHub
+## How to Create an Account on GitHub
 
 VJ journalists will need to create an account on GitHub. If you already have an account, you can skip this step.
-
-## How to Create an Account on GitHub
 
 1. **Go to GitHub's Sign-Up Page**:
    - Navigate to [GitHub Join Page](https://github.com/join).
@@ -76,7 +74,7 @@ By following these steps, you will have a GitHub account ready to use for publis
 ***
 
 <a name="2"></a>
-# Creating a private repository
+## Creating a private repository
 
 Creating a private repository on GitHub ensures that only you and your collaborators can access the repository. Here are the steps to create a private repository, which will be the same repository for all your articles and content:
 
@@ -118,7 +116,7 @@ Following these steps will help you create a private repository on GitHub, ensur
 ***
 
 <a name="3"></a>
-# How to Create Content in Your GitHub Repository
+## How to Create Content in Your GitHub Repository
 
 Once you have created your first repository, you can start adding content by following these steps:
 
@@ -161,7 +159,7 @@ tags: [category]
 
 ***
 
-# Article copyrights
+## Article copyrights
 
 When submitting articles, please ensure to include any relevant copyright statements in the main repository. Including copyright and licensing information is crucial for compliance and collaboration purposes. It helps protect the rights of the authors and ensures that the work is properly attributed.
 
@@ -174,7 +172,7 @@ For further guidance on how to properly write copyright statements, refer to bes
 3. [liferay.dev - How and why to properly write copyright statements in your code](https://liferay.dev/blogs/-/blogs/how-and-why-to-properly-write-copyright-statements-in-your-code)
 4. [libguides.graduateinstitute.ch - Copyright and Academic Publishing](https://libguides.graduateinstitute.ch/copyright/academic-publishing)
 5. [cwauthors.com - Who retains the copyright to a published article?](https://www.cwauthors.com/article/Who-retains-the-copyright-to-a-published-article)
-6. [elsevier.com - Copyright | Elsevier policy](https://www.elsevier.com/about/policies-and-standards/copyright)
+6. [Elsevier copyright policy](https://www.elsevier.com/about/policies-and-standards/copyright)
 
 ***
 
@@ -199,7 +197,7 @@ A paragraph looks like this — Globally incubate standards compliant channels b
 
 ### Headings
 
-# H1 Default styles for headings
+## H1 Default styles for headings
 ## H2 Default styles for headings
 ### H3 Default styles for headings
 #### H4 Default styles for headings
@@ -351,22 +349,22 @@ content
 
 ## Images
 
-![Shopping]({{site.baseurl}}/images/mapping-festival-2011-2.jpg#wide)
+![Performer silhouetted against projected green and white panels]({{site.baseurl}}/images/mapping-festival-2011-2.jpg#wide)
 *Photo by [Guillaume Lauzier](https://www.guillaumelauzier.com/) on [Mapping Festival](https://www.mappingfestival.com)*
 
 ```
-![Shopping]({{site.baseurl}}/images/mapping-festival-2011-2.jpg#wide)
+![Performer silhouetted against projected green and white panels]({{site.baseurl}}/images/mapping-festival-2011-2.jpg#wide)
 *Photo by [Guillaume Lauzier](https://www.guillaumelauzier.com/) on [Mapping Festival](https://www.mappingfestival.com)*
 ```
 
 <div class="gallery-box">
   <div class="gallery">
-    <img src="/images/mapping-festival-2011-3.jpg" loading="lazy">
-    <img src="/images/mapping-festival-2011-4.jpg" loading="lazy">
-    <img src="/images/mapping-festival-2011-5.jpg" loading="lazy">
-    <img src="/images/mapping-festival-2011-6.jpg" loading="lazy">
-    <img src="/images/mapping-festival-2011-7.jpg" loading="lazy">
-    <img src="/images/mapping-festival-2011-2.jpg" loading="lazy">
+    <img src="{{ '/images/mapping-festival-2011-3.jpg' | relative_url }}" alt="Audience facing three screens filled with white line patterns" loading="lazy">
+    <img src="{{ '/images/mapping-festival-2011-4.jpg' | relative_url }}" alt="A red circular projection behind the performers" loading="lazy">
+    <img src="{{ '/images/mapping-festival-2011-5.jpg' | relative_url }}" alt="A hand at a control desk beside a glowing sphere" loading="lazy">
+    <img src="{{ '/images/mapping-festival-2011-6.jpg' | relative_url }}" alt="Audience facing a blue stage framed by geometric lights" loading="lazy">
+    <img src="{{ '/images/mapping-festival-2011-7.jpg' | relative_url }}" alt="White zigzag lines projected onto a building facade" loading="lazy">
+    <img src="{{ '/images/mapping-festival-2011-2.jpg' | relative_url }}" alt="Performer silhouetted against projected green and white panels" loading="lazy">
   </div>
   <em>Gallery / <a href="https://www.guillaumelauzier.com" target="_blank">Guillaume Lauzier</a></em>
 </div>
@@ -374,12 +372,12 @@ content
 ```
 <div class="gallery-box">
   <div class="gallery">
-    <img src="/images/mapping-festival-2011-3.jpg" loading="lazy">
-    <img src="/images/mapping-festival-2011-4.jpg" loading="lazy">
-    <img src="/images/mapping-festival-2011-5.jpg" loading="lazy">
-    <img src="/images/mapping-festival-2011-6.jpg" loading="lazy">
-    <img src="/images/mapping-festival-2011-7.jpg" loading="lazy">
-    <img src="/images/mapping-festival-2011-2.jpg" loading="lazy">
+    <img src="{{ '/images/mapping-festival-2011-3.jpg' | relative_url }}" alt="Audience facing three screens filled with white line patterns" loading="lazy">
+    <img src="{{ '/images/mapping-festival-2011-4.jpg' | relative_url }}" alt="A red circular projection behind the performers" loading="lazy">
+    <img src="{{ '/images/mapping-festival-2011-5.jpg' | relative_url }}" alt="A hand at a control desk beside a glowing sphere" loading="lazy">
+    <img src="{{ '/images/mapping-festival-2011-6.jpg' | relative_url }}" alt="Audience facing a blue stage framed by geometric lights" loading="lazy">
+    <img src="{{ '/images/mapping-festival-2011-7.jpg' | relative_url }}" alt="White zigzag lines projected onto a building facade" loading="lazy">
+    <img src="{{ '/images/mapping-festival-2011-2.jpg' | relative_url }}" alt="Performer silhouetted against projected green and white panels" loading="lazy">
   </div>
   <em>Gallery / <a href="https://www.guillaumelauzier.com" target="_blank">Guillaume Lauzier</a></em>
 </div>
@@ -398,10 +396,10 @@ content
 
 ## Youtube Embed
 
-<p><iframe src="https://www.youtube.com/embed/I_LrJjraWKQ?si=PvR8qV-3c3UfmYjY" loading="lazy" frameborder="0" allowfullscreen></iframe></p>
+<p><iframe title="YouTube video example for contributors" src="https://www.youtube.com/embed/I_LrJjraWKQ?si=PvR8qV-3c3UfmYjY" loading="lazy" frameborder="0" allowfullscreen></iframe></p>
 
 ```
-<p><iframe src="https://www.youtube.com/embed/I_LrJjraWKQ?si=PvR8qV-3c3UfmYjY" loading="lazy" frameborder="0" allowfullscreen></iframe></p>
+<p><iframe title="YouTube video example for contributors" src="https://www.youtube.com/embed/I_LrJjraWKQ?si=PvR8qV-3c3UfmYjY" loading="lazy" frameborder="0" allowfullscreen></iframe></p>
 ```
 
 ***
@@ -409,10 +407,10 @@ content
 
 ## Vimeo Embed
 
-<p><iframe src="https://player.vimeo.com/video/55630271?h=d36b8b4cbb" loading="lazy" width="640" height="360" frameborder="0" allowfullscreen></iframe></p>
+<p><iframe title="Vimeo video example for contributors" src="https://player.vimeo.com/video/55630271?h=d36b8b4cbb" loading="lazy" width="640" height="360" frameborder="0" allowfullscreen></iframe></p>
 
 ```
-<p><iframe src="https://player.vimeo.com/video/55630271?h=d36b8b4cbb" loading="lazy" width="640" height="360" frameborder="0" allowfullscreen></iframe></p>
+<p><iframe title="Vimeo video example for contributors" src="https://player.vimeo.com/video/55630271?h=d36b8b4cbb" loading="lazy" width="640" height="360" frameborder="0" allowfullscreen></iframe></p>
 ```
 
 ***
@@ -426,7 +424,7 @@ content
 ***
 <a name="5"></a>
 
-# How to Upload Media on GitHub and Create an "Images" Folder
+## How to Upload Media on GitHub and Create an "Images" Folder
 
 To include media such as images in your GitHub repository, follow these steps to create a folder named "Images" in the same repository as your Markdown file:
 
@@ -471,7 +469,7 @@ tags: [category]
 ***
 <a name="5.1"></a>
 
-# Uploading Media
+## Uploading Media
 
 When submitting media content such as photography, graphic designs, and videos, please ensure to include any relevant copyright statements in the /images folder of the main repository. Properly attributing the creators of these works is essential for compliance and collaboration purposes. It helps protect the rights of the authors and ensures that the work is properly attributed.
 
@@ -507,7 +505,7 @@ By including copyright files in the `/images` folder, you help maintain the inte
 
 <a name="6"></a>
 
-# Writing Format
+## Writing Format
 
 A good writing format for an audiovisual art magazine should include clear sections, proper citation of audiovisual materials, and a consistent style to ensure readability and professionalism. Here’s a suggested format:
 
@@ -559,7 +557,7 @@ This format ensures that the content is well-organized, visually appealing, and 
 
 <a name="7"></a>
 
-# Submitting Your Article
+## Submitting Your Article
 
 To submit your article, follow these steps:
 
@@ -569,26 +567,15 @@ To submit your article, follow these steps:
    - Navigate to "Manage Access" and click on "Invite a collaborator".
    - Add `@guillaumelauzier` as a collaborator [[3](https://docs.github.com/articles/inviting-collaborators-to-a-personal-repository)].
 
-2. **Add a Webhook**:
-   - In your repository settings, navigate to "Webhooks".
-   - Click "Add webhook".
-   - Paste the following URL into the "Payload URL" field: 
-   ```
-   https://discord.com/api/webhooks/1253330995495702598/_CGbjU1C9OWbY70Bll8CKcJYTsR_8XAHJ-ktKd0SogfmQ-gi5c-ujo-XVks4uv-oDgm_
-   ```
-   - Choose content type `application/json` and configure any additional settings as needed [[2](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-security-and-analysis-settings-for-your-repository)].
-   - Select "Content type": application/x-www-form-urlencoded
-   - Keep "Secret" empty
-   - Under "Which events would you like to trigger this webhook?" select "Send me everything."
-   - Make sure "Active (We will deliver event details when this hook is triggered.)" is checked
+2. **Send the draft for review**. Use the [news submission form]({{ "/submit/" | relative_url }}) to send the editor your repository link and a short description of the article.
 
 ***
 
 <a name="8"></a>
 
-# Review and Approval Process
+## Review and Approval Process
 
-Once your repository has been shared with @guillaumelauzier and the following webhook has been added: [Webhook URL](https://discord.com/api/webhooks/1253330995495702598/_CGbjU1C9OWbY70Bll8CKcJYTsR_8XAHJ-ktKd0SogfmQ-gi5c-ujo-XVks4uv-oDgm_), our AI system performs an initial review. This includes checking for copyright infringements, typos, plagiarism, AI usage, and duplicates. The AI outputs a report and corrects any issues that can be addressed automatically. After this, the article goes through the following editorial process:
+After you share your draft, the editorial team reviews the submission.
 
 1. **Initial Quality Check**:
    - The editorial office performs an initial check to ensure the article meets basic quality standards and fits the journal's scope.
@@ -683,7 +670,7 @@ If an article involves a writer, photographer, and videographer, the distributio
 ***
 <a name="12"></a>
 
-# YouTube Revenue Distribution for Contributors
+## YouTube Revenue Distribution for Contributors
 
 In addition to the article revenue distribution, the YouTube revenue generated from videos hosted on the VJs TV YouTube channel will be distributed among the magazine, videographer, and video journalist. Here is the detailed distribution model:
 
@@ -728,7 +715,7 @@ By maintaining the magazine's share at 30% across various scenarios, this model 
 ***
 <a name="13"></a>
 
-# Payouts
+## Payouts
 
 Payouts will be made on a monthly basis, based on the total magazine revenue. Your total score, derived from various engagement metrics, will determine your share of the total revenue. Below is an example breakdown:
 
@@ -772,7 +759,7 @@ Payouts will be made via Revolut.
 
 <a name="14"></a>
 
-# Scoring Algorithm for Rating Writers and Contributors
+## Scoring Algorithm for Rating Writers and Contributors
 
 This algorithm will rate writers and contributors based on several key metrics that contribute to the overall value and engagement of their articles. The metrics and their weights are:
 
@@ -839,7 +826,7 @@ Each metric is normalized to a scale of 0 to 100.
 
 <a name="14.1"></a>
 
-# Reputation Scoring System:
+## Reputation Scoring System:
 The reputation of the writer will be based on historical performance metrics and qualitative assessments:
 - **Article Performance** (average score of previous articles)
 - **Peer Reviews** (average score from peer reviews)
@@ -849,7 +836,7 @@ The reputation of the writer will be based on historical performance metrics and
 </p>
 <a name="14.2"></a>
 
-# Overall Score Calculation:
+## Overall Score Calculation:
 <p>
         <code>Total Score = 0.20 * Score<sub>RV</sub> + 0.15 * Score<sub>NV</sub> + 0.15 * Score<sub>GL</sub> + 0.15 * Score<sub>TS</sub> + 0.15 * Score<sub>QR</sub> + 0.10 * Score<sub>OC</sub> + 0.05 * Score<sub>NA</sub> + 0.05 * Score<sub>VS</sub></code>
 </p>

@@ -29,7 +29,7 @@
               {% if page.tags.size >= 1 %}
                 {% for tag in page.tags %}
                   {% if forloop.index == 1 %}
-                    <a href="{{ site.baseurl }}/tags/?tag={{ tag | downcase | url_encode }}" class="button">View all <i class="ion ion-ios-arrow-forward"></i></a>
+                    <a href="{{ site.baseurl }}/tags/?tag={{ tag | downcase | url_encode }}" class="section__link">More {{ tag | escape }} articles</a>
                   {% endif %}
                 {% endfor %}
               {% endif %}
@@ -54,7 +54,7 @@
             {% if sameTagCount >= minCommonTags %}
 
             <div class="col col-3 col-d-6 col-m-12">
-              {% include article.html %}
+              {% include article.html heading="h3" %}
             </div>
 
             {% assign maxRelatedCounter = maxRelatedCounter | plus: 1 %}

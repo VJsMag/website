@@ -1,0 +1,13 @@
+{% assign cover = site.data.story_images[include.src] %}
+{% if include.src %}
+  <picture>
+    {% if cover %}
+      <source type="image/webp" sizes="{{ include.sizes | default: '(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 420px' }}" srcset="{% for width in cover.widths %}{{ cover.base | relative_url }}-{{ width }}.webp {{ width }}w{% unless forloop.last %}, {% endunless %}{% endfor %}">
+    {% endif %}
+    <img src="{{ include.src | relative_url | escape }}"
+      alt="{% if include.describe %}{{ include.image_alt | default: cover.alt | escape }}{% endif %}"
+      {% if cover %}width="{{ cover.width }}" height="{{ cover.height }}"{% endif %}
+      {% if include.class %}class="{{ include.class }}"{% endif %}
+      {% if include.priority %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+  </picture>
+{% endif %}

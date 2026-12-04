@@ -1,53 +1,60 @@
 ---
 layout: default
-title: Tags
+title: Topics
+description: Browse the VJs Mag archive by topic.
 permalink: /tags/
 ---
-{% capture site_tags %}{% for tag in site.tags %}{{ tag | first }}{% unless forloop.last %},{% endunless %}{% endfor %}{% endcapture %}
-{% assign tag_words = site_tags | split:',' | sort %}
 
-<!-- begin tags -->
+{% assign topics = site.tags | sort %}
 <section class="section tags">
-
-  {% for item in (0..site.tags.size) %}{% unless forloop.last %}
-  {% capture this_word %}{{ tag_words[item] | strip_newlines }}{% endcapture %}
-
-  <div class="tags__inner is-hidden" id="{{ this_word | cgi_escape }}">
-
-      <div class="container">
-        <div class="row">
-          <div class="col col-12">
-            <div class="tag__info">
-              <h1 class="tag__title">{{ this_word }} <span class="tag__counter">{{ site.tags[this_word].size }}</span></h1>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="container animate">
-        <div class="row">
-          {% for post in site.tags[this_word] %}
-            {% if post.title != null %}
+  <div class="container">
+    <h1 class="tags__title">{{ page.title }}</h1>
+    {% if topics.size > 0 %}
+      <nav class="topic-list" aria-label="Filter articles by topic">
+        <a href="{{ page.url | relative_url }}" aria-current="page">All topics</a>
+        {% for entry in topics %}
+          {% assign topic = entry[0] %}
+          <a href="#topic-{{ forloop.index }}" data-filter-url="{{ page.url | relative_url }}?tag={{ topic | url_encode }}" data-topic="{{ topic | escape }}">{{ topic | capitalize | escape }}</a>
+        {% endfor %}
+      </nav>
+      <p id="unknown-topic" hidden>This topic has no articles. Browse the available topics below.</p>
+      {% for entry in topics %}
+        {% assign topic = entry[0] %}
+        {% assign articles = site.tags[topic] %}
+        <section class="tags__inner" id="topic-{{ forloop.index }}" data-topic="{{ topic | escape }}">
+          <h2 class="tag__title">{{ topic | capitalize | escape }} <span class="tag__counter">{{ articles.size }} {% if articles.size == 1 %}article{% else %}articles{% endif %}</span></h2>
+          <div class="row">
+            {% for post in articles %}
               <div class="col col-4 col-d-6 col-t-12">
-                {% include article.html %}
+                {% include article.html heading="h3" %}
               </div>
-            {% endif %}
-          {% endfor %}
-        </div>
-      </div>
-
-    </div>
-
-    {% endunless %}
-    {% endfor %}
-
+            {% endfor %}
+          </div>
+        </section>
+      {% endfor %}
+    {% else %}
+      <p>No topics have been published yet. <a href="{{ '/latest/' | relative_url }}">Browse the archive</a>.</p>
+    {% endif %}
+  </div>
 </section>
-<!-- end tags -->
-
 <script>
-  var tag_name = window.location.search.replace("?tag=", "#");
-  if (tag_name) {
-    var el = document.querySelector(tag_name);
-    el.classList.remove("is-hidden");
+  document.querySelectorAll('.topic-list [data-filter-url]').forEach(link => {
+    link.href = link.dataset.filterUrl;
+  });
+
+  const requestedTopic = new URLSearchParams(window.location.search).get('tag');
+  if (requestedTopic) {
+    const groups = Array.from(document.querySelectorAll('.tags__inner[data-topic]'));
+    const selected = groups.find(group => group.dataset.topic.toLowerCase() === requestedTopic.toLowerCase());
+    if (selected) {
+      groups.forEach(group => { group.hidden = group !== selected; });
+      document.querySelectorAll('.topic-list a').forEach(link => {
+        if (link.dataset.topic === selected.dataset.topic) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+      });
+    } else {
+      const message = document.getElementById('unknown-topic');
+      if (message) message.hidden = false;
+    }
   }
 </script>

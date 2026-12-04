@@ -43,15 +43,43 @@
 
 .section__link {
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 14px;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #9d00ff;
+  color: var(--vjs-electric-blue);
   text-decoration: none;
   transition: color 0.2s ease;
 
   &:hover {
-    color: #b030ff;
+    color: var(--heading-font-color);
   }
+}
+
+.listing-description {
+  margin: 0;
+  color: var(--text-color);
+}
+
+.archive-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+
+  a {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    color: var(--vjs-electric-blue);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+.section__title a:hover,
+.section__link:hover {
+  text-decoration: underline;
 }

@@ -7,6 +7,24 @@
   }
 }
 
+.post__content {
+  max-width: 72ch;
+  margin-inline: auto;
+  overflow-wrap: break-word;
+  font-size: clamp(16px, 1.3vw, 18px);
+  line-height: 1.7;
+}
+
+.post__byline {
+  margin: 12px 0 0;
+  font-size: 15px;
+
+  a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
 .post__meta {
   display: inline-flex;
   align-items: center;
@@ -22,7 +40,7 @@
     padding: 4px 12px;
     margin: 3px 6px 3px 0;
     font-family: 'Barlow Condensed', sans-serif;
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.06em;
@@ -72,7 +90,7 @@
 .page__description {
   margin-bottom: 0;
   font-size: 16px;
-  color: #7070a0;
+  color: var(--text-color);
 
   @media (max-width: $mobile) {
     font-size: 14px;
@@ -136,7 +154,7 @@
   color: #b0b0d0;
 
   a {
-    color: #9d00ff;
+    color: #c285ff;
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 2px;
@@ -202,6 +220,8 @@
 
 // Post Share
 .post__share {
+  max-width: 72ch;
+  margin-inline: auto;
   margin-top: 48px;
 
   .share__list {
@@ -220,7 +240,8 @@
     display: flex;
     align-items: center;
     font-family: 'Barlow Condensed', sans-serif;
-    font-size: 12px;
+    font-size: 13px;
+    min-height: 44px;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.04em;
@@ -238,26 +259,14 @@
       background-color: rgba(157, 0, 255, 0.1);
     }
 
-    .share-name {
-      &::before {
-        content: "";
-        position: relative;
-        top: 0;
-        display: inline-block;
-        margin: 0 8px;
-        width: 1px;
-        height: 10px;
-        opacity: 0.3;
-        background-color: #7070a0;
-      }
-    }
+
   }
 
   @media (max-width: $tablet) {
     margin-top: 0;
 
     .share__link {
-      font-size: 11px;
+      font-size: 13px;
     }
   }
 
@@ -266,9 +275,7 @@
       font-size: 14px;
       padding: 10px 20px;
 
-      .share-name {
-        display: none;
-      }
+
     }
   }
 }
@@ -334,11 +341,11 @@
     display: inline-block;
     margin-bottom: 4px;
     font-family: 'Barlow Condensed', sans-serif;
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.06em;
-    color: #7070a0;
+    color: var(--text-color);
   }
 
   .post__nav__title {
@@ -489,7 +496,7 @@
   }
 
   .error__text {
-    color: #7070a0;
+    color: var(--text-color);
   }
 
   @media (max-width: $mobile) {

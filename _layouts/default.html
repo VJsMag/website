@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark-mode" dark>
 
 {% include head.html %}
 
-<body class="{% if page.url == '/' %}home-page{% endif %}">
+<body id="page-top" class="{% if page.url == '/' %}home-page{% endif %}">
 
   {% if site.data.settings.google_analytics %}
     {% include google-analytics.html %}
@@ -11,11 +11,12 @@
 
   <!-- begin global wrap -->
   <div class="global-wrap">
+    <a class="skip-link" href="#main-content">Skip to content</a>
   
     {% include header.html %}
   
     <!-- begin content -->
-    <main class="content" aria-label="Content">
+    <main id="main-content" class="content" tabindex="-1">
       {{ content }}
     </main>
     <!-- end content -->

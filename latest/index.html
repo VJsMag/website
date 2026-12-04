@@ -1,29 +1,26 @@
 ---
 layout: default
 title: Latest
-description: Features productivity, tips, inspiration and strategies for massive profits. Find out how to set up a successful blog or how to make yours even better!
+description: Explore the VJs Mag archive of live visuals, festival coverage, artist stories and audiovisual technology, newest first.
 ---
 
-<!-- begin hero -->
 <section class="hero hero--left">
   <div class="container">
-    {% if page.title %}
     <h1 class="hero__title">{{ page.title }}</h1>
-    {% endif %}
+    <p class="listing-description">{{ site.posts.size }} {% if site.posts.size == 1 %}article{% else %}articles{% endif %} in the archive, newest first.</p>
   </div>
 </section>
-<!-- end hero -->
 
-<section class="section">
+<section class="section" aria-label="Latest articles">
   <div class="container">
-    <div class="row grid">
-      {% if site.posts.size > 0 %}
-        {% for post in paginator.posts offset:0 %}
-          {% include article.html class="col col-4 col-d-6 col-t-12 animate grid__post" %}
-        {% endfor %}
-      {% endif %}
+    {% assign articles = paginator.posts | default: site.posts %}
+    <div class="row">
+      {% for post in articles %}
+        <div class="col col-4 col-d-6 col-t-12">
+          {% include article.html %}
+        </div>
+      {% endfor %}
     </div>
+    {% include pagination.html %}
   </div>
-
-  {% include pagination.html %}
 </section>

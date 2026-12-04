@@ -1,7 +1,7 @@
 #-------------------------------
 # General Site Settings
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://vjsmag.com"
 
 
 #-------------------------------
@@ -55,3 +55,10 @@ defaults:
 sass:
   sass_dir: _sass
   style: compressed
+  sourcemap: never
+
+exclude:
+  - replit.md
+  - attached_assets/
+  - Gemfile
+  - Gemfile.lock

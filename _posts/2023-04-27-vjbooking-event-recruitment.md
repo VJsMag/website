@@ -27,10 +27,10 @@ Whether you’re an event organizer in search of the perfect visual aesthetic fo
 
 <div class="gallery-box">
   <div class="gallery">
-    <img src="/images/vjbooking-event-recruitment-2.png" loading="lazy">
-    <img src="/images/vjbooking-event-recruitment-3.png" loading="lazy">
-    <img src="/images/vjbooking-event-recruitment-4.png" loading="lazy">
-    <img src="/images/vjbooking-event-recruitment-5.png" loading="lazy">
+    <img src="/images/vjbooking-event-recruitment-2.png" alt="Colorful abstract visuals surround a room on wall screens and the ceiling" loading="lazy">
+    <img src="/images/vjbooking-event-recruitment-3.png" alt="Colored patterns projected along the walls of a vaulted hall" loading="lazy">
+    <img src="/images/vjbooking-event-recruitment-4.png" alt="Multicolored geometric projections across angular stage panels" loading="lazy">
+    <img src="/images/vjbooking-event-recruitment-5.png" alt="A city scene projected across several freestanding stage screens" loading="lazy">
   </div>
   <em>Gallery / <a href="https://www.guillaumelauzier.com" target="_blank">Guillaume Lauzier</a></em>
 </div>

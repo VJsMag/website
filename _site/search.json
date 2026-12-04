@@ -1,59 +1,115 @@
 [
   
+    
+    
     {
-      "title"  : "Mapping Festival 2023 Celebrates Low Tech Art",
-      "url"    : "/latest/mapping-festival-2023",
-      "date"   : "07 May 2023",
-      "image"  : "/images/mapping-festival-2023.jpg"
-    } ,
+      "title": "Mapping Festival 2023 Celebrates Low Tech Art",
+      "url": "/latest/mapping-festival-2023",
+      "date": "07 May 2023",
+      "published": "2023-05-07",
+      "image": "/images/mapping-festival-2023.jpg",
+      "thumbnail": "/images/story-covers/mapping-festival-2023-445.webp",
+      "tags": ["news"],
+      "author": "Guillaume Lauzier",
+      "description": "A sound space built from reclaimed wood, human-powered sculptures and a solar-powered concert feature in the Geneva festival’s 2023 program."
+    },
   
+    
+    
     {
-      "title"  : "VJBooking, Revolutionizing Event Visuals through Artist Recruitment",
-      "url"    : "/latest/vjbooking-event-recruitment",
-      "date"   : "07 May 2023",
-      "image"  : "/images/vjbooking-event-recruitment.png"
-    } ,
+      "title": "VJBooking, Revolutionizing Event Visuals through Artist Recruitment",
+      "url": "/latest/vjbooking-event-recruitment",
+      "date": "07 May 2023",
+      "published": "2023-05-07",
+      "image": "/images/vjbooking-event-recruitment.png",
+      "thumbnail": "/images/story-covers/vjbooking-event-recruitment-480.webp",
+      "tags": ["spotlight"],
+      "author": "Guillaume Lauzier",
+      "description": "VJBooking connects talented visual artists with event organizers to create stunning visuals, enhancing event experiences. With over 762 registered artists globally, VJBooking offers a range of services including projection mapping, interactive installations, and live performances. Artists can showcase their work and gain exposure, while event organizers can elevate their events with high-quality visual content."
+    },
   
+    
+    
     {
-      "title"  : "Bright Festival Florence 2023, A Celebration of Digital Creativity and Innovation",
-      "url"    : "/latest/bright-festival-florence-2023",
-      "date"   : "28 March 2023",
-      "image"  : "/images/bright-festival-florence-2023.jpg"
-    } ,
+      "title": "Bright Festival Florence 2023, A Celebration of Digital Creativity and Innovation",
+      "url": "/latest/bright-festival-florence-2023",
+      "date": "28 March 2023",
+      "published": "2023-03-28",
+      "image": "/images/bright-festival-florence-2023.jpg",
+      "thumbnail": "/images/story-covers/bright-festival-florence-2023-480.webp",
+      "tags": ["news"],
+      "author": "Guillaume Lauzier",
+      "description": "Discover the exciting program of workshops, immersive experiences, and international performances at the Bright Festival 2023, taking place from 28th to 30th April in Florence Italy."
+    },
   
+    
+    
     {
-      "title"  : "10 Popular Video Synthesizers",
-      "url"    : "/latest/10-popular-video-synthesizers",
-      "date"   : "07 January 2023",
-      "image"  : "/images/10-popular-video-synthesizers.png"
-    } ,
+      "title": "10 Popular Video Synthesizers",
+      "url": "/latest/10-popular-video-synthesizers",
+      "date": "07 January 2023",
+      "published": "2023-01-07",
+      "image": "/images/10-popular-video-synthesizers.png",
+      "thumbnail": "/images/story-covers/10-popular-video-synthesizers-480.webp",
+      "tags": ["technology"],
+      "author": "Guillaume Lauzier",
+      "description": "A video synthesizer allows real-time creation and manipulation of video signals using modules for input, generation, processing, and output. Used in VJing and live performances, these devices have evolved since the 1960s, featuring models like the LZX Industries Visionary, Color Video Computer System, Elta Music TVB-1010, and more, each offering unique capabilities for video art and experimental film."
+    },
   
+    
+    
     {
-      "title"  : "AI Server, The Powerhouse Media Server Software for Large Scale Shows",
-      "url"    : "/latest/ai-server-the-powerhouse-media-server-software",
-      "date"   : "30 December 2022",
-      "image"  : "/images/Synergy_Web.jpg"
-    } ,
+      "title": "AI Server, The Powerhouse Media Server Software for Large Scale Shows",
+      "url": "/latest/ai-server-the-powerhouse-media-server-software",
+      "date": "30 December 2022",
+      "published": "2022-12-30",
+      "image": "/images/Synergy_Web.jpg",
+      "thumbnail": "/images/story-covers/Synergy_Web-480.webp",
+      "tags": ["technology"],
+      "author": "Guillaume Lauzier",
+      "description": "AI Server v12, developed by Avolites, is a versatile media server software for large-scale setups and permanent installations. It features a Media Transcoder, redesigned timeline, keyboard shortcuts, updated UI, and advanced functionalities like BPM Sync, Spout and HDSDI inputs, Notch integration, and NDI support. AI Server v12 offers improved performance and user-friendly interfaces for professional show management."
+    },
   
+    
+    
     {
-      "title"  : "Experience High-Quality Video with the V-600UHD",
-      "url"    : "/latest/experience-high-quality-video-with-the-v-600uhd",
-      "date"   : "03 November 2022",
-      "image"  : "/images/hero_sp.jpg"
-    } ,
+      "title": "Experience High-Quality Video with the V-600UHD",
+      "url": "/latest/experience-high-quality-video-with-the-v-600uhd",
+      "date": "03 November 2022",
+      "published": "2022-11-03",
+      "image": "/images/hero_sp.jpg",
+      "thumbnail": "/images/story-covers/hero_sp-480.webp",
+      "tags": ["technology"],
+      "author": "Guillaume Lauzier",
+      "description": "The V-600UHD is a 4K multi-format video switcher with full 60Hz frame rate support and 10-bit color depth processing. It supports HD to DCI 4K inputs, includes four HDMI and two SDI inputs, and offers advanced audio processing and Picture-in-Picture features. Ideal for event professionals, it excels in diverse lighting and display environments."
+    },
   
+    
+    
     {
-      "title"  : "Videopong, A Community for VJs, Content Creators, and Video Artists",
-      "url"    : "/latest/videopong-community",
-      "date"   : "30 September 2022",
-      "image"  : "/images/videopong.png"
-    } ,
+      "title": "Videopong, A Community for VJs, Content Creators, and Video Artists",
+      "url": "/latest/videopong-community",
+      "date": "30 September 2022",
+      "published": "2022-09-30",
+      "image": "/images/videopong.png",
+      "thumbnail": "/images/story-covers/videopong-480.webp",
+      "tags": ["spotlight"],
+      "author": "Guillaume Lauzier",
+      "description": "Videopong is a global community for VJs, content creators, and video artists to share, remix, and perform visual media. Users can access clips, source code, and interactive patches, while enjoying features like the Onyx Online VJ Mixer, clip remix tracking, and regular contests. Supported by donations and partnerships, Videopong fosters creativity and collaboration in the visual arts."
+    },
   
+    
+    
     {
-      "title"  : "LPM 2022 Rome, A Celebration of Audio Visual Performing Arts",
-      "url"    : "/latest/lpm-2022-rome",
-      "date"   : "15 June 2022",
-      "image"  : "/images/LPM2022-main.jpg"
-    } 
+      "title": "LPM 2022 Rome, A Celebration of Audio Visual Performing Arts",
+      "url": "/latest/lpm-2022-rome",
+      "date": "15 June 2022",
+      "published": "2022-06-15",
+      "image": "/images/LPM2022-main.jpg",
+      "thumbnail": "/images/story-covers/LPM2022-main-480.webp",
+      "tags": ["news"],
+      "author": "Guillaume Lauzier",
+      "description": "The 23rd Live Performers Meeting (LPM) returned to Rome from June 9-12, 2022, at Nuovo Cinema Aquila. Featuring 249 artists from 32 countries, the event included 74 AV performances, 15 video mappings, 20 VJ/DJ sets, and 4 AV installations. Highlights were the \"PEACE\" video mapping theme and \"Made in Italy\" selections. LPM promotes artistic exchange and AVarts through its rich history of global editions."
+    }
   
 ]

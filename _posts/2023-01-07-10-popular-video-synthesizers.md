@@ -14,7 +14,7 @@ They have a long history, dating back to the 1960s when the first video synthesi
 
 ## LZX Industries Visionary
 
-![Salad](/images/LZX-Industries-Visionary.jpeg)
+![Controls on the yellow LZX Industries Visionary video synthesizer](/images/LZX-Industries-Visionary.jpeg)
 
 [LZX Industries Visionary](#lzx-industries-visionary) is a video synthesizer that allows users to create and manipulate video signals in real-time. It has a modular design, with a range of different modules available for generating and processing video signals. Some of the modules available include:
 
@@ -29,7 +29,7 @@ The Visionary also includes a number of control signals that can be used to modu
 
 ## Color Video Computer System (CVC)
 
-![Color Video Computer System (CVC)](/images/Stephen_Beck-Color Video Computer System.jpg)
+![Color Video Computer System (CVC)](</images/Stephen_Beck-Color Video Computer System.jpg>)
 
 The [Color Video Computer System (CVC)](#color-video-computer-system-cvc) is a video synthesizer that was developed in the 1970s by American artist and engineer Stephen Beck. It was one of the first video synthesizers to be developed, and was used to create a number of pioneering works in the fields of video art and experimental film.
 

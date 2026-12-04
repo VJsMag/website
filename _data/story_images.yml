@@ -1,0 +1,49 @@
+# Original covers remain available to browsers without WebP support.
+"/images/LPM2022-main.jpg":
+  base: /images/story-covers/LPM2022-main
+  widths: [480, 960]
+  width: 1920
+  height: 1080
+  alt: Live Performers Meeting poster calling for participants in Rome in June 2022.
+"/images/videopong.png":
+  base: /images/story-covers/videopong
+  widths: [480, 960]
+  width: 2048
+  height: 1430
+  alt: Videopong’s clip library with rows of preview thumbnails.
+"/images/hero_sp.jpg":
+  base: /images/story-covers/hero_sp
+  widths: [480, 960]
+  width: 1500
+  height: 1120
+  alt: A Roland V-600UHD video switcher in front of a live production monitor.
+"/images/Synergy_Web.jpg":
+  base: /images/story-covers/Synergy_Web
+  widths: [480, 960]
+  width: 1200
+  height: 675
+  alt: Control screens facing a stage lit by projected visuals.
+"/images/10-popular-video-synthesizers.png":
+  base: /images/story-covers/10-popular-video-synthesizers
+  widths: [480, 960]
+  width: 1344
+  height: 896
+  alt: A wall of video monitors displaying colorful signals.
+"/images/bright-festival-florence-2023.jpg":
+  base: /images/story-covers/bright-festival-florence-2023
+  widths: [480, 900]
+  width: 900
+  height: 800
+  alt: Bright Festival poster showing its dates in Florence, April 28–30, 2023.
+"/images/vjbooking-event-recruitment.png":
+  base: /images/story-covers/vjbooking-event-recruitment
+  widths: [480, 960]
+  width: 1344
+  height: 896
+  alt: Multicolored patterns projected across the façade of a building.
+"/images/mapping-festival-2023.jpg":
+  base: /images/story-covers/mapping-festival-2023
+  widths: [445]
+  width: 445
+  height: 250
+  alt: Purple Mapping Festival poster announcing its May 18–28, 2023 program in Geneva.

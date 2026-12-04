@@ -1,5 +1,6 @@
 /* Sidebar */
 .sidebar-left {
+  order: -1;
 
   .widget-sidebar {
     margin-bottom: 32px;
@@ -87,7 +88,7 @@
   .post-author-description {
     margin-bottom: 0;
     font-size: 14px;
-    color: #7070a0;
+    color: var(--text-color);
   }
 
   .post-author-social {
@@ -99,7 +100,7 @@
     display: inline-block;
     margin-right: 8px;
     font-size: 18px;
-    color: #7070a0;
+    color: var(--text-color);
     will-change: transform;
     transition: $global-transition;
 
