@@ -71,3 +71,27 @@
   width: 1440
   height: 810
   alt: An amber dot crosses a blue LED ribbon above two portrait towers. Arrows trace its route up the left tower, across the ribbon and down the right tower.
+"/images/editorial/how-much-picture-does-a-piano-note-need.jpg":
+  base: /images/story-covers/how-much-picture-does-a-piano-note-need
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Three dark blue panels show an ivory point, a short tail and a long line at the same anchor as a fader moves from left to right."
+"/images/editorial/how-to-tie-a-knot-in-hydra.jpg":
+  base: /images/story-covers/how-to-tie-a-knot-in-hydra
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Copper stripes and thin teal lines curl into a knot against a dark field. The stripes stay straight at the edges."
+"/images/editorial/the-cut-between-two-vjs.jpg":
+  base: /images/story-covers/the-cut-between-two-vjs
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "An amber stripe on the outgoing screen lines up with light beneath a closed blue door on the incoming screen. A pale disc on plum is the house standby image."
+"/images/editorial/can-the-back-row-see-the-moth.jpg":
+  base: /images/story-covers/can-the-back-row-see-the-moth
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A light teal moth spreads its patterned forewings above darker, tapering hindwings on a blue-black field."
