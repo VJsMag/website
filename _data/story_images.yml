@@ -11,6 +11,24 @@
   width: 2048
   height: 1430
   alt: Videopong’s clip library with rows of preview thumbnails.
+"/images/editorial/how-perfume-got-from-one-camera-to-the-next.jpg":
+  base: /images/story-covers/how-perfume-got-from-one-camera-to-the-next
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Three views of a performer reaching around a translucent screen, with a modelled view between the two camera angles."
+"/images/editorial/when-two-searchlights-opened-a-microphone.jpg":
+  base: /images/story-covers/when-two-searchlights-opened-a-microphone
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Two dials first direct searchlights apart above a flat sound trace. When the beams cross, a waveform appears."
+"/images/editorial/the-matchbox-that-left-the-screen-in-32-sounds.jpg":
+  base: /images/story-covers/the-matchbox-that-left-the-screen-in-32-sounds
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Three orange matchboxes trace a dotted path around a recording head with microphones at its ears."
 "/images/hero_sp.jpg":
   base: /images/story-covers/hero_sp
   widths: [480, 960]
