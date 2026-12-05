@@ -11,6 +11,10 @@ layout: null
       {% if post.event_dates %}
       "date": {{ post.date | date_to_long_string | prepend: 'Event ended ' | jsonify }},
       "event_end": {{ post.date | date: '%Y-%m-%d' | jsonify }},
+      {% elsif post.archive_date_label %}
+      {% assign historical_date = post.date | date_to_long_string %}
+      "date": {{ post.archive_date_label | append: ' · ' | append: historical_date | jsonify }},
+      "archive_date": {{ post.date | date: '%Y-%m-%d' | jsonify }},
       {% else %}
       "date": {{ post.date | date_to_long_string | jsonify }},
       "published": {{ post.date | date: '%Y-%m-%d' | jsonify }},

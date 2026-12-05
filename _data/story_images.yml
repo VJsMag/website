@@ -167,3 +167,27 @@
   width: 1440
   height: 864
   alt: "Two violet arms reach toward green and amber screens filled with concentric rings. Original illustration inspired by the wearable screens in Second Self."
+"/images/editorial/who-could-hear-whom-in-allan-kaprows-hello.jpg":
+  base: /images/story-covers/who-could-hear-whom-in-allan-kaprows-hello
+  widths: [480, 960]
+  width: 1440
+  height: 864
+  alt: "Two illustrated television sets separate a striped face from its voice. The picture has a flat sound trace, while a waveform runs beneath the dark set."
+"/images/editorial/playing-a-wipe-on-the-amiga-video-toaster.jpg":
+  base: /images/story-covers/playing-a-wipe-on-the-amiga-video-toaster
+  widths: [480, 960]
+  width: 1440
+  height: 864
+  alt: "Three panels show a dark circle, a half-complete Venetian-blind wipe mixing bands of the circle and a diagonal, and the incoming yellow diagonal."
+"/images/editorial/when-the-words-upstaged-u2.jpg":
+  base: /images/story-covers/when-the-words-upstaged-u2
+  widths: [480, 960]
+  width: 1440
+  height: 868
+  alt: "An original study of stage lettering shows two dark performer silhouettes beneath three screens reading LOOK, HOLD and READ."
+"/images/editorial/rez-made-a-musical-cue-out-of-letting-go.jpg":
+  base: /images/story-covers/rez-made-a-musical-cue-out-of-letting-go
+  widths: [480, 960]
+  width: 1440
+  height: 864
+  alt: "A dotted path crosses three teal diamonds as the button is held. Orange pulses represent the musical phrase triggered when the player lets go."

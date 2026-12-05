@@ -54,7 +54,7 @@ document.addEventListener("DOMContentLoaded", function() {
       result.querySelector('a').href = article.url;
       result.querySelector('.search-results-title').textContent = article.title;
       const date = result.querySelector('time');
-      const displayDate = article.event_end || article.published;
+      const displayDate = article.event_end || article.archive_date || article.published;
       if (displayDate) date.dateTime = displayDate;
       date.textContent = article.date;
       const picture = result.querySelector('picture');
