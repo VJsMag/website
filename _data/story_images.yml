@@ -1,3 +1,48 @@
+/images/editorial/when-a-head-turn-brought-the-forest-into-focus.jpg:
+  base: /images/story-covers/when-a-head-turn-brought-the-forest-into-focus
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Two plans of the same dotted landscape surround a viewer. The brighter wedge points ahead in the first view and rotates
+    left with the head in the second.
+/images/editorial/playing-the-wind-in-le-mouvement-de-l-air.jpg:
+  base: /images/story-covers/playing-the-wind-in-le-mouvement-de-l-air
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Two control curves peak on either side of the moment an arm pauses, showing how an earlier or later gust can change
+    the apparent relationship between a dancer and projected particles.
+/images/editorial/the-fourth-surface-in-ryoichi-kurokawas-unfold.jpg:
+  base: /images/story-covers/the-fourth-surface-in-ryoichi-kurokawas-unfold
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Three cyan image planes sit beside a viewer encircled by violet sound waves. Orange ripples beneath their feet mark
+    the vibrating floor in a conceptual diagram of unfold.
+/images/editorial/the-water-behind-joanie-lemerciers-constellations.jpg:
+  base: /images/story-covers/the-water-behind-joanie-lemerciers-constellations
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Two identical cyan rings appear on a dark field. Adding a grey field around the second ring reveals the rectangular
+    area that carries the image.
+/images/editorial/how-ryoji-ikedas-data-verse-fit-the-room.jpg:
+  base: /images/story-covers/how-ryoji-ikedas-data-verse-fit-the-room
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Four enlarged patches have alternating light and dark lines one, two, four and eight source pixels wide. Each dark
+    gap matches the width of its adjacent light line.
 # Original covers remain available to browsers without WebP support.
 "/images/editorial/how-thomas-wilfred-wrote-a-score-for-light.jpg":
   base: /images/story-covers/how-thomas-wilfred-wrote-a-score-for-light
