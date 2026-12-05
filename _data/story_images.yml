@@ -206,6 +206,54 @@
   width: 1344
   height: 896
   alt: A wall of video monitors displaying colorful signals.
+/images/editorial/what-leaves-the-bomebox-midi-port.jpg:
+  base: /images/story-covers/what-leaves-the-bomebox-midi-port
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Two alternative MIDI paths carry the same incoming channel 1, controller 16, value 96 message. Forwarding preserves
+    it. Translation changes the outgoing message to channel 3, controller 23, while retaining value 96.
+/images/editorial/the-delay-between-a-gesture-and-its-projection.jpg:
+  base: /images/story-covers/the-delay-between-a-gesture-and-its-projection
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: A timing diagram shows a physical crossing at recorded frame zero and its projected crossing four intervals later.
+    At an illustrative recording rate of 240 frames per second, the interval is 16.7 milliseconds. This is a hypothetical
+    example, not a hardware measurement.
+/images/editorial/the-table-behind-memo-aktens-learning-to-see.jpg:
+  base: /images/story-covers/the-table-behind-memo-aktens-learning-to-see
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Original conceptual study of Learning to See. Three panels share one coarse composition. The first shows soft greyscale
+    masses, the second fills their shared outline with cyan wave motifs, and the third fills it with coral flower symbols.
+    The figure states that its patterns are invented and no neural model was run.
+/images/editorial/how-robert-henke-played-an-80-column-screen.jpg:
+  base: /images/story-covers/how-robert-henke-played-an-80-column-screen
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Original schematic of two 80-column, 25-row character grids. A bar of 60 occupied positions stays in place as a second
+    bar adds 60 more. An enlarged eight-by-eight dot matrix represents one whole character, illustrating how a new instruction
+    can alter an existing image.
+/images/editorial/what-a-glitch-remembers-in-floralia.jpg:
+  base: /images/story-covers/what-a-glitch-remembers-in-floralia
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Two dark green panels show an invented angular plant intact, then separated into displaced triangular fragments around
+    a faint stem. Fixed frames and three pale pink signal breaks illustrate how a changed image can retain traces of its source.
 "/images/bright-festival-florence-2023.jpg":
   base: /images/story-covers/bright-festival-florence-2023
   widths: [480, 900]
