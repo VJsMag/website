@@ -119,3 +119,27 @@
   width: 1440
   height: 810
   alt: "Three luminous Lissajous curves in amber, teal and violet share a 3:2 frequency ratio at different phase offsets."
+"/images/editorial/bring-a-guest-vj-into-resolume-over-ndi.jpg":
+  base: /images/story-covers/bring-a-guest-vj-into-resolume-over-ndi
+  widths: [480, 960]
+  width: 1440
+  height: 823
+  alt: "A wired switch carries Source B from the guest laptop to the house laptop. Both display frame 217, and an amber panel on the house screen holds its local loop."
+"/images/editorial/where-did-the-missing-frame-go.jpg":
+  base: /images/story-covers/where-did-the-missing-frame-go
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Three frames numbered 044, 045 and 046 show a clock hand advancing by one tick at a time."
+"/images/editorial/where-two-projectors-share-the-same-320-pixels.jpg":
+  base: /images/story-covers/where-two-projectors-share-the-same-320-pixels
+  widths: [480, 960]
+  width: 1440
+  height: 864
+  alt: "A teal projector field and an amber field meet on a wall, with three alignment targets in the shared 320-pixel strip."
+"/images/editorial/when-one-midi-fader-moves-the-wrong-layer.jpg":
+  base: /images/story-covers/when-one-midi-fader-moves-the-wrong-layer
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A fader labeled GRAIN follows the textured layer as it moves from the lower slot to the upper slot. The TITLES layer stays independent."
