@@ -18,7 +18,7 @@ layout: default
           {% if page.event_dates %}
           <span class="article__date">Event · {{ page.event_dates | escape }}</span>
           {% else %}
-          <span class="article__date">•<time datetime="{{ page.date | date_to_xmlschema }}">{% assign date_format = site.minima.date_format | default: "%d %-b, %Y" %}{{ page.date | date: date_format }}</time></span>
+          <span class="article__date">{% if page.archive_date_label %}{{ page.archive_date_label | escape }} · {% else %}•{% endif %}<time datetime="{{ page.date | date_to_xmlschema }}">{% assign date_format = site.minima.date_format | default: "%d %-b, %Y" %}{{ page.date | date: date_format }}</time></span>
           {% endif %}
         </div>
   
