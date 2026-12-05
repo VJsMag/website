@@ -1,14 +1,16 @@
 ---
 layout: post
 title: "Who Could Hear Whom in Allan Kaprow’s Hello?"
-description: "In a work broadcast by Boston’s WGBH in 1969, a bank of monitors gave four groups of people a chance to recognize each other. The engineers could send a voice and its owner’s face to different rooms."
-date: 1969-03-23 12:00:00 -0500
-archive_date_label: "Boston broadcast"
+description: "At Whitechapel Gallery in 2016, visitors could hear people in a black-and-white video trying to get through to one another. Allan Kaprow had given the engineers the power to decide who got an answer."
+date: 2016-01-29 12:00:00 +0000
+archive_date_label: "London exhibition opening"
 retrospective_written: "2026-12-05"
 author: guillaumelauzier
 image: "/images/editorial/who-could-hear-whom-in-allan-kaprows-hello.jpg"
 tags: [history, "broadcasting"]
 ---
+
+At the far end of *Electronic Superhighway*, a London exhibition that opened at Whitechapel Gallery on 29 January 2016, people on a television screen kept asking whether anyone could hear or see them. Reviewing the show for *It’s Nice That*, Emily Gosling noticed how familiar that sound was. Curator Omar Kholeif had arranged the exhibition backwards. Someone who started among the social media works and followed the route upstairs eventually reached this black-and-white record of Allan Kaprow’s *Hello*. By then a question familiar to anyone who had ever made a video call had acquired a history. [Whitechapel Gallery’s exhibition archive](https://www.whitechapelgallery.org/exhibitions/electronicsuperhighway/) · [Gosling’s opening-day review](https://www.itsnicethat.com/features/whitechapel-gallery-electronic-superhighway-290116) · [Kholeif on the gallery sequence and *Hello*](https://apollo-magazine.com/omar-kholeif-on-how-the-internet-transformed-art/)
 
 A girl was playing with blocks while her father tried to get her attention through a television link. Eventually she called for him. The father was delighted. The blocks, artist Allan Kaprow remembered, seemed to interest his daughter rather more. Each had found something worth doing with the time the engineers had given them. Only one of those things required a television. [Kaprow’s account in *Art-Rite*, autumn 1974, pp. 17–18](https://monoskop.org/images/f/fc/Art-Rite_7_Video_1974.pdf#page=9)
 
@@ -23,5 +25,7 @@ Sound and picture could travel separately. One group might see a friend’s mout
 ## What the tape could keep
 
 The Getty’s inventory of Kaprow’s papers distinguishes two objects. One is a reel of roughly twenty-nine minutes of unedited black-and-white *Hello* footage made at WGBH in 1968. The other is a short edit prepared for the program broadcast the following year. The longer reel is already a selection from a setup with five cameras. Even an unbroken shot of the father would leave open the question of what his daughter could see and hear during those same seconds. [Getty Research Institute’s descriptions of the two reels](https://www.getty.edu/research/collections/static/pdf/980063.pdf#page=119)
+
+That was one pleasure of encountering *Hello* at the older end of Whitechapel’s exhibition. From the comfort of a gallery you could hear someone calling again and again. Once you understood the set-up, you could listen for a quite different event in the same recording. Who had heard the first call and decided to answer? Who was still waiting for the operator to put a familiar face back on the screen?
 
 There is a rehearsal worth trying with two performers and a pair of monitors. Give each performer a view of the other. Ask one to raise a hand and the other to answer when they see it. Keep the audience’s view steady while an operator briefly interrupts one performer’s return picture. The raised hand stays up. The answering hand comes late. A spectator can see the rhythm change while the audience continues to see the same shot. That is the kind of edit *Hello* invites a VJ to consider. A cut backstage can change what happens in front of the lens.

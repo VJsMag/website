@@ -1,14 +1,18 @@
 ---
 layout: post
 title: "Playing a Wipe on the Amiga Video Toaster"
-description: "A 1990 newspaper review of NewTek’s Video Toaster singled out a Venetian-blind wipe. Its most interesting feature was how slowly you could let the next picture in."
-date: 1990-12-06 12:00:00 -0800
-archive_date_label: "Contemporary review"
+description: "At the Amiga’s thirtieth birthday in Mountain View, a Video Toaster helped put the event on the internet. Its on-screen fader still has something to teach anyone switching a show."
+date: 2015-07-25 12:00:00 -0700
+archive_date_label: "Amiga anniversary weekend opened"
 retrospective_written: "2026-12-05"
 author: guillaumelauzier
 image: "/images/editorial/playing-a-wipe-on-the-amiga-video-toaster.jpg"
 tags: [history, "technology"]
 ---
+
+When the Amiga’s thirtieth-anniversary gathering opened at the Computer History Museum on 25 July 2015, one of the vintage machines had a job. An Amiga 2000 fitted with a Video Toaster helped supply the picture for the weekend’s internet feed. In photographs by Mike Brantley, reproduced in *Epsilon’s World*, the equipment has an audience of its own today. At home that weekend, the audience was watching what came out of it. [The museum’s event report](https://computerhistory.org/blog/amiga-computing-at-the-computer-history-museum/) · [Brantley’s photographs and the account of the streaming setup](https://www.epsilonsworld.com/2015/12/look-back-at-2015-on-amiga.html)
+
+The Saturday schedule put Amiga engineers Ron Nicholson and Joe Decuir on first after the welcome, followed by interface designer RJ Mical. A switcher operator covering a conversation like that has several perfectly good reasons to leave a shot alone. Someone is listening. The audience is laughing. A speaker has finished the sentence but is still holding up the object it describes. The Toaster gave its operator just as much discretion over the next second, when it was time to make the change. [Organiser Bill Borsari’s running order](https://amiga30.com/official-show-schedule/) · [The two days of recorded presentations](https://vitno.org/2015/07/29/amiga-30th-anniversary-in-california-event-photos-and-videos-now-available/)
 
 On 6 December 1990, Richard O’Reilly described a small gesture in the *Los Angeles Times*. An Amiga user chose an icon for a Venetian-blind wipe, then moved the mouse to control how fast one video image replaced another. A wipe that would take a moment to recognize on television had become something a person could stretch over a musical phrase. The choice of effect settled the geometry. The hand still had to settle the timing. [O’Reilly’s contemporary account](https://www.latimes.com/archives/la-xpm-1990-12-06-fi-7870-story.html)
 
@@ -24,4 +28,4 @@ Imagine a dark circle in the outgoing picture and a bright diagonal line waiting
 
 NewTek’s later developer handbook follows the signal back from the main video output. Two selected sources feed a digitally controlled fader. It can choose either source or a mixture, changing the proportion as the picture is drawn. That lets one part of the frame show the outgoing signal while another shows the incoming one. A broad dissolve applies a similar mixture across the picture. A wipe distributes different choices across it. The image halfway through a move can have a composition worth holding in its own right. [Daniel Wolf’s engineering notes for NewTek](https://discreetfx.com/documents/NewTekVideoToasterDevelopersHandbook.pdf#page=11)
 
-Try O’Reilly’s example with two simple sources on a current switcher. Run the wipe at an even speed once. On the second pass, stop when the new shape is legible but still incomplete. Keep your hand still while the music carries on. Then finish the move on a sound you can identify again. The July 1991 review describes both a timed automatic transition and a manual on-screen T-bar. Repeating the same change both ways reveals what the hand contributes. Once the audience can guess the next picture, the last part of the wipe becomes a decision about how long to keep them waiting. [The contemporary account of manual and automatic operation](https://www.worldradiohistory.com/Archive-All-Music/Electronic-Musician/1991/Electronic-Musician-1991-07.pdf#page=100)
+Try O’Reilly’s example with two simple sources on a current switcher. Use a wide shot of a speaking space and a close-up of the object on the table, the sort of choice a technical demonstration invites. Run the wipe at an even speed once. On the second pass, stop when the new shape is legible but still incomplete. Keep your hand still while the music carries on. Then finish the move on a sound you can identify again. The July 1991 review describes both a timed automatic transition and a manual on-screen T-bar. Repeating the same change both ways reveals what the hand contributes. Once the audience can guess the next picture, the last part of the wipe becomes a decision about how long to keep them waiting. [The contemporary account of manual and automatic operation](https://www.worldradiohistory.com/Archive-All-Music/Electronic-Musician/1991/Electronic-Musician-1991-07.pdf#page=100)
