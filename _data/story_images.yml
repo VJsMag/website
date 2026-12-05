@@ -233,3 +233,33 @@
   width: 1440
   height: 864
   alt: "A dotted path crosses three teal diamonds as the button is held. Orange pulses represent the musical phrase triggered when the player lets go."
+"/images/editorial/how-to-play-the-eyesy-with-one-foot.jpg":
+  base: /images/story-covers/how-to-play-the-eyesy-with-one-foot
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A foot controller recalls two views of a fading note. One shows the small remaining waveform. The other keeps the larger traces from earlier frames."
+"/images/editorial/the-shot-the-atem-mini-pro-iso-keeps-after-you-cut-away.jpg":
+  base: /images/story-covers/the-shot-the-atem-mini-pro-iso-keeps-after-you-cut-away
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "The camera and animation keep recording on two tracks. The program cuts from the growing ink cloud to moving lines after the second frame."
+"/images/editorial/where-to-measure-a-short-throw.jpg":
+  base: /images/story-covers/where-to-measure-a-short-throw
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "For a 150-inch image, the projector’s rear is 0.52 m from the wall, the front is 1.06 m away, and the mirror is 1.23 m away."
+"/images/editorial/robin-fox-draws-a-shape-and-listens-to-it.jpg":
+  base: /images/story-covers/robin-fox-draws-a-shape-and-listens-to-it
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Two scope traces from the accompanying recording. A 220 Hz signal on each axis draws a circle. Doubling the vertical frequency draws a sideways figure eight."
+"/images/editorial/how-four-datapath-fx4s-fed-sixteen-projectors-in-berlin.jpg":
+  base: /images/story-covers/how-four-datapath-fx4s-fed-sixteen-projectors-in-berlin
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A source frame supplies two landscape crops and one portrait crop to audience screens. The operator sees the full frame, including an unused strip."
