@@ -27,7 +27,7 @@
         {% endfor %}
         </div>
         {% endif %}
-        <span class="article__date">{% if post.event_dates %}Event ended {% else %}•{% endif %}<time datetime="{{ post.date | date_to_xmlschema }}">{% assign date_format = site.minima.date_format | default: "%d %-b, %Y" %}{{ post.date | date: date_format }}</time></span>
+        <span class="article__date">{% if post.event_dates %}Event ended {% elsif post.archive_date_label %}{{ post.archive_date_label | escape }} · {% else %}•{% endif %}<time datetime="{{ post.date | date_to_xmlschema }}">{% assign date_format = site.minima.date_format | default: "%d %-b, %Y" %}{{ post.date | date: date_format }}</time></span>
       </div>
 
       <{{ include.heading | default: "h2" }} class="article__title">
