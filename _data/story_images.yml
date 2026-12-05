@@ -68,6 +68,51 @@
   width: 1440
   height: 810
   alt: "Across three panels, cream terminal marks split into pink and violet echoes above a growing bass waveform."
+/images/editorial/what-stayed-fixed-inside-amon-tobins-isam.jpg:
+  base: /images/story-covers/what-stayed-fixed-inside-amon-tobins-isam
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Two views of the same three cubes compare separate marks on each front face with one diagonal band whose path is implied
+    across the dark gaps.
+/images/editorial/how-skalar-drew-lines-through-kraftwerk.jpg:
+  base: /images/story-covers/how-skalar-drew-lines-through-kraftwerk
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Three winches suspend a tilted disc beside a ray diagram in which a ten degree mirror turn moves the reflected beam
+    through twenty degrees.
+/images/editorial/when-a-dancer-starts-copying-her-digital-partner.jpg:
+  base: /images/story-covers/when-a-dancer-starts-copying-her-digital-partner
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Three cyan poses share a fixed hip position, while three amber copies of one pose move across a grid, distinguishing
+    joint rotation from the whole body’s travel.
+/images/editorial/why-max-cooper-put-a-fleeting-life-first.jpg:
+  base: /images/story-covers/why-max-cooper-put-a-fleeting-life-first
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Four rows connect album positions thirteen, one, fourteen and two to the first four pieces in the Barbican recording.
+    A Fleeting Life moves from thirteen to one.
+/images/editorial/designing-the-knob-in-resolume-wire.jpg:
+  base: /images/story-covers/designing-the-knob-in-resolume-wire
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Three equal grids show the same marked cyan shape at Bloom values zero, one-half and one. Its scale increases from
+    one to two and a half to four, while its clockwise turn increases from zero to 22.5 to 90 degrees.
 "/images/LPM2022-main.jpg":
   base: /images/story-covers/LPM2022-main
   widths: [480, 960]
