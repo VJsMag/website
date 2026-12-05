@@ -53,6 +53,51 @@
   width: 1440
   height: 810
   alt: "Three orange matchboxes trace a dotted path around a recording head with microphones at its ears."
+/images/editorial/what-a-footstep-could-change-in-maotiks-flow.jpg:
+  base: /images/story-covers/what-a-footstep-could-change-in-maotiks-flow
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Three fields show broad parallel waves, a circular ripple centred on a marked position, and their calculated sum. The
+    combined field keeps the broad pattern while bending around the local disturbance.
+/images/editorial/when-nonotak-disappears-from-its-own-show.jpg:
+  base: /images/story-covers/when-nonotak-disappears-from-its-own-show
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Three imagined image states show two pale figures against diagonal lines, the lines alone, then one returning figure,
+    illustrating how performer visibility can direct attention.
+/images/editorial/the-missing-pixels-in-a-kinect-silhouette.jpg:
+  base: /images/story-covers/the-missing-pixels-in-a-kinect-silhouette
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Three views compare a synthetic depth field with two masks. A zero-valued rectangle appears in a mask that keeps values
+    below 2500, then disappears when the rule also requires a positive depth value.
+/images/editorial/the-viewpoint-behind-deadmau5s-moving-cube.jpg:
+  base: /images/story-covers/the-viewpoint-behind-deadmau5s-moving-cube
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Two rows show the same fixed viewer and virtual point. A flat panel turns between rows, moving the intersection of
+    the sightline along its surface and changing where the luminous mark must appear.
+/images/editorial/when-a-delay-travels-down-tundras-row.jpg:
+  base: /images/story-covers/when-a-delay-travels-down-tundras-row
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Three parallel image planes carry rings of decreasing size. Labels identify the same expanding ring now, one interval
+    earlier and two intervals earlier.
 "/images/hero_sp.jpg":
   base: /images/story-covers/hero_sp
   widths: [480, 960]
