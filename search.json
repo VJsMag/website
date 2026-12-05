@@ -8,8 +8,13 @@ layout: null
     {
       "title": {{ post.title | jsonify }},
       "url": {{ post.url | relative_url | jsonify }},
+      {% if post.event_dates %}
+      "date": {{ post.date | date_to_long_string | prepend: 'Event ended ' | jsonify }},
+      "event_end": {{ post.date | date: '%Y-%m-%d' | jsonify }},
+      {% else %}
       "date": {{ post.date | date_to_long_string | jsonify }},
       "published": {{ post.date | date: '%Y-%m-%d' | jsonify }},
+      {% endif %}
       "image": {% if post.image %}{{ post.image | relative_url | jsonify }}{% else %}null{% endif %},
       "thumbnail": {% if cover %}{{ cover.base | append: '-' | append: cover.widths.first | append: '.webp' | relative_url | jsonify }}{% else %}null{% endif %},
       "tags": {{ post.tags | jsonify }},
