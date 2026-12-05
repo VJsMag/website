@@ -1,0 +1,6 @@
+Row,Input device,Controller bank,Physical label,Channel,Message type,Control number,Mode,Control and target,Expected result,Test action,Observed result,Pass or revise
+Worked example,Replace with your device,A,GRAIN,1,CC,21,Absolute,Opacity / This Layer / GRAIN,Grain fades while title remains,Select TITLES and reorder GRAIN before fading,,
+Your mapping 1,,,,,,,,,,,,
+Your mapping 2,,,,,,,,,,,,
+Your mapping 3,,,,,,,,,,,,
+Your mapping 4,,,,,,,,,,,,
