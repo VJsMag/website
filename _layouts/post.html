@@ -15,7 +15,11 @@ layout: default
           {% endfor %}
           </div>
           {% endif %}
+          {% if page.event_dates %}
+          <span class="article__date">Event · {{ page.event_dates | escape }}</span>
+          {% else %}
           <span class="article__date">•<time datetime="{{ page.date | date_to_xmlschema }}">{% assign date_format = site.minima.date_format | default: "%d %-b, %Y" %}{{ page.date | date: date_format }}</time></span>
+          {% endif %}
         </div>
   
         {% if page.title %}
@@ -27,7 +31,7 @@ layout: default
         {% endif %}
         {% assign writer = site.authors | where: 'username', page.author | first %}
         {% if writer %}
-          <p class="post__byline">By <a href="{{ writer.url | relative_url }}">{{ writer.name | escape }}</a></p>
+          <p class="post__byline">By <a href="{{ writer.url | relative_url }}">{{ writer.name | escape }}</a>{% if page.retrospective_written %} · Retrospective written <time datetime="{{ page.retrospective_written | escape }}">{{ page.retrospective_written | date: '%-d %B %Y' }}</time>{% endif %}</p>
         {% endif %}
       </div>
 

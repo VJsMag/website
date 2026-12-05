@@ -143,3 +143,27 @@
   width: 1440
   height: 810
   alt: "A fader labeled GRAIN follows the textured layer as it moves from the lower slot to the upper slot. The TITLES layer stays independent."
+"/images/editorial/six-minutes-on-a-split-screen-at-vj-torna-mexico-city.jpg":
+  base: /images/story-covers/six-minutes-on-a-split-screen-at-vj-torna-mexico-city
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Coral rings and turquoise tiles share a split screen above a six-minute music track. Original illustration of the VJ battle format."
+"/images/editorial/flamenco-riggers-and-the-live-remix-at-sonar-2019.jpg":
+  base: /images/story-covers/flamenco-riggers-and-the-live-remix-at-sonar-2019
+  widths: [480, 960]
+  width: 1440
+  height: 864
+  alt: "Two overlapping paper signs place the words FLAMENCO and RIGGERS above the same ending, IS NOT A CRIME. An original editorial illustration."
+"/images/editorial/four-minutes-on-the-palace-at-imapp-bucharest-2019.jpg":
+  base: /images/story-covers/four-minutes-on-the-palace-at-imapp-bucharest-2019
+  widths: [480, 960]
+  width: 1440
+  height: 864
+  alt: "An orange orbit and a gold moon cross a stepped blue façade. Dark windows interrupt the image. Original illustration of an architectural projection mask."
+"/images/editorial/when-the-screen-left-the-wall-at-mutek-montreal-2024.jpg":
+  base: /images/story-covers/when-the-screen-left-the-wall-at-mutek-montreal-2024
+  widths: [480, 960]
+  width: 1440
+  height: 864
+  alt: "Two violet arms reach toward green and amber screens filled with concentric rings. Original illustration inspired by the wearable screens in Second Self."
