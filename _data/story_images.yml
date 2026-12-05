@@ -1,4 +1,28 @@
 # Original covers remain available to browsers without WebP support.
+"/images/editorial/how-thomas-wilfred-wrote-a-score-for-light.jpg":
+  base: /images/story-covers/how-thomas-wilfred-wrote-a-score-for-light
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A translucent amber ribbon curls into a bright loop against a blue-violet field."
+"/images/editorial/how-the-philips-pavilion-coloured-the-shadows.jpg":
+  base: /images/story-covers/how-the-philips-pavilion-coloured-the-shadows
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Blue light reflects from a curved wall with a red sun onto a projected face across the room."
+"/images/editorial/the-night-jeannie-steele-danced-inside-her-own-movement.jpg":
+  base: /images/story-covers/the-night-jeannie-steele-danced-inside-her-own-movement
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A figure in three poses crosses a dotted arc. Its charcoal strokes separate in mid-leap, shown in rust red, and gather at the landing."
+"/images/editorial/when-renick-bells-kick-drum-shook-the-type.jpg":
+  base: /images/story-covers/when-renick-bells-kick-drum-shook-the-type
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Across three panels, cream terminal marks split into pink and violet echoes above a growing bass waveform."
 "/images/LPM2022-main.jpg":
   base: /images/story-covers/LPM2022-main
   widths: [480, 960]
