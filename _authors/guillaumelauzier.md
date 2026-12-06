@@ -3,6 +3,7 @@ username: guillaumelauzier
 name: Guillaume Lauzier
 image: '/images/100.jpg'
 location: Geneva, Switzerland
+role: Founder and editor
 website: https://guillaumelauzier.com
 facebook: https://www.facebook.com/guilauzier
 twitter: https://twitter.com/guilauzier

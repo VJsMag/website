@@ -1,0 +1,14 @@
+# Main navigation, in masthead order. "id" matches the section the page belongs to.
+main:
+  - {id: home, title: Home, url: /}
+  - {id: latest, title: Latest, url: /latest/}
+  - {id: topics, title: Topics, url: /tags/}
+  - {id: featured, title: Featured, url: /featured/}
+  - {id: authors, title: Authors, url: /authors/}
+  - {id: about, title: About, url: /about/}
+mag:
+  - {title: Write for VJs Mag, url: /write/}
+  - {title: Send a tip, url: /submit/}
+  - {title: Partners, url: /partners/}
+  - {title: Advertise, url: /advertise/}
+  - {title: Contact, url: /contact/}

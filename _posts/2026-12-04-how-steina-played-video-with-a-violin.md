@@ -6,6 +6,9 @@ date: 2026-12-04 17:01:00 +0300
 author: guillaumelauzier
 image: "/images/how-steina-played-video-with-a-violin.jpg"
 tags: [spotlight]
+key_dates:
+  - {label: "Works discussed", value: "Violin Power, 1970–1978"}
+  - {label: "MIDI violin rig", value: "From 1991"}
 ---
 
 Suppose a violinist could go back to the instant a glass slipped off a table, hold it in midair for a note, then send it sailing back into a hand. For a VJ that sounds like a job for a jog wheel. Steina Vasulka gave some of that work to the strings of a violin. What makes her choices worth studying is how seldom the word *sync* does them justice. Playing in time with a picture and deciding which moment in a picture comes next are quite different pleasures.

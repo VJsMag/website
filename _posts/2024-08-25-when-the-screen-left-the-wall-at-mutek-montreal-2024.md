@@ -8,6 +8,9 @@ retrospective_written: "2026-12-05"
 author: guillaumelauzier
 image: "/images/editorial/when-the-screen-left-the-wall-at-mutek-montreal-2024.jpg"
 tags: [events]
+event_note: "MUTEK Montréal, 25th edition"
+key_dates:
+  - {label: "Performances covered", value: "23 and 24 August 2024", note: "Place des Arts · Société des arts technologiques"}
 ---
 
 Follow Myriam Bleau through the program of MUTEK Montréal, held from 20 to 25 August 2024, and the word *visuals* acquires two quite different meanings. On Friday, 23 August, at Théâtre Maisonneuve, Bleau and Nien Tzu Weng performed *Second Self* with portable LED screens. On Saturday at the Société des arts technologiques, Bleau supplied the visuals for a live set by the Montréal duo Orchestroll. A reader scanning only the names in large type could easily miss the connection. [MUTEK’s 2024 edition archive](https://montreal.mutek.org/en/edition-2024)

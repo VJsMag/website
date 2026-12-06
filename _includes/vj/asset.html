@@ -1,0 +1,23 @@
+{%- comment -%}
+  Download box for page.asset. mode="side" renders the desktop sidebar box (id slate-d);
+  mode="inline" renders the phone and tablet box placed in the story text (id slate).
+  Shows a still and a download link only: video playback lives on VJs TV, not on VJs Mag.
+{%- endcomment -%}
+{%- assign as = page.asset -%}
+{%- if as -%}
+{%- if include.mode == 'inline' -%}
+<section id="slate" class="box box--c asset asset--inline mob-only" aria-labelledby="slate-m-h">
+  <h2 id="slate-m-h" class="label c">{{ as.inline_heading | default: 'Test file · download' }}</h2>
+{%- else -%}
+<section id="slate-d" class="box box--c asset desk-only" aria-labelledby="asset-h">
+  <p class="label c">Download</p>
+  <h2 id="asset-h" class="h-s">{{ as.title | escape }}</h2>
+{%- endif %}
+  {%- if as.poster %}
+  <img src="{{ as.poster | relative_url }}" alt="{{ as.poster_alt | escape }}" width="960" height="540" loading="lazy" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000">
+  {%- endif %}
+  <p class="meta">{% if include.mode == 'inline' %}{{ as.short_meta | default: as.meta }}{% else %}{{ as.meta }}{% endif %}</p>
+  <a class="btn" href="{{ as.file | relative_url }}" download>{{ as.download_label | default: 'Download' }}</a>
+  {%- if as.note and include.mode != 'inline' %}<p class="meta">{{ as.note }}</p>{% endif %}
+</section>
+{%- endif -%}

@@ -1,41 +1,30 @@
 ---
 layout: default
 ---
-
-<!-- begin page -->
-<div class="container">
-
-  <article class="page">
-    <div class="page__head">
-      <div class="page__info">
-        <h1 class="page__title">{{ page.title | escape }}</h1>
-        {% if page.description %}
-        <div class="page__description">{{ page.description }}</div>
-        {% endif %}
-      </div>
-    
-      {% if page.video_embed %}
-      <div class="page-video">
-        <div class="page-video__wrap">
-          <iframe src="{{ page.video_embed | escape }}" title="{{ page.title | escape }} video" loading="lazy" width="640" height="360" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
-        </div>
-      </div>
-    
-      {% else %}
-    
-      {%if page.image %}
-      <div class="page-image">
-        <img src="{{ page.image | relative_url | escape }}" alt="{{ page.image_alt | default: '' | escape }}" fetchpriority="high">
-      </div>
-      {% endif %}
-    
-      {% endif %}
-    </div>
-
-    <div class="page__content">
+<div class="wrap page-main">
+  {%- if page.breadcrumb %}
+  <nav aria-label="Breadcrumb" class="meta crumbs">{% for c in page.breadcrumb %}<a href="{{ c.url | relative_url }}">{{ c.title | escape }}</a> › {% endfor %}{{ page.title | escape }}</nav>
+  {%- endif %}
+  <header class="page-head">
+    {%- if page.kicker %}<p class="label {{ page.kicker_class | default: 'c' }}">{{ page.kicker | escape }}</p>{% endif %}
+    <h1 class="h-l">{{ page.heading | default: page.title | escape }}</h1>
+    {%- if page.lead %}<p class="deck deck--s">{{ page.lead }}</p>{% endif %}
+  </header>
+  {%- if page.toc %}
+  <div class="cols">
+    <nav class="side box" aria-label="On this page" style="max-width: 360px">
+      <p class="label">On this page</p>
+      <ol class="toc-list">
+        {%- for item in page.toc %}<li><a href="{{ item.href }}">{{ item.label | escape }}</a></li>{% endfor %}
+      </ol>
+    </nav>
+    <article class="main prose">
       {{ content }}
-    </div>
+    </article>
+  </div>
+  {%- else %}
+  <article class="prose{% if page.fold_sections %} steps-doc{% endif %}"{% if page.fold_sections %} data-fold{% endif %}>
+    {{ content }}
   </article>
-
+  {%- endif %}
 </div>
-<!-- end page -->

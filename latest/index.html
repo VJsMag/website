@@ -1,26 +1,12 @@
 ---
 layout: default
 title: Latest
-description: Explore the VJs Mag archive of live visuals, festival coverage, artist stories and audiovisual technology, newest first.
+description: Every VJs Mag story, newest written first. Retrospectives and event reports show when it happened and when we wrote about it.
 ---
-
-<section class="hero hero--left">
-  <div class="container">
-    <h1 class="hero__title">{{ page.title }}</h1>
-    <p class="listing-description">{{ site.posts.size }} {% if site.posts.size == 1 %}article{% else %}articles{% endif %} in the archive, newest first.</p>
-  </div>
-</section>
-
-<section class="section" aria-label="Latest articles">
-  <div class="container">
-    {% assign articles = paginator.posts | default: site.posts %}
-    <div class="row">
-      {% for post in articles %}
-        <div class="col col-4 col-d-6 col-t-12">
-          {% include article.html %}
-        </div>
-      {% endfor %}
-    </div>
-    {% include pagination.html %}
-  </div>
-</section>
+<div class="wrap page-main" style="gap: 24px">
+  <header class="page-head">
+    <h1 class="h-l">Latest</h1>
+    <p class="deck deck--s">All {{ site.posts.size }} stories, newest written first. Retrospectives and event reports carry two dates: when it happened and when we wrote about it. Switch to <b>Historical date</b> to read the archive in the order things happened.</p>
+  </header>
+  {% include vj/story-list.html page=paginator.page base="/latest/" paged_path="/latest/page/" types=true %}
+</div>

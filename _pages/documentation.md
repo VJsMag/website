@@ -1,8 +1,15 @@
 ---
 layout: page
-title: Documentation
+title: Publishing reference
 permalink: /documentation/
 image:
+kicker: Contribute
+kicker_class: m
+description: Steps, formatting and the revenue model for contributors whose pitch has been accepted.
+lead: 'For contributors whose pitch has been accepted. New here? <a href="/write/">Start with the pitch</a>.'
+fold_sections: true
+breadcrumb:
+  - {title: "Write for VJs Mag", url: "/write/"}
 ---
 Welcome to VJs Mag, your platform for sharing insights, articles, and visual content about the vibrant world of VJing and audiovisual art forms. To ensure your contributions reach our audience effectively, it is essential to understand the process of publishing documentation on our platform. This guide will walk you through the necessary steps and best practices for creating and publishing your work on VJs Mag.
 

@@ -1,60 +1,64 @@
 ---
 layout: default
 title: Topics
-description: Browse the VJs Mag archive by topic.
+description: Browse VJs Mag stories by topic, one topic at a time.
 permalink: /tags/
 ---
+{%- capture topic_keys -%}{% for t in site.tags %}{{ 1000 | minus: t[1].size }}|{{ t[0] }}~{% endfor %}{%- endcapture -%}
+{%- assign topics = topic_keys | split: '~' | sort -%}
+<div class="wrap page-main" style="gap: 28px" data-topics data-topics-url="{{ page.url | relative_url }}">
+  <header class="page-head" style="max-width: 820px">
+    <h1 class="h-l">Topics</h1>
+    <p class="deck deck--s">{{ site.posts.size }} stories across {{ site.tags.size }} topics. Pick one to list its stories, 12 at a time. A story filed under several topics still appears only once on each page.</p>
+  </header>
 
-{% assign topics = site.tags | sort %}
-<section class="section tags">
-  <div class="container">
-    <h1 class="tags__title">{{ page.title }}</h1>
-    {% if topics.size > 0 %}
-      <nav class="topic-list" aria-label="Filter articles by topic">
-        <a href="{{ page.url | relative_url }}" aria-current="page">All topics</a>
-        {% for entry in topics %}
-          {% assign topic = entry[0] %}
-          <a href="#topic-{{ forloop.index }}" data-filter-url="{{ page.url | relative_url }}?tag={{ topic | url_encode }}" data-topic="{{ topic | escape }}">{{ topic | capitalize | escape }}</a>
-        {% endfor %}
-      </nav>
-      <p id="unknown-topic" hidden>This topic has no articles. Browse the available topics below.</p>
-      {% for entry in topics %}
-        {% assign topic = entry[0] %}
-        {% assign articles = site.tags[topic] %}
-        <section class="tags__inner" id="topic-{{ forloop.index }}" data-topic="{{ topic | escape }}">
-          <h2 class="tag__title">{{ topic | capitalize | escape }} <span class="tag__counter">{{ articles.size }} {% if articles.size == 1 %}article{% else %}articles{% endif %}</span></h2>
-          <div class="row">
-            {% for post in articles %}
-              <div class="col col-4 col-d-6 col-t-12">
-                {% include article.html heading="h3" %}
-              </div>
-            {% endfor %}
-          </div>
-        </section>
-      {% endfor %}
-    {% else %}
-      <p>No topics have been published yet. <a href="{{ '/latest/' | relative_url }}">Browse the archive</a>.</p>
-    {% endif %}
+  <div class="chips t-chips" role="group" aria-label="Choose a topic">
+    <a class="chip" href="{{ page.url | relative_url }}" data-topic="" aria-current="page">All topics</a>
+    {%- for key in topics -%}
+      {%- assign parts = key | split: '|' -%}{%- assign n = 1000 | minus: parts[0] -%}
+      <a class="chip" href="{{ page.url | relative_url }}?topic={{ parts[1] | url_encode }}" data-topic="{{ parts[1] | escape }}">{{ parts[1] | capitalize | escape }} <span class="n">{{ n }}</span></a>
+    {%- endfor -%}
   </div>
-</section>
-<script>
-  document.querySelectorAll('.topic-list [data-filter-url]').forEach(link => {
-    link.href = link.dataset.filterUrl;
-  });
 
-  const requestedTopic = new URLSearchParams(window.location.search).get('tag');
-  if (requestedTopic) {
-    const groups = Array.from(document.querySelectorAll('.tags__inner[data-topic]'));
-    const selected = groups.find(group => group.dataset.topic.toLowerCase() === requestedTopic.toLowerCase());
-    if (selected) {
-      groups.forEach(group => { group.hidden = group !== selected; });
-      document.querySelectorAll('.topic-list a').forEach(link => {
-        if (link.dataset.topic === selected.dataset.topic) link.setAttribute('aria-current', 'page');
-        else link.removeAttribute('aria-current');
-      });
-    } else {
-      const message = document.getElementById('unknown-topic');
-      if (message) message.hidden = false;
-    }
-  }
-</script>
+  <div class="t-select field" data-js hidden>
+    <label for="topic-select">Topic</label>
+    <select id="topic-select">
+      <option value="">All topics</option>
+      {%- for key in topics -%}
+        {%- assign parts = key | split: '|' -%}{%- assign n = 1000 | minus: parts[0] -%}
+        <option value="{{ parts[1] | escape }}">{{ parts[1] | capitalize | escape }} ({{ n }})</option>
+      {%- endfor -%}
+    </select>
+  </div>
+
+  <div class="warn" role="alert" data-unknown hidden>
+    <p class="h-s">There is no topic called “<span data-requested></span>”</p>
+    <p>The link may use an old topic name. Choose one of the {{ site.tags.size }} topics below, or <a href="{{ '/search/' | relative_url }}">search the stories</a>.</p>
+  </div>
+
+  <section aria-labelledby="sel-h" class="stack-s" data-selected hidden>
+    <div class="t-head">
+      <h2 id="sel-h" class="sec" tabindex="-1" data-selected-name></h2>
+      <a class="btn ghost" href="{{ page.url | relative_url }}" data-reset>Show all topics</a>
+    </div>
+    <div class="story-list" data-story-list data-index="{{ '/stories.json' | relative_url }}" data-page="1" data-base="{{ page.url | relative_url }}" data-types="true" data-defer>
+      <div class="sl-bar">
+        <p class="sl-sum" tabindex="-1" aria-live="polite" data-sum></p>
+        <div class="chips" role="group" aria-label="Order" data-sorts hidden></div>
+      </div>
+      <div class="chips sl-types" role="group" aria-label="Story type" data-typechips hidden></div>
+      <ol class="sl-grid" data-items></ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="all-h" class="stack" style="gap: 14px" data-overview>
+    <h2 id="all-h" class="sec sec-head">All topics</h2>
+    <ul class="tiles">
+      {%- for key in topics -%}
+        {%- assign parts = key | split: '|' -%}{%- assign n = 1000 | minus: parts[0] -%}
+        <li><a class="tile" href="{{ page.url | relative_url }}?topic={{ parts[1] | url_encode }}" data-topic="{{ parts[1] | escape }}">{{ parts[1] | capitalize | escape }}<span>{{ n }} {% if n == 1 %}story{% else %}stories{% endif %}</span></a></li>
+      {%- endfor -%}
+    </ul>
+    <noscript><p class="meta">Topic lists need JavaScript. You can read every story in <a href="{{ '/latest/' | relative_url }}">Latest</a>.</p></noscript>
+  </section>
+</div>

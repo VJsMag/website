@@ -1,0 +1,17 @@
+---
+layout: null
+sitemap: false
+---
+{%- comment -%} Story index for the story lists, topics and search. Dates are written out as readers see them. {%- endcomment -%}
+[
+{%- for post in site.posts -%}
+{%- include vj/story-type.html post=post -%}
+{%- capture dt -%}
+{%- if st_type == 'event' -%}[["Event dates",{{ post.event_dates | jsonify }}],["Written",{{ post.retrospective_written | date: '%-d %B %Y' | jsonify }}]]
+{%- elsif st_type == 'retro' -%}[["Historical date",{{ post.date | date: '%-d %B %Y' | append: ' · ' | append: post.archive_date_label | jsonify }}],["Written",{{ post.retrospective_written | date: '%-d %B %Y' | jsonify }}]]
+{%- else -%}[["Published",{{ post.date | date: '%-d %B %Y' | jsonify }}]]
+{%- endif -%}
+{%- endcapture -%}
+{"t":{{ post.title | jsonify }},"u":{{ post.url | relative_url | jsonify }},"d":{{ post.description | strip_html | jsonify }},"a":{{ post.author | jsonify }},"g":{{ post.tags | join: '|' | downcase | split: '|' | jsonify }},"y":"{{ st_type }}","l":"{{ st_name }}","w":"{{ st_w }}","h":"{{ st_h }}","m":{{ st_min }},"dt":{{ dt }}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]

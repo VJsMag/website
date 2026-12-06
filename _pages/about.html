@@ -1,0 +1,37 @@
+---
+layout: default
+title: About VJs Mag
+description: VJs Mag is a digital publication dedicated to exploring and promoting audiovisual art forms, founded by Guillaume Lauzier in 2013.
+permalink: /about/
+image: '/images/mapping-festival-2011-6.jpg'
+---
+{%- assign founder = site.authors | where: 'username', 'guillaumelauzier' | first -%}
+{%- assign archive_n = site.posts | where_exp: 'p', 'p.retrospective_written' | size -%}
+<div class="wrap page-main">
+  <header class="page-head" style="max-width: 900px; gap: 14px">
+    <p class="label c">About</p>
+    <h1 class="h-xl">A magazine for audiovisual art, made by people who perform it</h1>
+    <p class="deck">Guillaume Lauzier started VJs TV in 2011 and VJs Mag in 2013 out of a passion for VJing. The magazine explores and promotes audiovisual art forms.</p>
+  </header>
+  <figure class="bleed">
+    <img src="{{ '/images/mapping-festival-2011-6.jpg' | relative_url }}" alt="A crowd faces a stage framed by angular white light sculptures and blue projection." width="1400" height="934" style="width: 100%; height: clamp(260px, 42vw, 620px); object-fit: cover">
+    <figcaption class="cap">Mapping Festival, Geneva, 2011. Photograph © Guillaume J. Lauzier.</figcaption>
+  </figure>
+  <div class="cols">
+    <div class="main prose">
+      <p>Our team is made up of artists, professionals and enthusiasts who care about the meeting of sound and visual media. We want to give creators and audiences a place to connect, share knowledge and discover new work.</p>
+      <p>We publish interviews with people who shape the field, reviews of new tools and technology, profiles of emerging artists, practical guides, and retrospectives that look back at performances with the dates kept straight.</p>
+      <p>Anyone can contribute. Articles arrive through a transparent process on GitHub, and contributors share in the revenue their work earns. <a href="{{ '/write/' | relative_url }}">Read how contributing works</a>.</p>
+    </div>
+    <aside class="side box stack">
+      <h2 class="sec">At a glance</h2>
+      <dl class="glance">
+        <dt class="label">VJs TV</dt><dd>Founded 2011</dd>
+        <dt class="label">VJs Mag</dt><dd>Founded 2013</dd>
+        <dt class="label">Founder</dt><dd><a href="{{ founder.url | relative_url }}">{{ founder.name }}</a>, Geneva</dd>
+        <dt class="label">Stories</dt><dd>{{ site.posts.size }}, including {{ archive_n }} retrospectives and event reports</dd>
+      </dl>
+      <p class="s16"><a href="{{ '/contact/' | relative_url }}">Contact the editors</a></p>
+    </aside>
+  </div>
+</div>

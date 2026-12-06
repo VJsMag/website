@@ -1,93 +1,140 @@
 ---
 layout: default
 ---
+{%- include vj/story-type.html post=page -%}
+{%- assign writer = site.authors | where: 'username', page.author | first -%}
+{%- assign first_topic = page.tags | first -%}
+{%- capture kicker -%}{{ st_name }}{% for tag in page.tags %} · {{ tag | capitalize | escape }}{% endfor %}{%- endcapture -%}
+{%- assign archive = false -%}{%- if st_type == 'retro' or st_type == 'event' -%}{%- assign archive = true -%}{%- endif -%}
 
-<div class="container">
-  <div class="row">
-    <div class="col col-10 col-w-12">
-      <div class="post__head">
-  
-        <div class="post__meta">
-          {% if page.tags.size >= 1 %}
-          <div class="post__tags">
-          {% for tag in page.tags %}
-            <a href="{{ site.baseurl }}/tags/?tag={{ tag | downcase | url_encode }}" class="post__tag">{{ tag }}</a>
-          {% endfor %}
-          </div>
-          {% endif %}
-          {% if page.event_dates %}
-          <span class="article__date">Event · {{ page.event_dates | escape }}</span>
-          {% else %}
-          <span class="article__date">{% if page.archive_date_label %}{{ page.archive_date_label | escape }} · {% else %}•{% endif %}<time datetime="{{ page.date | date_to_xmlschema }}">{% assign date_format = site.minima.date_format | default: "%d %-b, %Y" %}{{ page.date | date: date_format }}</time></span>
-          {% endif %}
-        </div>
-  
-        {% if page.title %}
-        <h1 class="post__title">{{ page.title | escape }}</h1>
-        {% endif %}
-  
-        {% if page.description %}
-        <p class="post__description">{{ page.description | escape }}</p>
-        {% endif %}
-        {% assign writer = site.authors | where: 'username', page.author | first %}
-        {% if writer %}
-          <p class="post__byline">By <a href="{{ writer.url | relative_url }}">{{ writer.name | escape }}</a>{% if page.retrospective_written %} · Retrospective written <time datetime="{{ page.retrospective_written | escape }}">{{ page.retrospective_written | date: '%-d %B %Y' }}</time>{% endif %}</p>
-        {% endif %}
+{%- capture story_header -%}
+<header class="page-head page-head--wide">
+  <p class="{{ st_cls }}">{{ kicker }}</p>
+  <h1 class="h-xl">{{ page.title | escape }}</h1>
+  {%- if page.description %}<p class="deck">{{ page.description | strip_html | escape }}</p>{% endif %}
+  <div class="byline">
+    {%- if writer and archive == false %}<img src="{{ writer.image | relative_url }}" alt="" width="44" height="44">{% endif %}
+    <p class="meta">{% if writer %}By <a href="{{ writer.url | relative_url }}">{{ writer.name | escape }}</a>{% endif %}{% if archive %} · {{ st_min }} min read{% else %}<br>Published <b><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time></b> · {{ st_min }} min read{% endif %}</p>
+  </div>
+  {%- if page.jump_links %}
+  <nav class="qj" aria-label="Jump to">
+    <span class="qj-l" aria-hidden="true">Jump to</span>
+    {%- for j in page.jump_links %}
+    <a href="{{ j.href }}"><span aria-hidden="true">↓</span>{{ j.label | escape }}</a>
+    {%- endfor %}
+  </nav>
+  {%- endif %}
+  {%- if archive == false and page.key_dates %}
+  <dl class="datepanel datepanel--2" style="margin-top: 6px">
+    {%- for k in page.key_dates %}
+    <div><dt class="label">{{ k.label | escape }}</dt><dd><strong>{{ k.value | escape }}</strong>{% if k.note %}<br><span class="meta">{{ k.note | escape }}</span>{% endif %}</dd></div>
+    {%- endfor %}
+  </dl>
+  {%- endif %}
+</header>
+{%- endcapture -%}
+
+{%- capture story_figure -%}
+{%- if page.image %}
+{% include story-image.html src=page.image image_alt=page.image_alt describe=true sizes="(max-width: 1280px) 100vw, 1200px" priority=true %}
+{%- if page.image_caption %}<figcaption class="cap">{{ page.image_caption | escape }}</figcaption>{% endif %}
+{%- endif %}
+{%- endcapture -%}
+
+<div class="wrap" style="padding-top: 28px">
+  <nav aria-label="Breadcrumb" class="meta crumbs">
+    <a href="{{ '/' | relative_url }}">Home</a> ›
+    {% if archive %}<a href="{{ '/latest/' | relative_url }}">Latest</a> › <a href="{{ '/latest/' | relative_url }}?type={{ st_type }}">{% if st_type == 'event' %}Events{% else %}Retrospectives{% endif %}</a>
+    {%- elsif first_topic %}<a href="{{ '/tags/' | relative_url }}">Topics</a> › <a href="{{ '/tags/' | relative_url }}?topic={{ first_topic | url_encode }}">{{ first_topic | capitalize | escape }}</a>
+    {%- else %}<a href="{{ '/latest/' | relative_url }}">Latest</a>{% endif %}
+  </nav>
+
+  {%- if st_type == 'feature' and page.image %}
+  <div class="story-hero">
+    {{ story_header }}
+    <figure>{{ story_figure }}</figure>
+  </div>
+  {%- else %}
+  <div style="margin-top: 22px">{{ story_header }}</div>
+  {%- endif %}
+
+  {%- if archive %}
+  <dl class="datepanel{% unless page.key_dates %} datepanel--2{% endunless %}">
+    {%- if st_type == 'event' %}
+    <div><dt class="label m">Event dates</dt><dd><strong>{{ page.event_dates | escape }}</strong>{% if page.event_note %}<br><span class="meta">{{ page.event_note | escape }}</span>{% endif %}</dd></div>
+    {%- else %}
+    <div><dt class="label a">Historical date</dt><dd><strong><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d %B %Y' }}</time></strong><br><span class="meta">{{ page.archive_date_label | escape }}</span></dd></div>
+    {%- endif %}
+    {%- for k in page.key_dates %}
+    <div><dt class="label">{{ k.label | escape }}</dt><dd><strong>{{ k.value | escape }}</strong>{% if k.note %}<br><span class="meta">{{ k.note | escape }}</span>{% endif %}</dd></div>
+    {%- endfor %}
+    <div><dt class="label c">Written</dt><dd><strong><time datetime="{{ page.retrospective_written | date: '%Y-%m-%d' }}">{{ page.retrospective_written | date: '%-d %B %Y' }}</time></strong><br><span class="meta">{% if st_type == 'event' %}Report written after the event{% else %}Filed in the archive under its historical date{% endif %}</span></dd></div>
+  </dl>
+  {%- endif %}
+</div>
+
+{%- unless st_type == 'feature' and page.image %}
+<figure class="wrap story-fig">{{ story_figure }}</figure>
+{%- endunless %}
+
+{%- comment -%} Earlier and later stories of the same kind, by historical or published date. {%- endcomment -%}
+{%- if st_type == 'event' -%}
+  {%- assign family = site.posts | where_exp: 'p', 'p.event_dates' -%}
+  {%- assign family_name = 'Event report' -%}
+{%- elsif st_type == 'retro' -%}
+  {%- assign family = site.posts | where_exp: 'p', 'p.archive_date_label' | where_exp: 'p', 'p.event_dates == nil' -%}
+  {%- assign family_name = 'Retrospective' -%}
+{%- else -%}
+  {%- assign family = site.posts | where_exp: 'p', 'p.retrospective_written == nil' -%}
+  {%- assign family_name = 'Story' -%}
+{%- endif -%}
+{%- assign family_size = family | size -%}
+{%- for p in family -%}{%- if p.url == page.url -%}{%- assign fam_i = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+{%- assign later_i = fam_i | minus: 1 -%}{%- assign earlier_i = fam_i | plus: 1 -%}
+{%- assign position = family_size | minus: fam_i -%}
+
+<div class="wrap story-body">
+  {%- if page.asset or page.contents %}
+  <div class="cols">
+    <article class="main prose">
+  {%- else %}
+  <article class="prose prose--c">
+  {%- endif %}
+      {{ content }}
+      {%- if family_size > 1 %}
+      <nav aria-label="More stories" class="box story-nav">
+        <p class="{{ st_cls }}">{{ family_name }} {{ position }} of {{ family_size }} by {% if archive %}historical{% else %}published{% endif %} date</p>
+        {%- if earlier_i < family_size %}{% assign e = family[earlier_i] %}
+        <p>Earlier: <a href="{{ e.url | relative_url }}">{{ e.title | escape }}</a> <span class="meta">· {{ e.date | date: '%-d %B %Y' }}</span></p>
+        {%- endif %}
+        {%- if later_i >= 0 %}{% assign l = family[later_i] %}
+        <p>Later: <a href="{{ l.url | relative_url }}">{{ l.title | escape }}</a> <span class="meta">· {{ l.date | date: '%-d %B %Y' }}</span></p>
+        {%- endif %}
+      </nav>
+      {%- endif %}
+      {%- if page.tags.size > 0 %}
+      <div class="story-end">
+        <p class="label" style="margin-bottom: 10px">Topics</p>
+        <div class="tags-row">{% for tag in page.tags %}<a class="chip chip--s" href="{{ '/tags/' | relative_url }}?topic={{ tag | url_encode }}">{{ tag | capitalize | escape }}</a>{% endfor %}</div>
       </div>
-
-    </div>
+      {%- endif %}
+  {%- if page.asset or page.contents %}
+    </article>
+    <aside class="side asset-side">
+      {%- include vj/asset.html mode="side" -%}
+      {%- if page.contents %}
+      <nav class="box toc" aria-labelledby="jump-h">
+        <h2 id="jump-h" class="label">In this {{ st_name | downcase }}</h2>
+        <ul class="jump">
+          {%- for c in page.contents %}
+          <li{% if c.sub %} class="sub"{% endif %}><a href="{{ c.href }}">{{ c.label | escape }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+      {%- endif %}
+    </aside>
   </div>
+  {%- else %}
+  </article>
+  {%- endif %}
 </div>
-
-<!-- begin post -->
-<div class="container">
-
-  <div class="row">
-    <div class="col col-9 col-w-8 col-d-12">
-      <article class="post">
-    
-        {% if page.video_embed %}
-        <div class="post-video">
-          <div class="post-video__wrap">
-            <iframe src="{{ page.video_embed | escape }}" title="{{ page.title | escape }} video" loading="lazy" width="640" height="360" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
-          </div>
-        </div>
-
-        {% else %}
-
-        {%if page.image %}
-        <div class="post-image">
-          {% include story-image.html src=page.image image_alt=page.image_alt describe=true sizes="(max-width: 1024px) 100vw, 960px" priority=true %}
-        </div>
-        {%endif %}
-
-        {% endif %}
-
-        <div class="post__content">
-          {{ content }}
-        </div>
-
-        {% include share-buttons.html %}
-
-      </article>
-    </div>
-
-    <div class="sidebar-left col col-3 col-w-4 col-d-12">
-      <aside class="sidebar" aria-label="Writer and related topics">
-        {% include sidebar-widgets/widget-post-author.html %}
-        {% include sidebar-widgets/widget-featured-posts.html %}
-        {% include sidebar-widgets/widget-tags.html %}
-      </aside>
-    </div>
-
-  </div>
-</div>
-<!-- end post -->
-
-{% include post-navigation.html %}
-
-{% include related-posts.html %}
-
-{% if site.data.settings.disqus_identifier %}
-  {% include disqus-comments.html %}
-{% endif %}

@@ -2,12 +2,132 @@
 layout: default
 image: '/images/mapping-festival-2023.jpg'
 ---
+{%- comment -%} Lead: newest guide, feature or news story. Retrospectives and events have their own section. {%- endcomment -%}
+{%- assign now_posts = site.posts | where_exp: 'p', 'p.retrospective_written == nil' -%}
+{%- assign lead = now_posts | first -%}
+{%- assign lead_writer = site.authors | where: 'username', lead.author | first -%}
+{%- include vj/story-type.html post=lead -%}
+{%- assign lead_name = st_name -%}{%- assign lead_cls = st_cls -%}{%- assign lead_min = st_min -%}
+{%- assign lead_topic = lead.tags | first -%}
+{%- assign lead_cover = site.data.story_images[lead.image] -%}
 
-{% if site.data.settings.hero.enable %}
-  {% assign lead_story = site.posts | first %}
-  {% include section-hero.html %}
-{% endif %}
+<section class="wrap" style="padding-top: 40px" aria-labelledby="lead-title">
+  <div class="lead">
+    <div class="lead-copy">
+      <p class="{{ lead_cls }}">{{ lead_name }}{% if lead_topic %} · {{ lead_topic | capitalize | escape }}{% endif %}</p>
+      <h1 id="lead-title" class="h-xl"><a href="{{ lead.url | relative_url }}">{{ lead.title | escape }}</a></h1>
+      <p class="deck">{{ lead.description | strip_html | escape }}</p>
+      {%- if lead_writer %}
+      <div class="byline">
+        <img src="{{ lead_writer.image | relative_url }}" alt="" width="44" height="44">
+        <p class="meta">By <a href="{{ lead_writer.url | relative_url }}">{{ lead_writer.name | escape }}</a><br>Published {{ lead.date | date: '%-d %B %Y' }} · {{ lead_min }} min read</p>
+      </div>
+      {%- endif %}
+      <div class="row-wrap" style="margin-top: 4px">
+        <a class="btn" href="{{ lead.url | relative_url }}">Read the {{ lead_name | downcase }}</a>
+        {%- if lead.asset %}
+        <a class="btn ghost" href="{{ lead.asset.file | relative_url }}" download>{{ lead.asset.home_label | default: 'Download the test file' }} <span class="meta">{{ lead.asset.size }}</span></a>
+        {%- endif %}
+      </div>
+    </div>
+    <figure>
+      {% include story-image.html src=lead.image image_alt=lead.image_alt describe=true sizes="(max-width: 900px) 100vw, 720px" priority=true %}
+      {%- if lead.image_caption %}<figcaption class="cap">{{ lead.image_caption | escape }}</figcaption>{% endif %}
+    </figure>
+  </div>
+</section>
 
-{% include section-featured-posts.html %}
-{% include section-tags.html %}
-{% include section-authors.html %}
+<section class="wrap" style="padding-top: 64px" aria-labelledby="new-h">
+  <div class="sec-row">
+    <h2 id="new-h" class="sec">More guides and features</h2><a href="{{ '/latest/' | relative_url }}">All latest stories</a>
+  </div>
+  {%- comment -%} The newest feature first, then the newest guides and news, four in all. {%- endcomment -%}
+  {%- assign rest = now_posts | where_exp: 'p', 'p.url != lead.url' -%}
+  {%- assign first_feature = rest | where_exp: 'p', "p.tags contains 'spotlight'" | first -%}
+  <div class="cards">
+    {%- assign shown = 0 -%}
+    {%- if first_feature %}{% include vj/story-card.html post=first_feature desc=true %}{% assign shown = 1 %}{% endif -%}
+    {%- for p in rest -%}
+      {%- if shown >= 4 %}{% break %}{% endif -%}
+      {%- if first_feature and p.url == first_feature.url %}{% continue %}{% endif -%}
+      {% include vj/story-card.html post=p desc=true %}
+      {%- assign shown = shown | plus: 1 -%}
+    {%- endfor %}
+  </div>
+</section>
+
+<section style="padding-top: 80px" aria-labelledby="stage-h">
+  <img class="band-img" src="{{ '/images/mapping-festival-2011-2.jpg' | relative_url }}" alt="A performer silhouetted against projected green and white panels." width="1400" height="934" loading="lazy">
+  <div class="wrap band">
+    <p class="cap">Mapping Festival, Geneva, 2011. Photograph © Guillaume J. Lauzier.</p>
+    <div class="stack" style="gap: 10px">
+      <h2 id="stage-h" class="sec">Festivals we follow</h2>
+      <p class="muted">AVnode, Chromosphere, Live Cinema Festival, LPM and Mapping Festival support audiovisual performance.</p>
+      <a href="{{ '/partners/' | relative_url }}">Meet our partners</a>
+    </div>
+  </div>
+</section>
+
+{%- include vj/sorted-stories.html -%}
+{%- assign archive_count = 0 -%}{%- assign min_year = 9999 -%}{%- assign max_year = 0 -%}
+{%- for p in site.posts -%}
+  {%- include vj/story-type.html post=p -%}
+  {%- if st_type == 'retro' or st_type == 'event' -%}
+    {%- assign archive_count = archive_count | plus: 1 -%}
+    {%- assign y = p.date | date: '%Y' | plus: 0 -%}
+    {%- if y < min_year %}{% assign min_year = y %}{% endif -%}
+    {%- if y > max_year %}{% assign max_year = y %}{% endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if archive_count > 0 %}
+<section class="wrap" style="padding-top: 80px" aria-labelledby="arch-h">
+  <div class="sec-head stack" style="gap: 10px; margin-bottom: 26px">
+    <p class="label a">From the archive</p>
+    <h2 id="arch-h" class="sec">Retrospectives and event reports</h2>
+    <p class="muted" style="max-width: 70ch">{{ archive_count }} stories about performances, exhibitions and releases from {{ min_year }} to {{ max_year }}. Each shows the date of the event first and the date we wrote about it second.</p>
+  </div>
+  <div class="cards">
+    {%- assign retro_shown = 0 -%}{%- assign event_shown = 0 -%}{%- assign event_post = nil -%}
+    {%- for key in sorted_keys -%}
+      {%- assign key_url = key | split: '|' | last -%}
+      {%- assign p = site.posts | where: 'url', key_url | first -%}
+      {%- include vj/story-type.html post=p -%}
+      {%- if st_type == 'retro' and retro_shown < 3 -%}
+        {% include vj/story-card.html post=p %}
+        {%- assign retro_shown = retro_shown | plus: 1 -%}
+      {%- elsif st_type == 'event' and event_post == nil -%}
+        {%- assign event_post = p -%}
+      {%- endif -%}
+      {%- if retro_shown >= 3 and event_post %}{% break %}{% endif -%}
+    {%- endfor -%}
+    {%- if event_post %}{% include vj/story-card.html post=event_post %}{% endif %}
+  </div>
+  <p style="margin-top: 24px"><a class="btn ghost" href="{{ '/latest/' | relative_url }}">Browse all {{ site.posts.size }} stories</a></p>
+</section>
+{%- endif %}
+
+{%- assign topic_list = site.tags | sort_natural -%}
+{%- capture topic_keys -%}{% for t in site.tags %}{{ t[1].size | plus: 1000 }}|{{ t[0] }}~{% endfor %}{%- endcapture -%}
+{%- assign topic_top = topic_keys | split: '~' | sort | reverse -%}
+<section class="wrap" style="padding-top: 80px" aria-labelledby="top-h">
+  <div class="sec-head stack" style="gap: 16px">
+    <h2 id="top-h" class="sec">Browse by topic</h2>
+    <div class="chips">
+      {%- for key in topic_top limit: 6 -%}
+        {%- assign parts = key | split: '|' -%}{%- assign n = parts[0] | minus: 1000 -%}
+        <a class="chip" href="{{ '/tags/' | relative_url }}?topic={{ parts[1] | url_encode }}">{{ parts[1] | capitalize | escape }} <span class="n">{{ n }}</span></a>
+      {%- endfor -%}
+      <a class="chip" href="{{ '/tags/' | relative_url }}">All {{ site.tags.size }} topics</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top: 80px" aria-labelledby="w-h">
+  <div class="box write-band">
+    <div class="stack-s" style="max-width: 60ch">
+      <h2 id="w-h" class="sec">Write for VJs Mag</h2>
+      <p>Start with a short pitch: who is involved, what happened and why a VJ should care. Drafts and GitHub come later.</p>
+    </div>
+    <div class="row-wrap"><a class="btn mag" href="{{ '/submit/' | relative_url }}?kind=pitch">Pitch a story</a><a class="btn ghost" href="{{ '/write/' | relative_url }}">How contributing works</a></div>
+  </div>
+</section>

@@ -1,0 +1,11 @@
+{%- comment -%} Date lines for include.post; call story-type.html first. {%- endcomment -%}
+{%- assign sd_post = include.post -%}
+<div class="dates">
+{%- if st_type == 'event' -%}
+  <span>Event dates <b>{{ sd_post.event_dates | escape }}</b></span><span>Written <b>{{ sd_post.retrospective_written | date: '%-d %B %Y' }}</b></span>
+{%- elsif st_type == 'retro' -%}
+  <span>Historical date <b>{{ sd_post.date | date: '%-d %B %Y' }}</b>{% unless include.nolabel %} · {{ sd_post.archive_date_label | escape }}{% endunless %}</span><span>Written <b>{{ sd_post.retrospective_written | date: '%-d %B %Y' }}</b></span>
+{%- else -%}
+  <span>Published <b>{{ sd_post.date | date: '%-d %B %Y' }}</b></span>
+{%- endif -%}
+</div>

@@ -1,13 +1,22 @@
 ---
-layout: page
-title: Submit News
+layout: default
+title: Send a tip or pitch
+description: Tell the VJs Mag editors about a performance, festival, release or tool, or pitch a story you want to write.
 permalink: /submit/
-description: Send the editors a link to an audiovisual performance, festival, release, or tool.
 ---
-
-<div class="form-box">
-  {% include editorial-form.html kind="tip" %}
+<div class="wrap page-main">
+  <header class="page-head" style="max-width: 760px">
+    <h1 class="h-l">Send a tip or pitch</h1>
+    <p class="deck deck--s">Tell the editors about a performance, festival, release or tool, or pitch a story you want to write. For questions and corrections, use the <a href="{{ '/contact/' | relative_url }}">contact form</a>.</p>
+  </header>
+  <div class="cols">
+    <div class="main" style="max-width: 760px">
+      {% include editorial-form.html kind="tip" %}
+    </div>
+    <aside class="side box stack" style="gap: 10px; max-width: 380px">
+      <h2 class="sec">Pitching an article?</h2>
+      <p class="s16">Choose “Story pitch”. If the editor says yes, you’ll draft it on GitHub.</p>
+      <p class="s16"><a href="{{ '/write/' | relative_url }}">How contributing works</a></p>
+    </aside>
+  </div>
 </div>
-
-<h2>Write for VJs Mag</h2>
-<p>For an original article, read the <a href="{{ '/documentation/' | relative_url }}">contributor guide</a>. It covers the editorial review process, how to share a private draft with the editor, and how contributors are paid.</p>
