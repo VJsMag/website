@@ -1,3 +1,27 @@
+"/images/editorial/when-the-porthole-turns-into-an-oval.jpg":
+  base: /images/story-covers/when-the-porthole-turns-into-an-oval
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A brass porthole frames the sea. Two output frames show the same round window, first with a key and star at its sides, then enlarged with both objects cropped away."
+"/images/editorial/light-the-clay-leave-the-drawing-dark.jpg":
+  base: /images/story-covers/light-the-clay-leave-the-drawing-dark
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Four labelled shutter cuts enclose a clay bowl at audience left. Across a dark gap, a thin line draws the bowl’s section on a separate projection panel."
+"/images/editorial/three-barcode-cards-for-an-orchard.jpg":
+  base: /images/story-covers/three-barcode-cards-for-an-orchard
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Three cards pair the same tree in winter, blossom and fruit with barcodes 617201, 617202 and 617203. The middle ID followed by Enter selects Bloom."
+"/images/editorial/scratch-a-pinball-across-the-same-brass-line.jpg":
+  base: /images/story-covers/scratch-a-pinball-across-the-same-brass-line
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Two arrows on a control record show the forward and backward scratch. Beside it, a silver pinball sits on a brass stripe at frame 050 with a red bumper ahead."
 "/images/editorial/where-the-blue-enters-the-picture.jpg":
   base: /images/story-covers/where-the-blue-enters-the-picture
   widths: [480, 960]
