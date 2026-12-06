@@ -552,3 +552,27 @@
   width: 1440
   height: 810
   alt: "A source frame supplies two landscape crops and one portrait crop to audience screens. The operator sees the full frame, including an unused strip."
+"/images/editorial/the-last-good-picture-on-a-fibre-run.jpg":
+  base: /images/story-covers/the-last-good-picture-on-a-fibre-run
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A transmitter sends the booth’s SDI picture across one fibre strand. Its loop output and the receiver’s second SDI output feed monitors showing the same crescent and square."
+"/images/editorial/the-third-image-in-a-two-picture-wipe.jpg":
+  base: /images/story-covers/the-third-image-in-a-two-picture-wipe
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A greyscale key fades from a white centre to a black surround. The resulting composite shows a round window of blue contours inside amber stripes."
+"/images/editorial/what-the-guest-laptop-sees-on-hdmi.jpg":
+  base: /images/story-covers/what-the-guest-laptop-sees-on-hdmi
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Video travels from a guest laptop through an emulator to switcher input B. In the opposite direction, the emulator’s preset 8 tells the laptop that 1080p at 60 Hz is supported."
+"/images/editorial/why-the-led-wall-has-a-stripe-on-camera.jpg":
+  base: /images/story-covers/why-the-led-wall-has-a-stripe-on-camera
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A camera frame shows a dark stripe across an LED disc. On a shared 40-millisecond scale at 25 fps, the 180° shutter bar reaches 20 milliseconds and the 90° bar reaches 10."
