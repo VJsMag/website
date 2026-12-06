@@ -1,0 +1,9 @@
+bar,beat,performer_action,expected_36_attacks,expected_38_attacks,expected_upstairs_total,expected_downstairs_total,observed_36_attacks,observed_38_attacks,observed_upstairs_total,observed_downstairs_total,notes
+1,1,Firm A,1,0,1,0,,,,,
+1,2,Rest,0,0,1,0,,,,,
+1,3,Soft A,1,0,2,0,,,,,
+1,4,Rest,0,0,2,0,,,,,
+2,1,B alone,0,1,2,1,,,,,
+2,2,Rest until grace before beat 3,0,0,2,1,,,,,
+2,3,A flam (count grace and accent here),2,0,4,1,,,,,
+2,4,A and B together,1,1,5,2,,,,,
