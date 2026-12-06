@@ -188,6 +188,61 @@
   height: 810
   alt: Three parallel image planes carry rings of decreasing size. Labels identify the same expanding ring now, one interval
     earlier and two intervals earlier.
+/images/editorial/the-extra-axis-in-kraftwerks-3-d-catalogue.jpg:
+  base: /images/story-covers/the-extra-axis-in-kraftwerks-3-d-catalogue
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Original plan-view diagram of three stereoscopic depth positions. Fixed left and right viewpoints look toward one screen.
+    Crossed image positions construct a point in front, coincident positions place it on the screen, and uncrossed positions
+    construct a point behind. Amber and teal identify the left-eye and right-eye views. All distances are labelled illustrative,
+    and the diagram states that it reconstructs no concert hardware or depth cue.
+/images/editorial/checking-two-players-against-one-moving-image.jpg:
+  base: /images/story-covers/checking-two-players-against-one-moving-image
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Two side-by-side diagrams divide one moving diagonal between adjacent left and right outputs. In the first, both halves
+    show frame 24 and the diagonal joins continuously. In the second, the left half shows frame 24 and the right half frame
+    23, creating a step at the unchanged crop boundary. A grid and fixed cross marks remain aligned. Labels identify a constructed
+    content offset of one frame, or 40 milliseconds at 25 frames per second, with no hardware performance measurement.
+/images/editorial/why-dokks-images-had-to-rehearse.jpg:
+  base: /images/story-covers/why-dokks-images-had-to-rehearse
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: An original mathematical study holds a normalised hand-height input at 0.5. Scene A uses a linear rule and draws a
+    circle of radius 90, while Scene B squares the input and draws a circle of radius 65. Both rules begin at radius 40 and
+    end at 140, as shown by their shared response graph. The image explicitly identifies its units and mappings as illustrative,
+    with no Dökk tracking data or software reproduced.
+/images/editorial/playing-the-middle-of-a-video-transition.jpg:
+  base: /images/story-covers/playing-the-middle-of-a-video-transition
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Two graphs compare invented four-second paths from source A to source B. The first progresses steadily from zero to
+    one hundred percent. The second reaches fifty-five percent, holds, retreats to thirty-five percent and then finishes.
+    Both use the same time and progress scales. The figure labels percentages as illustrative control progress rather than
+    measured brightness.
+/images/editorial/the-listener-inside-four-tets-light.jpg:
+  base: /images/story-covers/the-listener-inside-four-tets-light
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Three orthographic views show one invented ring of twenty-four fixed light points. At zero degrees the ring appears
+    circular. From sixty degrees around its side, its width is halved while its height stays the same. From ninety degrees
+    it appears as a vertical line, with some points overlapping. An amber marker identifies the same point in every view.
+    The figure states that it does not reproduce the concert layout.
 "/images/hero_sp.jpg":
   base: /images/story-covers/hero_sp
   widths: [480, 960]
