@@ -672,3 +672,31 @@
   width: 1440
   height: 810
   alt: "A camera frame shows a dark stripe across an LED disc. On a shared 40-millisecond scale at 25 fps, the 180° shutter bar reaches 20 milliseconds and the 90° bar reaches 10."
+
+"/images/editorial/leave-the-umbrella-open-after-the-rain.jpg":
+  base: /images/story-covers/leave-the-umbrella-open-after-the-rain
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A figure holds an orange umbrella in blue rain. Two timing traces show the umbrella opening first and staying up after the rain stops."
+
+"/images/editorial/where-does-the-night-train-go.jpg":
+  base: /images/story-covers/where-does-the-night-train-go
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Two views from the same camera. At mark A, a punched ticket is sharp and the station board is blurred. At mark B, the ticket softens and the word DAWN comes into focus."
+
+"/images/editorial/one-more-bar-printed-on-a-receipt.jpg":
+  base: /images/story-covers/one-more-bar-printed-on-a-receipt
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A receipt carries ONE, MORE and BAR in a vertical column, 32 millimetres apart. Beside it, a dark viewing window exposes MORE with the other words covered."
+
+"/images/editorial/brush-a-trilobite-out-of-the-shale.jpg":
+  base: /images/story-covers/brush-a-trilobite-out-of-the-shale
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A wire brush sweeps a metal lid with a pickup clamped to its edge. A segmented, ochre trilobite appears on a slab of grey shale. A timing diagram shows one long sweep, two short sweeps and two rings with different decays."
