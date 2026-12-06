@@ -735,3 +735,38 @@
   width: 1440
   height: 810
   alt: "Four illustrated CRT screens in two pairs. The first pair changes stripe count to change pitch. The second keeps the stripes constant and compares fingertip and palm contact, which controls volume."
+
+"/images/editorial/the-dancer-who-could-see-the-camera-coming.jpg":
+  base: /images/story-covers/the-dancer-who-could-see-the-camera-coming
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Two overhead views show a dancer turning to face an approaching yellow orb. An arrow marks where the dancer is looking before and after the turn."
+
+"/images/editorial/a-kiss-timed-to-a-moving-line-of-light.jpg":
+  base: /images/story-covers/a-kiss-timed-to-a-moving-line-of-light
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A scanning exercise compares a postcard kept high, the same card lowered halfway across a scan, and the resulting picture with its left half high and its right half low."
+
+"/images/editorial/how-sakamoto-chose-the-hour-of-sunrise.jpg":
+  base: /images/story-covers/how-sakamoto-chose-the-hour-of-sunrise
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Three black-and-white panels show the same grand piano and bench under increasing light. The keyboard and strings gradually become easier to see."
+
+"/images/editorial/the-four-sheets-that-stood-in-for-rios-dancers.jpg":
+  base: /images/story-covers/the-four-sheets-that-stood-in-for-rios-dancers
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "An example choreography chart shows seven crosses in an uneven arc. A second view repeats the same positions on four pale sheets, with circles of light around the crosses."
+
+"/images/editorial/how-a-guitarists-shoulder-became-a-stage.jpg":
+  base: /images/story-covers/how-a-guitarists-shoulder-became-a-stage
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A wide view locates a small platform on a giant guitarist’s shoulder. A magnified view shows the standing figure and the platform edge that a wide shot can lose."
