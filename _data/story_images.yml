@@ -700,3 +700,38 @@
   width: 1440
   height: 810
   alt: "A wire brush sweeps a metal lid with a pickup clamped to its edge. A segmented, ochre trilobite appears on a slab of grey shale. A timing diagram shows one long sweep, two short sweeps and two rings with different decays."
+
+"/images/editorial/where-the-plastic-in-miwa-matreyeks-ocean-came-from.jpg":
+  base: /images/story-covers/where-the-plastic-in-miwa-matreyeks-ocean-came-from
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Two original cue drawings show a paper square leaving a shadow hand, then falling into an upturned palm. A dotted arrow follows each downward movement."
+
+"/images/editorial/who-gets-to-look-away-in-vertigo-sea.jpg":
+  base: /images/story-covers/who-gets-to-look-away-in-vertigo-sea
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Three panels show a harbour gate, a departures board and a wake. One sound line runs beneath all three."
+
+"/images/editorial/why-the-red-outlasted-the-blue-at-revision.jpg":
+  base: /images/story-covers/why-the-red-outlasted-the-blue-at-revision
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Three curves trace a pixel through six feedback passes. The red value declines gradually, green halves each pass and blue falls fastest."
+
+"/images/editorial/who-carried-the-ship-at-the-armory.jpg":
+  base: /images/story-covers/who-carried-the-ship-at-the-armory
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "In an original tabletop exercise, an orange cardboard key casts a larger dark key on a wall. A projected doorframe beside it leaves room for the shadow to turn."
+
+"/images/editorial/why-the-drummers-played-the-glass-in-linz.jpg":
+  base: /images/story-covers/why-the-drummers-played-the-glass-in-linz
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Four illustrated CRT screens in two pairs. The first pair changes stripe count to change pitch. The second keeps the stripes constant and compares fingertip and palm contact, which controls volume."
