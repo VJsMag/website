@@ -26,7 +26,7 @@ Loop the four-second clip below on the playback system. The square starts at twe
 
 {% include vj/vjstv-link.html label="Watch the fibre line-check loop on VJs TV" desc="A white square makes one clockwise orbit around a grey crescent in four seconds." %}
 
-<a href="{{ '/media/editorial/crescent-fibre-line-check.mp4' | relative_url }}" download>Download the silent fibre line-check loop (1920 × 1080, 50 fps, MP4)</a>
+<a href="{{ site.data.settings.vjstv_media }}crescent-fibre-line-check.mp4">Download the silent fibre line-check loop (1920 × 1080, 50 fps, MP4) from VJs TV</a>
 
 With the shutter closed, ask the projectionist to call the direction of travel on the portable monitor. Reverse the square at an unannounced moment and wait for the call to change. Now open the shutter and repeat with someone looking at the projected surface. The first exchange identifies the live feed at the receiver. The second includes the final coax, selected input and projector. Neither requires the crew to judge whether two distant screens changed on exactly the same frame.
 

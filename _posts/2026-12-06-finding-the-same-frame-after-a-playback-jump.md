@@ -24,7 +24,7 @@ The ten-second WAV starts at `00:59:58:00` and finishes at `01:00:07:24`. It car
 
 <a href="{{ '/media/editorial/gate-rehearsal-ltc-25.wav' | relative_url }}" download>Download the mono LTC data track for the dedicated line (48 kHz WAV)</a>
 
-<a href="{{ '/media/editorial/gate-rehearsal-picture-25.mp4' | relative_url }}" download>Download the silent gate animation for Arena (25 fps MP4)</a>
+<a href="{{ site.data.settings.vjstv_media }}gate-rehearsal-picture-25.mp4">Download the silent gate animation for Arena (25 fps MP4) from VJs TV</a>
 
 Choose **SMPTE 1** in the clip’s transport dropdown and enter `01:00:00:00` as its offset. Trigger the clip into a layer ready for rehearsal. The offset assigns an address to the first frame. The VJ still chooses which clip is active. With the WAV playing from its beginning, the playback operator has two seconds to see the clock running before the first address in the animation arrives. [Resolume’s clip transport and offset instructions](https://resolume.com/support/en/smpte)
 

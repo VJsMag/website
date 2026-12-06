@@ -30,7 +30,7 @@ Watch the first handoff with the tail turned off. If the ribbon seems to produce
 
 {% include vj/vjstv-link.html label="Watch the four-second study on VJs TV" desc="Silent four-second study. An amber dot climbs the left tower, crosses the upper ribbon and descends the right tower." %}
 
-The silent study shows the three surfaces as the audience sees them. Watch the patch of darkness above each tower as the dot passes. [Open the four-second loop (MP4)](/assets/media/field-notes/ribbon-and-towers.mp4)
+The silent study shows the three surfaces as the audience sees them. Watch the patch of darkness above each tower as the dot passes. [Open the four-second loop (MP4) on VJs TV]({{ site.data.settings.vjstv_media }}ribbon-and-towers.mp4)
 
 ## Play the same piece on one screen
 

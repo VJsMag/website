@@ -42,6 +42,6 @@ Before resetting, take the circle on the audience output. Then cover the camera 
 
 {% include vj/vjstv-link.html label="Watch the eight-second feedback study on VJs TV" desc="Eight-second digital feedback study. Shrinking rectangular edges spiral inward and fade to a dark field." %}
 
-[Open the eight-second geometric feedback study (MP4)]({{ '/media/editorial/feedback-ending-study.mp4' | relative_url }})
+[Open the eight-second geometric feedback study (MP4) on VJs TV]({{ site.data.settings.vjstv_media }}feedback-ending-study.mp4)
 
 *The cover and accompanying clip are original digital studies of a shrinking, rotating feedback image. They illustrate repeated transformation and decay.*

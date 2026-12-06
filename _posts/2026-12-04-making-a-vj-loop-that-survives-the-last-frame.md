@@ -15,7 +15,7 @@ The clip below is a four-second exercise you can put on a timeline and inspect o
 
 {% include vj/vjstv-link.html label="Watch the four-second orbit on VJs TV" desc="A gold dot travels clockwise around a dial in four seconds. Silent reference loop." %}
 
-<a href="{{ '/media/editorial/four-second-orbit.mp4' | relative_url }}" download>Download the reference loop (MP4, 640 × 360, 30 fps)</a>. The file contains 120 frames and no audio track.
+<a href="{{ site.data.settings.vjstv_media }}four-second-orbit.mp4">Download the reference loop (MP4, 640 × 360, 30 fps) from VJs TV</a>. The file contains 120 frames and no audio track.
 
 ## Decide what a single turn costs
 

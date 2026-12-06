@@ -12,7 +12,7 @@ The first cue is a moth with its wings spread. The second is a moth with its win
 
 The colour illustration above shows the shape you are looking for. The downloadable clip puts it in monochrome, close to black. The upper wings are easier to find than the long tails underneath. Below them sits a row of five swatches and a small moving dot. If the dot travels, the video is playing. Everything else holds still so that you can take your time.
 
-<a href="{{ '/media/editorial/moth-shadow-check.mp4' | relative_url }}" download>Download the moth shadow check (four-second silent MP4, 1920 × 1080)</a>
+<a href="{{ site.data.settings.vjstv_media }}moth-shadow-check.mp4">Download the moth shadow check (four-second silent MP4, 1920 × 1080) from VJs TV</a>
 
 ## Send it down the same route as the show
 
