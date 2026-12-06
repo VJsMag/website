@@ -199,6 +199,30 @@
     Crossed image positions construct a point in front, coincident positions place it on the screen, and uncrossed positions
     construct a point behind. Amber and teal identify the left-eye and right-eye views. All distances are labelled illustrative,
     and the diagram states that it reconstructs no concert hardware or depth cue.
+"/images/editorial/when-the-camera-finds-the-third-plate.jpg":
+  base: /images/story-covers/when-the-camera-finds-the-third-plate
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Table Wide frames three metal plates and both table edges. Plate Detail frames both mallet heads and a taped X on the third plate."
+"/images/editorial/when-a-warm-cup-dims-the-rest-of-the-picture.jpg":
+  base: /images/story-covers/when-a-warm-cup-dims-the-rest-of-the-picture
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Three grayscale views of synthetic thermal frames. The ring starts at display level 204, dims to 51 when the disc widens the display range, and returns to 204 when the original range is restored."
+"/images/editorial/touch-the-moon-hold-the-cloud.jpg":
+  base: /images/story-covers/touch-the-moon-hold-the-cloud
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A foil moon, cloud and separate EARTH strip sit beside a four-beat score. The moon is held on beats one and two, the cloud on beats two and three. Only the cloud remains after the moon lifts."
+"/images/editorial/why-the-comet-climbs-across-the-dome.jpg":
+  base: /images/story-covers/why-the-comet-climbs-across-the-dome
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Two paths join the same front and right positions on a dome master. A cyan arc stays at 30 degrees of elevation. An amber chord peaks at 47.6 degrees halfway across."
 /images/editorial/checking-two-players-against-one-moving-image.jpg:
   base: /images/story-covers/checking-two-players-against-one-moving-image
   widths:

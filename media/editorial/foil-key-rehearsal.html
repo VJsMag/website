@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moon and cloud keyboard rehearsal | VJs Mag</title>
+  <style>
+    :root { color-scheme: dark; font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #101d29; color: #f9f1de; }
+    main { max-width: 52rem; margin: 0 auto; padding: clamp(1rem, 5vw, 3.75rem); }
+    h1 { margin: 0 0 1rem; font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.06; }
+    h2 { margin: 0; font-size: 1.45rem; }
+    p { line-height: 1.55; max-width: 38rem; }
+    button { font: inherit; font-weight: 700; color: #112330; background: #f7d58b;
+      border: 0; border-radius: .3rem; padding: .8rem 1.2rem; cursor: pointer; }
+    button:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+    .keys { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,15rem),1fr));
+      gap: 1rem; margin-top: 1.6rem; }
+    article { padding: 1.3rem; background: #1f3440; border: 2px solid #718997; border-radius: .4rem; }
+    article[data-held="true"] { color: #10272c; background: #b2e1da; border-color: #edf7ed; }
+    .state { font-size: 1.6rem; font-weight: 700; margin: 1rem 0; }
+    dl { display: grid; grid-template-columns: 1fr auto; gap: .5rem; margin: 0; }
+    dd { margin: 0; font-variant-numeric: tabular-nums; }
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    #status { min-height: 2em; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Moon and cloud keyboard rehearsal</h1>
+  <p>Start with both keys released. Choose Start listening, then hold and lift the left and right arrows on a keyboard or your foil surfaces. Each new run resets the counts.</p>
+  <noscript><p>Enable JavaScript to check the two keys.</p></noscript>
+  <button type="button" id="listen" disabled>Start listening</button>
+  <p id="status" role="status">Stopped.</p>
+  <div class="keys">
+    <article id="moon" data-held="false">
+      <h2>Moon · Left arrow</h2>
+      <p class="state" role="status"><span class="sr">Moon </span><span class="value">Idle</span></p>
+      <dl><dt>Presses</dt><dd class="presses">0</dd><dt>Releases</dt><dd class="releases">0</dd></dl>
+    </article>
+    <article id="cloud" data-held="false">
+      <h2>Cloud · Right arrow</h2>
+      <p class="state" role="status"><span class="sr">Cloud </span><span class="value">Idle</span></p>
+      <dl><dt>Presses</dt><dd class="presses">0</dd><dt>Releases</dt><dd class="releases">0</dd></dl>
+    </article>
+  </div>
+  <p>Escape ends the run. Changing windows or tabs also stops listening. A hold interrupted by a focus change can leave one more press than release.</p>
+</main>
+<script>
+  const button = document.querySelector("#listen");
+  const statusLine = document.querySelector("#status");
+  const pads = new Map([
+    ["ArrowLeft", document.querySelector("#moon")],
+    ["ArrowRight", document.querySelector("#cloud")]
+  ]);
+  let listening = false;
+
+  function setState(pad, state) {
+    pad.dataset.held = String(state === "Held");
+    pad.querySelector(".value").textContent = state;
+  }
+
+  function stop(message) {
+    if (!listening) return;
+    listening = false;
+    for (const pad of pads.values()) setState(pad, "Idle");
+    button.textContent = "Start listening";
+    statusLine.textContent = message;
+  }
+
+  function start() {
+    for (const pad of pads.values()) {
+      pad.querySelector(".presses").textContent = "0";
+      pad.querySelector(".releases").textContent = "0";
+      setState(pad, "Ready");
+    }
+    listening = true;
+    button.textContent = "Stop listening";
+    statusLine.textContent = "Listening for the left and right arrows.";
+  }
+
+  function count(pad, selector) {
+    const value = pad.querySelector(selector);
+    value.textContent = String(Number(value.textContent) + 1);
+  }
+
+  button.disabled = false;
+  button.addEventListener("click", () => listening ? stop("Stopped.") : start());
+  window.addEventListener("keydown", event => {
+    if (!listening) return;
+    if (event.key === "Escape") {
+      stop("Stopped.");
+      return;
+    }
+    const pad = pads.get(event.key);
+    if (!pad || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    if (event.repeat || pad.dataset.held === "true") return;
+    count(pad, ".presses");
+    setState(pad, "Held");
+  });
+  window.addEventListener("keyup", event => {
+    const pad = pads.get(event.key);
+    if (!listening || !pad || pad.dataset.held !== "true") return;
+    event.preventDefault();
+    count(pad, ".releases");
+    setState(pad, "Released");
+  });
+  const lostFocus = () => stop("Paused after a focus change. Lift both fingers before starting again.");
+  window.addEventListener("blur", lostFocus);
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) lostFocus();
+  });
+</script>
+</body>
+</html>
