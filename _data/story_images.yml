@@ -247,6 +247,30 @@
     Crossed image positions construct a point in front, coincident positions place it on the screen, and uncrossed positions
     construct a point behind. Amber and teal identify the left-eye and right-eye views. All distances are labelled illustrative,
     and the diagram states that it reconstructs no concert hardware or depth cue.
+"/images/editorial/the-empty-slot-between-two-ferry-pictures.jpg":
+  base: /images/story-covers/the-empty-slot-between-two-ferry-pictures
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Three tray positions show a ferry alongside Pier 7, an empty dark frame, then a wake beside the same pier. The musician holds the dark interval until the bow lifts."
+"/images/editorial/pass-a-gesture-through-a-shop-window.jpg":
+  base: /images/story-covers/pass-a-gesture-through-a-shop-window
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Two paper hands overlap beside a plan of a window. The performer and camera sit on the same side at matching angles. The paper figure stands behind the glass along the camera sightline."
+"/images/editorial/when-the-baton-takes-a-step-back.jpg":
+  base: /images/story-covers/when-the-baton-takes-a-step-back
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Four fields show the edge of a rightward-moving baton at 246, 258, 270 and 282 pixels. Reversing each field pair puts the positions in the order 258, 246, 282 and 270."
+"/images/editorial/how-many-windows-did-the-drummer-light.jpg":
+  base: /images/story-covers/how-many-windows-did-the-drummer-light
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A two-bar drum score for notes 36 and 38 sits beside a building. Five upper windows glow amber for drum A and two lower windows glow blue for drum B."
 "/images/editorial/when-the-camera-finds-the-third-plate.jpg":
   base: /images/story-covers/when-the-camera-finds-the-third-plate
   widths: [480, 960]
