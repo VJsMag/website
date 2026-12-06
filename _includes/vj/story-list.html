@@ -1,0 +1,56 @@
+{%- comment -%}
+  Paginated story list. The server renders one page of 12, newest written first, with page links.
+  js/vjs.js then loads /stories.json and adds the type and order controls.
+  Parameters: author (username), page (number), base (URL of page 1), paged_path (prefix for page N, Latest only),
+  types (true/false), empty (message when nothing matches).
+{%- endcomment -%}
+{%- assign sl_per = 12 -%}
+{%- assign sl_page = include.page | default: 1 -%}
+{%- include vj/sorted-stories.html author=include.author -%}
+{%- assign sl_total = sorted_keys | size -%}
+{%- assign sl_pages = sl_total | plus: sl_per | minus: 1 | divided_by: sl_per -%}
+{%- if sl_pages < 1 %}{% assign sl_pages = 1 %}{% endif -%}
+{%- assign sl_off = sl_page | minus: 1 | times: sl_per -%}
+{%- assign sl_from = sl_off | plus: 1 -%}
+{%- assign sl_to = sl_off | plus: sl_per -%}{%- if sl_to > sl_total %}{% assign sl_to = sl_total %}{% endif -%}
+<div class="story-list" data-story-list data-index="{{ '/stories.json' | relative_url }}"
+  data-page="{{ sl_page }}"{% if include.author %} data-author="{{ include.author }}"{% endif %}
+  data-base="{{ include.base | relative_url }}"{% if include.paged_path %} data-paged="{{ include.paged_path | relative_url }}"{% endif %}
+  data-types="{{ include.types | default: false }}" data-empty="{{ include.empty | escape }}">
+  <div class="sl-bar">
+    <p class="sl-sum" tabindex="-1" aria-live="polite" data-sum>{% if sl_total > 0 %}Showing {{ sl_from }}–{{ sl_to }} of {{ sl_total }} {% if sl_total == 1 %}story{% else %}stories{% endif %}, newest written first{% if sl_pages > 1 %} · page {{ sl_page }} of {{ sl_pages }}{% endif %}{% else %}0 stories{% endif %}</p>
+    <div class="chips" role="group" aria-label="Order" data-sorts hidden></div>
+  </div>
+  <div class="chips sl-types" role="group" aria-label="Story type" data-typechips hidden></div>
+  {%- if sl_total == 0 %}
+  <div class="box stack" role="status" data-empty-box style="max-width: 760px">
+    <p class="h-s">No stories here yet</p>
+    <p class="muted">{{ include.empty | default: 'Nothing is filed under this view yet.' }}</p>
+    <div class="row-wrap"><a class="btn ghost" href="{{ '/tags/' | relative_url }}">Browse topics</a><a class="btn ghost" href="{{ '/latest/' | relative_url }}">See the latest stories</a></div>
+  </div>
+  {%- endif %}
+  <ol class="sl-grid" data-items>
+    {%- for key in sorted_keys limit: sl_per offset: sl_off -%}
+      {%- assign key_url = key | split: '|' | last -%}
+      {%- assign p = site.posts | where: 'url', key_url | first -%}
+      {% include vj/story-item.html post=p %}
+    {%- endfor %}
+  </ol>
+  {%- if sl_pages > 1 and include.paged_path == nil %}
+  <p class="pager" data-pager><a href="{{ '/latest/' | relative_url }}">Browse every story in Latest</a></p>
+  {%- elsif sl_pages > 1 %}
+  <nav class="pager" aria-label="Pages" data-pager>
+    {%- assign prev = sl_page | minus: 1 -%}{%- assign next = sl_page | plus: 1 -%}
+    {%- capture page1 -%}{{ include.base | relative_url }}{%- endcapture -%}
+    {%- if sl_page > 1 -%}
+      <a rel="prev" href="{% if prev == 1 %}{{ page1 }}{% elsif include.paged_path %}{{ include.paged_path | relative_url }}{{ prev }}/{% else %}{{ page1 }}?page={{ prev }}{% endif %}">Previous</a>
+    {%- else -%}<span aria-disabled="true">Previous</span>{%- endif -%}
+    {%- for n in (1..sl_pages) -%}
+      <a href="{% if n == 1 %}{{ page1 }}{% elsif include.paged_path %}{{ include.paged_path | relative_url }}{{ n }}/{% else %}{{ page1 }}?page={{ n }}{% endif %}" aria-label="Page {{ n }}"{% if n == sl_page %} aria-current="page"{% endif %}>{{ n }}</a>
+    {%- endfor -%}
+    {%- if sl_page < sl_pages -%}
+      <a rel="next" href="{% if include.paged_path %}{{ include.paged_path | relative_url }}{{ next }}/{% else %}{{ page1 }}?page={{ next }}{% endif %}">Next</a>
+    {%- else -%}<span aria-disabled="true">Next</span>{%- endif -%}
+  </nav>
+  {%- endif %}
+</div>

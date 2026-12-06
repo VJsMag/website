@@ -1,0 +1,27 @@
+{%- comment -%}
+  Classifies include.post and sets: st_type (guide|feature|news|retro|event),
+  st_name, st_cls, st_w (written sort key), st_h (historical sort key), st_min (read time).
+  Event: event_dates. Retrospective: retrospective_written + archive_date_label.
+  Otherwise the tags decide: news, spotlight (feature) or guide.
+{%- endcomment -%}
+{%- assign st_post = include.post -%}
+{%- if st_post.event_dates -%}
+  {%- assign st_type = 'event' -%}{%- assign st_name = 'Event' -%}{%- assign st_cls = 'label m' -%}
+{%- elsif st_post.retrospective_written and st_post.archive_date_label -%}
+  {%- assign st_type = 'retro' -%}{%- assign st_name = 'Retrospective' -%}{%- assign st_cls = 'label a' -%}
+{%- elsif st_post.tags contains 'news' -%}
+  {%- assign st_type = 'news' -%}{%- assign st_name = 'News' -%}{%- assign st_cls = 'label' -%}
+{%- elsif st_post.tags contains 'spotlight' -%}
+  {%- assign st_type = 'feature' -%}{%- assign st_name = 'Feature' -%}{%- assign st_cls = 'label c' -%}
+{%- else -%}
+  {%- assign st_type = 'guide' -%}{%- assign st_name = 'Guide' -%}{%- assign st_cls = 'label c' -%}
+{%- endif -%}
+{%- assign st_h = st_post.date | date: '%Y%m%d%H%M' -%}
+{%- if st_post.retrospective_written -%}
+  {%- assign st_w = st_post.retrospective_written | date: '%Y%m%d' | append: '0000' -%}
+{%- else -%}
+  {%- assign st_w = st_h -%}
+{%- endif -%}
+{%- assign st_words = st_post.content | strip_html | number_of_words -%}
+{%- assign st_min = st_words | divided_by: 200.0 | ceil -%}
+{%- if st_min < 1 -%}{%- assign st_min = 1 -%}{%- endif -%}

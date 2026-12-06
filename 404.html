@@ -4,12 +4,15 @@ title: Page not found
 permalink: /404.html
 sitemap: false
 ---
-
-<div class="container">
-  <section class="error page" aria-labelledby="error-title">
-    <h1 id="error-title">Page not found</h1>
-    <p>This link may be out of date. Browse the archive to find a story.</p>
-    <a class="button button--big" href="{{ '/latest/' | relative_url }}">Browse the archive</a>
-    <p><a href="{{ '/' | relative_url }}">Return to the homepage</a></p>
+<div class="wrap page-main">
+  <section aria-labelledby="nf-h" class="stack" style="gap: 18px; max-width: 760px; padding: 40px 0 20px">
+    <p class="label m">Error 404</p>
+    <h1 id="nf-h" class="h-xl">Page not found</h1>
+    <p class="deck">This link may be out of date. Stories moved to <b>/latest/</b> addresses; search for the title or browse the archive.</p>
+    <form role="search" action="{{ '/search/' | relative_url }}" method="get" class="row-wrap" style="align-items: flex-end">
+      <div class="field" style="flex: 1 1 260px"><label for="nf-q">Search stories</label><input id="nf-q" type="search" name="q" placeholder="Artist, tool or festival"></div>
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <div class="row-wrap"><a class="btn ghost" href="{{ '/latest/' | relative_url }}">Browse the archive</a><a class="btn ghost" href="{{ '/tags/' | relative_url }}">Browse topics</a><a class="btn ghost" href="{{ '/' | relative_url }}">Go to the homepage</a></div>
   </section>
 </div>

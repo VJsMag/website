@@ -11,34 +11,30 @@ VJs Mag is the press and media platform for live visual performances, VJ culture
 - **Markdown:** Kramdown
 - **Plugins:** jekyll-paginate, jekyll-sitemap
 
-## Design System (VJs TV Cyberpunk Aesthetic)
-- **Background:** #050505 (near-black), cards #111120, borders #222238
-- **Accent:** Ultraviolet #9d00ff, Electric Blue #00d4ff, Magenta #ff00aa
-- **Text:** #e8e8f8 (headings), #b0b0d0 (body), #7070a0 (muted)
-- **Typography:** Barlow Condensed (headings, nav, labels), Space Grotesk (sub-headings), Inter (body)
-- **Border Radius:** 0px throughout (sharp corners)
-- **Theme:** Always dark mode (no light/dark toggle)
-- **Navbar:** NTS-style compact sticky nav, 44px height, uppercase links
-- **CTA:** "Submit News" button in ultraviolet
-- **Footer:** 4-column grid (Brand, Magazine, Discover, Network) + newsletter bar
+## Design System (editorial redesign)
+- **Tokens:** `_sass/5-editorial/_editorial.scss` — background #050505, text #e8e8f8, muted #a9aabb, rules #2a2a33, cyan #2ed3ee, magenta #ff4fa3, amber #ffc44d
+- **Typography:** Barlow Condensed for display type, labels and navigation (26px/700 section heads); Inter for reading text, uncondensed at 18–19px, 66ch measure
+- **Masthead:** black broadcast strip, VJs Mag wordmark, Main nav, Search, Send a tip; Menu button below 900px. Not sticky
+- **Story types:** `event_dates` → Event; `retrospective_written` + `archive_date_label` → Retrospective; otherwise tag `news` → News, `spotlight` → Feature, else Guide
+- **Dates:** guides, features and news show Published; retrospectives show Historical date (the post `date`) and Written; events show Event dates and Written
+- **Video:** no video section or players in the redesigned pages; performance video lives on vjstv.com
+- **Focus:** 3px cyan ring; transitions only when the reader has not asked for reduced motion
 
 ## Project Structure
-- `_config.yml` — Jekyll configuration
-- `_data/settings.yml` — Site config, navigation, social, newsletter
-- `_includes/head.html` — Fonts (Google Fonts), forced dark mode, SCSS compilation
-- `_includes/header.html` — NTS-style compact vjsmag-nav
-- `_includes/footer.html` — Multi-column dark footer with newsletter
-- `_includes/main.scss` — SCSS import manifest
-- `_layouts/` — Page templates (default, post, page, author)
-- `_posts/` — Blog articles (Markdown, YYYY-MM-DD-title.md format)
-- `_pages/` — Static pages (About, Contact, etc.)
-- `_authors/` — Author profile pages
-- `_sass/0-settings/` — Color scheme, variables, mixins
-- `_sass/1-tools/` — Normalize
-- `_sass/2-base/` — Base styles
-- `_sass/3-modules/` — Header, footer, article cards, hero, search, buttons, sections, sidebar, pagination, tags, contact, gallery
-- `_sass/4-layouts/` — Post, page, authors, tags-page layouts
-- `js/common.js` — Nav hamburger (.vjsmag-nav__hamburger/.vjsmag-nav__links), search, scroll-to-top
+- `_config.yml` — Jekyll configuration (12 stories per page at /latest/page/N/)
+- `_data/settings.yml` — Site config, social links, contact email, search suggestions
+- `_data/navigation.yml` — Masthead and mobile menu links
+- `_includes/head.html` — Fonts (Google Fonts), stylesheet
+- `_includes/header.html` — Masthead and mobile menu
+- `_includes/footer.html` — Footer
+- `_includes/vj/` — Story type, dates, list item, card, sorted list, paginated story list, download box
+- `_includes/editorial-form.html` — Tip/pitch and contact forms (Formspree)
+- `_layouts/` — default, post, page, author
+- `_posts/` — Stories (Markdown, YYYY-MM-DD-title.md)
+- `_pages/` — Static pages: about, authors, tags (Topics), featured, write, documentation (Publishing reference), submit (tip), contact, search, partners, advertise, privacy, terms
+- `stories.json` — Story index read by the lists, Topics and Search
+- `_sass/` — normalize, syntax highlighting, gallery, `5-editorial` (everything else)
+- `js/vjs.js` — Menu, in-page jumps, story lists, Topics, Search, form validation, folding the Publishing reference
 - `images/` — Site images and post assets
 
 ## Development

@@ -1,11 +1,15 @@
 ---
-layout: page
+layout: default
 title: Contact
 permalink: /contact/
-description: Get in touch with the VJs Mag editorial team.
+description: Questions, corrections and partnerships for the VJs Mag editors.
 ---
-
-<div class="form-box">
-  <p>For story tips, use <a href="{{ '/submit/' | relative_url }}">Submit News</a>. For questions, corrections, or partnerships, use this form or email <a href="mailto:{{ site.data.settings.contact.email | escape }}">{{ site.data.settings.contact.email | escape }}</a>.</p>
-  {% include editorial-form.html kind="contact" %}
+<div class="wrap page-main">
+  <header class="page-head" style="max-width: 760px">
+    <h1 class="h-l">Contact</h1>
+    <p class="deck deck--s">Questions, corrections and partnerships. For story tips, use <a href="{{ '/submit/' | relative_url }}">Send a tip</a>. You can also email <a href="mailto:{{ site.data.settings.contact.email }}">{{ site.data.settings.contact.email }}</a>.</p>
+  </header>
+  <div style="max-width: 760px">
+    {% include editorial-form.html kind="contact" %}
+  </div>
 </div>

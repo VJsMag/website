@@ -1,0 +1,11 @@
+{%- comment -%}
+  Sets sorted_keys: every story (optionally only include.author's), newest written first,
+  ties broken by historical date. Each key is "written|historical|url".
+{%- endcomment -%}
+{%- assign ss_keys = '' -%}
+{%- for p in site.posts -%}
+  {%- if include.author and p.author != include.author -%}{%- continue -%}{%- endif -%}
+  {%- include vj/story-type.html post=p -%}
+  {%- capture ss_keys -%}{{ ss_keys }}{{ st_w }}|{{ st_h }}|{{ p.url }}{{ '~' }}{%- endcapture -%}
+{%- endfor -%}
+{%- assign sorted_keys = ss_keys | split: '~' | sort | reverse -%}

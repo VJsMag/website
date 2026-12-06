@@ -1,0 +1,35 @@
+---
+layout: default
+title: Search
+description: Search VJs Mag stories by title, description or topic.
+permalink: /search/
+---
+<div class="wrap page-main" data-search>
+  <header class="page-head" style="gap: 14px">
+    <h1 class="h-l">Search</h1>
+    <form role="search" class="field" action="{{ page.url | relative_url }}" method="get" data-search-form>
+      <label for="q">Search {{ site.posts.size }} stories by title, description or topic</label>
+      <div class="search-row">
+        <input id="q" name="q" type="search" autocomplete="off" aria-describedby="q-hint">
+        <button type="submit" class="btn ghost" data-search-submit>Search</button>
+      </div>
+      <span id="q-hint" class="hint">Results update as you type. Press Escape to clear.</span>
+    </form>
+    <div class="row-wrap" style="gap: 8px"><span class="meta">Try</span>
+      {%- for w in site.data.settings.search_suggestions -%}
+      <a class="chip chip--s" href="{{ page.url | relative_url }}?q={{ w | url_encode }}" data-suggest="{{ w | escape }}">{{ w | escape }}</a>
+      {%- endfor -%}
+    </div>
+  </header>
+  <section aria-label="Results" data-results hidden>
+    <div class="story-list" data-story-list data-index="{{ '/stories.json' | relative_url }}" data-page="1" data-base="{{ page.url | relative_url }}" data-types="false" data-defer>
+      <div class="sl-bar">
+        <p class="sl-sum" tabindex="-1" aria-live="polite" data-sum></p>
+        <div class="chips" role="group" aria-label="Order" data-sorts hidden></div>
+      </div>
+      <ol class="sl-grid" data-items></ol>
+    </div>
+  </section>
+  <p class="meta" data-noquery>Type a word to search, or <a href="{{ '/tags/' | relative_url }}">browse topics</a>.</p>
+  <noscript><p class="meta">Search needs JavaScript. You can browse every story in <a href="{{ '/latest/' | relative_url }}">Latest</a>.</p></noscript>
+</div>

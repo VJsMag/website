@@ -3,6 +3,8 @@ layout: page
 title: Terms & Conditions for VJs Mag
 permalink: /terms-conditions/
 image: '/images/vjsmag_terms-conditions.png'
+kicker: Legal
+kicker_class: ""
 ---
 
 ## Terms of Use

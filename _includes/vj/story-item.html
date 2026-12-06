@@ -1,0 +1,8 @@
+{%- comment -%} One story in a list (server-rendered; the JS list renders the same markup). {%- endcomment -%}
+{%- include vj/story-type.html post=include.post -%}
+<li class="sl-item">
+  <span class="{{ st_cls }}">{{ st_name }}<span class="rt"> · {{ st_min }} min read</span></span>
+  <h3><a href="{{ include.post.url | relative_url }}">{{ include.post.title | escape }}</a></h3>
+  {%- if include.post.description %}<p class="d">{{ include.post.description | strip_html | escape }}</p>{% endif %}
+  {% include vj/story-dates.html post=include.post %}
+</li>

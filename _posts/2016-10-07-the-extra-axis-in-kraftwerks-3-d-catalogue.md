@@ -8,6 +8,8 @@ retrospective_written: "2026-12-06"
 author: guillaumelauzier
 image: "/images/editorial/the-extra-axis-in-kraftwerks-3-d-catalogue.jpg"
 tags: [history, events, "audiovisual performance"]
+key_dates:
+  - {label: "Series ran", value: "7–14 October 2016", note: "Eight nights, Guggenheim Museum Bilbao"}
 ---
 
 On 7 October 2016, Kraftwerk began eight consecutive nights of *3-D – The Catalogue* at the Guggenheim Museum Bilbao. The museum placed the concerts in its Atrium and described a programme combining sound, multimedia animation and 3-D projection. Its announcement also made room for new improvisations within a retrospective of the group’s work. A catalogue of recordings was becoming a sequence of audiovisual performances. [The museum’s announcement](https://prensa.guggenheim-bilbao.eus/src/uploads/2016/01/NP-KRAFTWERK-EN-EL-GUGGENHEIM-EN.pdf)

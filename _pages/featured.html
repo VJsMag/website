@@ -1,28 +1,31 @@
 ---
 layout: default
 title: Featured
-description: A selection of featured VJs Mag articles.
+description: Stories the VJs Mag editors have chosen to feature.
 permalink: /featured/
 ---
-
-<section class="hero hero--left">
-  <div class="container">
-    <h1 class="hero__title">{{ page.title }}</h1>
-    {% assign featured = site.posts | where: 'featured', true %}
-    {% if featured.size == 0 %}
-      <p class="listing-description">There are no featured picks at the moment. Explore the latest articles from the archive.</p>
-    {% endif %}
+{%- assign featured = site.posts | where: 'featured', true -%}
+<div class="wrap page-main">
+  <header class="page-head" style="max-width: 820px">
+    <h1 class="h-l">Featured</h1>
+    {%- if featured.size > 0 %}<p class="deck deck--s">Stories the editors have chosen to feature.</p>{% endif %}
+  </header>
+  {%- if featured.size > 0 %}
+  <div class="cards cards--3">
+    {%- for p in featured %}{% include vj/story-card.html post=p desc=true %}{% endfor %}
   </div>
-</section>
-
-<section class="section" aria-label="{% if featured.size > 0 %}Featured picks{% else %}Latest articles{% endif %}">
-  <div class="container">
-    <div class="row">
-      {% if featured.size == 0 %}{% assign featured = site.posts | slice: 0, 3 %}{% endif %}
-      {% for post in featured %}
-        <div class="col col-4 col-d-6 col-t-12">{% include article.html %}</div>
-      {% endfor %}
+  {%- else %}
+  <div class="box stack" role="status" style="gap: 10px; max-width: 820px">
+    <p class="h-s">No featured picks right now</p>
+    <p class="muted">The editors haven’t chosen featured stories yet. Until they do, here are the three newest.</p>
+  </div>
+  <section aria-labelledby="newest-h" class="stack" style="gap: 14px">
+    <h2 id="newest-h" class="sec">Newest stories</h2>
+    {%- assign newest = site.posts | where_exp: 'p', 'p.retrospective_written == nil' -%}
+    <div class="cards cards--3">
+      {%- for p in newest limit: 3 %}{% include vj/story-card.html post=p %}{% endfor %}
     </div>
-    <div class="archive-links"><a href="{{ '/latest/' | relative_url }}">Browse all articles</a></div>
-  </div>
-</section>
+    <p><a class="btn ghost" href="{{ '/latest/' | relative_url }}">Browse all {{ site.posts.size }} stories</a></p>
+  </section>
+  {%- endif %}
+</div>

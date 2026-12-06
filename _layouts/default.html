@@ -1,32 +1,18 @@
 <!DOCTYPE html>
-<html lang="en" class="dark-mode" dark>
+<html lang="en">
 
 {% include head.html %}
 
-<body id="page-top" class="{% if page.url == '/' %}home-page{% endif %}">
+<body class="vj">
+  {% include header.html %}
 
-  {% if site.data.settings.google_analytics %}
-    {% include google-analytics.html %}
-  {% endif %}
+  <main id="main-content" tabindex="-1">
+    {{ content }}
+  </main>
 
-  <!-- begin global wrap -->
-  <div class="global-wrap">
-    <a class="skip-link" href="#main-content">Skip to content</a>
-  
-    {% include header.html %}
-  
-    <!-- begin content -->
-    <main id="main-content" class="content" tabindex="-1">
-      {{ content }}
-    </main>
-    <!-- end content -->
+  {% include footer.html %}
 
-    {% include footer.html %}
-  </div>
-  <!-- end global wrap -->
-
-  <script src="{{ site.baseurl }}/js/scripts.js"></script>
-  <script src="{{ site.baseurl }}/js/common.js"></script>
+  <script src="{{ '/js/vjs.js' | relative_url }}" defer></script>
 </body>
 
 </html>

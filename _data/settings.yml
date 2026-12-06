@@ -8,64 +8,7 @@ color_scheme: dark
 
 
 #-------------------------------
-# Navigation Settings
-menu_settings:
-  menu_items:
-    - title: "Home"
-      url: "/"
-    - title: "Latest"
-      url: "/latest/"
-    - title: "Authors"
-      url: "/authors/"
-    - title: "Videos"
-      url: "/videos/"
-    - title: "The Mag"
-      submenu:
-      - url: "/about/"
-        title: "About"
-      - url: "/partners/"
-        title: "Partners"
-      - url: "/advertise/"
-        title: "Advertise"
-      - url: "/documentation/"
-        title: "Docs"
-      - url: "/contact/"
-        title: "Contact"
-
-# Call to action button
-cta_button:
-  enable: true
-  cta_button_link: '/submit/'
-  cta_button_text: Submit News
-
-
-#-------------------------------
-# Hero Settings
-hero:
-  enable: true
-  hero_title: Live Performance Press
-  hero_description: News, reviews, interviews, and deep-dives into the world of live visual art and VJ culture.
-
-
-#-------------------------------
-# Tags Section Settings
-tags_section:
-  enable: true
-  number_posts: 3
-  number_columns: 3
-  tags:
-    - tag: "news"
-    - tag: "spotlight"
-    - tag: "trends"
-    - tag: "technology"
-    - tag: "tutorials"
-
-
-#-------------------------------
-# Authors Section Settings
-authors_section:
-  enable: true
-  section_title: Meet our writers
+# Navigation lives in _data/navigation.yml
 
 
 #-------------------------------
@@ -104,10 +47,8 @@ contact:
 
 
 #-------------------------------
-# Comment Section (Disqus)
-disqus_identifier: anvod-studio-test
-
-
-#-------------------------------
 # Google Analytics
 google_analytics:
+
+# Search page suggestions
+search_suggestions: [Steina, NDI, Resolume, MUTEK, projection mapping, Hydra]

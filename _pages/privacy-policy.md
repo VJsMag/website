@@ -3,6 +3,8 @@ layout: page
 title: Privacy Policy
 permalink: /privacy-policy/
 image: '/images/audio_visual_performance.png'
+kicker: Legal
+kicker_class: ""
 ---
 
 ## Introduction
