@@ -28,9 +28,7 @@ Draw a solid amber disc 48 pixels across on a dark blue background. Give it a sh
 
 Watch the first handoff with the tail turned off. If the ribbon seems to produce a second dot before the first one has left, delay its entrance by a frame or two. If you find yourself searching for where the dot went, move the entrance closer to the point directly above the tower. Change one thing at a time. A timing adjustment can hide a bad alignment on the laptop and reveal it again at full scale.
 
-<video controls loop muted playsinline preload="none" width="720" style="max-width:100%;height:auto" aria-label="Silent four-second study. An amber dot climbs the left tower, crosses the upper ribbon and descends the right tower." poster="/images/a-vj-loop-for-a-ribbon-and-two-towers.jpg">
-  <source src="/assets/media/field-notes/ribbon-and-towers.mp4" type="video/mp4">
-</video>
+{% include vj/vjstv-link.html label="Watch the four-second study on VJs TV" desc="Silent four-second study. An amber dot climbs the left tower, crosses the upper ribbon and descends the right tower." %}
 
 The silent study shows the three surfaces as the audience sees them. Watch the patch of darkness above each tower as the dot passes. [Open the four-second loop (MP4)](/assets/media/field-notes/ribbon-and-towers.mp4)
 

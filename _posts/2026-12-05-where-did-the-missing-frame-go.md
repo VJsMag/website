@@ -16,9 +16,7 @@ The VJs Mag cadence plate runs for six seconds at 30 frames per second. It has a
 
 <a href="{{ '/media/editorial/cadence-plate.mp4' | relative_url }}" download>Download the 1280 × 720 cadence plate (H.264 MP4)</a>
 
-<video controls muted playsinline preload="none" width="1280" height="720" style="display:block;max-width:100%;height:auto" aria-label="Silent playback test with 180 numbered frames and a moving hand" poster="{{ '/media/editorial/cadence-plate-poster.jpg' | relative_url }}">
-  <source src="{{ '/media/editorial/cadence-plate.mp4' | relative_url }}" type="video/mp4">
-</video>
+{% include vj/vjstv-link.html label="Watch the cadence plate on VJs TV" desc="Silent playback test with 180 numbered frames and a moving hand." %}
 
 First inspect the troublesome shot in an editor that can step through individual frames. Find the window where you saw the catch. Does its edge travel the same distance on each frame? Two successive images with the window in exactly the same place, followed by a double step, explain a twitch even when the file reports a steady 30 fps. Timing metadata describes when pictures are due. You still need to inspect what those pictures contain. FFmpeg’s ffprobe can list the presentation timestamps for individual frames if the intervals themselves are in doubt. [FFprobe documentation](https://ffmpeg.org/ffprobe.html)
 

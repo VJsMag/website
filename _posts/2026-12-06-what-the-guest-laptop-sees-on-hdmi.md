@@ -24,9 +24,7 @@ The same box can learn an EDID from a connected receiver. With an available user
 
 Put a house still on program so that input B can go dark during rehearsal. Load the four-second bird loop below on the guest laptop. The letter **B** identifies the source, the hopping bird distinguishes playback from a frozen frame, and the four pale corner marks let the operator spot a crop. The format printed inside the picture describes the file. Read the switcher’s input display to find out what travelled down the cable.
 
-<video controls muted playsinline loop preload="metadata" width="1920" height="1080" style="display:block;max-width:100%;height:auto" aria-label="Silent guest input B test loop. A yellow bird hops across a perch and back between four inset corner marks.">
-  <source src="{{ '/media/editorial/guest-b-yellow-bird.mp4' | relative_url }}" type="video/mp4">
-</video>
+{% include vj/vjstv-link.html label="Watch the guest input B loop on VJs TV" desc="Silent guest input B test loop. A yellow bird hops across a perch and back between four inset corner marks." %}
 
 <a href="{{ '/media/editorial/guest-b-yellow-bird.mp4' | relative_url }}" download>Download the guest input B test loop (1920 × 1080, 60 fps, silent MP4)</a>
 

@@ -1,0 +1,13 @@
+{%- comment -%}
+  Link to a video on VJs TV in place of a player: VJs Mag does not host or embed video.
+  Parameters: label (link text), desc (what the clip shows). The link goes to
+  page.vjstv_url when the post sets it, otherwise to the VJs TV home page.
+{%- endcomment -%}
+{%- assign vt_url = page.vjstv_url | default: site.data.settings.vjstv_url | default: 'https://vjstv.com/' -%}
+<aside class="box box--c vjstv-link" aria-label="Video on VJs TV">
+  <p class="label c">Video · on VJs TV</p>
+  {%- if include.desc %}
+  <p>{{ include.desc }}</p>
+  {%- endif %}
+  <p><a class="btn ghost" href="{{ vt_url }}">{{ include.label | default: 'Watch on VJs TV' }}<span class="sr"> (opens vjstv.com)</span></a></p>
+</aside>

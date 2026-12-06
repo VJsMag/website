@@ -392,3 +392,5 @@ body.vj {
 [hidden] { display: none !important; }
 @media (min-width: 901px) { .mh-panel { display: none; } }
 html.js:not(.menu-ready) .mh-panel { display: none; }
+.vjstv-link { display: flex; flex-direction: column; gap: 10px; margin: 1.4em 0; font-size: 16px; line-height: 1.5; }
+.vjstv-link p { margin: 0; }
