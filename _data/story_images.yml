@@ -260,6 +260,57 @@
   width: 900
   height: 800
   alt: Bright Festival poster showing its dates in Florence, April 28–30, 2023.
+/images/editorial/cropping-a-desktop-before-it-reaches-the-stage.jpg:
+  base: /images/story-covers/cropping-a-desktop-before-it-reaches-the-stage
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Original square-pixel geometry study comparing a 1280 × 800 source card with two 1920 × 1080 outputs. Uniform enlargement
+    by 1.35 produces a 1728 × 1080 picture with 96-pixel side mattes and preserves its circle. Stretching by 1.5 horizontally
+    and 1.35 vertically fills the output and makes the circle wider. The same grid, border and corner marks appear in all
+    three previews. The drawing is labelled as an illustration rather than a product interface or preset.
+/images/editorial/where-the-image-begins-in-melting-memories.jpg:
+  base: /images/story-covers/where-the-image-begins-in-melting-memories
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Original height-map study using synthetic values. A five-by-five grid of numbers on the left becomes a raised surface
+    on the right. The value 0.90 is highlighted in both views. Height equals each value multiplied by a chosen scale. The
+    figure explicitly states that it contains no EEG measurements or reconstruction of the artwork.
+/images/editorial/the-weather-that-completed-halo.jpg:
+  base: /images/story-covers/the-weather-that-completed-halo
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Original two-panel optical study. A fixed mirror directs sunlight along the same path in both panels. On the left,
+    mist crosses that path and a highlighted segment marks the overlap. On the right, the mist has drifted above the path.
+    The geometry is illustrative and does not reconstruct HALO.
+/images/editorial/six-keys-one-clear-cue.jpg:
+  base: /images/story-covers/six-keys-one-clear-cue
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Six proposed keys prepare, take or hide source A or B on separate layers. A three-step sequence shows the PREPARE A
+    command, a performer checking the preview, and the TAKE A command. The labels identify the assignments as illustrative
+    and require support from the receiving application.
+/images/editorial/when-uvas-pendulums-fall-out-of-step.jpg:
+  base: /images/story-covers/when-uvas-pendulums-fall-out-of-step
+  widths:
+  - 480
+  - 960
+  width: 1440
+  height: 810
+  alt: Three diagrams compare two invented swing cycles at zero, ten and twenty seconds. Amber and cyan pendulums begin together,
+    point in opposite directions, then meet in phase again. Matching curves below show four-second and five-second cycles
+    on the same time axis.
 "/images/vjbooking-event-recruitment.png":
   base: /images/story-covers/vjbooking-event-recruitment
   widths: [480, 960]
