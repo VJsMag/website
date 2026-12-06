@@ -67,6 +67,30 @@
   height: 810
   alt: Four enlarged patches have alternating light and dark lines one, two, four and eight source pixels wide. Each dark
     gap matches the width of its adjacent light line.
+"/images/editorial/dissolving-a-drawn-sea-into-a-live-drummer.jpg":
+  base: /images/story-covers/dissolving-a-drawn-sea-into-a-live-drummer
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "In three views from one audience seat, projected tide lines fill the gauze, a drummer appears through the lines, then the drummer holds the stage alone."
+"/images/editorial/four-pads-to-open-an-envelope.jpg":
+  base: /images/story-covers/four-pads-to-open-an-envelope
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Four storyboard panels pair an envelope in shadow with Forward Loop, a striped card with Gate1, a drawn eye with One Shot1 and a dark sheet with One Shot2."
+"/images/editorial/keep-the-paper-moon-in-focus.jpg":
+  base: /images/story-covers/keep-the-paper-moon-in-focus
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Overlapping paper discs form a crescent, with a red dot waiting below. A side view shows a hand above the paper and the overhead camera focused on the paper plane."
+"/images/editorial/which-side-of-the-picture-did-the-bell-land-on.jpg":
+  base: /images/story-covers/which-side-of-the-picture-did-the-bell-land-on
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Two six-second waveforms show one low note on SDI channel 1, two high replies on SDI channel 2, then both patterns together. Channels 3 and 4 retain the room microphones."
 # Original covers remain available to browsers without WebP support.
 "/images/editorial/how-thomas-wilfred-wrote-a-score-for-light.jpg":
   base: /images/story-covers/how-thomas-wilfred-wrote-a-score-for-light

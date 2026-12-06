@@ -1,0 +1,38 @@
+FOUR PADS TO OPEN AN ENVELOPE
+VJs Mag / Guillaume Lauzier
+
+Perform on a Roland P-10 / Four movie pads in one bank
+Count 4/4 at 96 BPM. Each bar lasts 2.5 seconds.
+
+BANK _____________     SHOW __________________________    DATE ___________
+
+PAD   MATERIAL                         PLAY MODE
+ 1    Shadow crosses a closed flap     Forward Loop
+ 2    Striped card emerging            Gate1
+ 3    Card turns to show an ink eye    One Shot1
+ 4    Dark sheet covers the eye        One Shot2
+
+COUNT     1               2               3               4
+BAR 1     Tap 1           --              --              --
+          Watch the moving shadow. Extra intro bars can sit on this loop.
+
+BAR 2     Press 2, hold   Lift 2          Press 2, hold   Lift 2
+          Move the card.  Hold a stripe.  Resume motion.  Hold a stripe.
+
+BAR 3     Tap 3           --              --              --
+          The eye turns face-up, then stays on the last frame.
+
+BAR 4     Tap 4           --              --              --
+          The sheet crosses the eye. The strip of paper disappears at end.
+
+The dashes mean give the current picture time. Press and release all taps.
+For a delayed reveal, keep your hand off pad 2 after bar 2, wait one
+extra bar on the held stripe, then take pad 3 on the drummer's return.
+
+SOUNDCHECK
+[ ] Shadow can cross the loop boundary without an unintended jump.
+[ ] I can name the stripe at release and see it continue on the next press.
+[ ] Eye stays visible after pad 3 ends.
+[ ] Thin strip of pale paper is visible on the house feed, then vanishes.
+
+Stripe to look for __________________   Musician's cue __________________
