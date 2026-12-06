@@ -1,3 +1,27 @@
+"/images/editorial/where-the-blue-enters-the-picture.jpg":
+  base: /images/story-covers/where-the-blue-enters-the-picture
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A six-step grey chart has one blue patch in the lower half of strip four. In the RGB parade beside it, the blue trace splits into two levels in that column."
+"/images/editorial/where-the-pixel-chase-turns-the-corner.jpg":
+  base: /images/story-covers/where-the-pixel-chase-turns-the-corner
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "An L-shaped strip turns upward at pixel 90. On the vertical leg, pixel 170 uses universe 41 slots 508–510, then pixel 171 uses universe 42 slots 1–3."
+"/images/editorial/what-plays-when-the-gallery-opens.jpg":
+  base: /images/story-covers/what-plays-when-the-gallery-opens
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A labelled playback microSD card bears two copper threads. The same threads cross a doorway on a foyer screen connected by HDMI to an LS425 player."
+"/images/editorial/finding-the-same-frame-after-a-playback-jump.jpg":
+  base: /images/story-covers/finding-the-same-frame-after-a-playback-jump
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A closed gate at 01:00:00:00 on frame 000 and the same gate open at 01:00:03:12 on frame 087, three seconds and twelve frames later at 25 fps."
 /images/editorial/when-a-head-turn-brought-the-forest-into-focus.jpg:
   base: /images/story-covers/when-a-head-turn-brought-the-forest-into-focus
   widths:
