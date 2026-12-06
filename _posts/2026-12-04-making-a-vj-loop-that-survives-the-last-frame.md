@@ -13,12 +13,9 @@ A gold dot travels around a dial. Once per revolution it passes three o’clock,
 
 The clip below is a four-second exercise you can put on a timeline and inspect one frame at a time. Watch the gold dot as it passes the right edge of the ring. Its turquoise tail makes the direction of travel easy to follow even with the sound off.
 
-<video controls muted loop playsinline preload="metadata" width="640" height="360" style="display:block;max-width:100%;height:auto" aria-label="A gold dot travels clockwise around a dial in four seconds. Silent reference loop.">
-  <source src="{{ '/media/editorial/four-second-orbit.mp4' | relative_url }}" type="video/mp4">
-  <a href="{{ '/media/editorial/four-second-orbit.mp4' | relative_url }}">Open the silent four-second orbit</a>
-</video>
+{% include vj/vjstv-link.html label="Watch the four-second orbit on VJs TV" desc="A gold dot travels clockwise around a dial in four seconds. Silent reference loop." %}
 
-<a href="{{ '/media/editorial/four-second-orbit.mp4' | relative_url }}" download>Download the reference loop (MP4, 640 × 360, 30 fps)</a>. The file contains 120 frames and no audio track.
+<a href="{{ site.data.settings.vjstv_media }}four-second-orbit.mp4">Download the reference loop (MP4, 640 × 360, 30 fps) from VJs TV</a>. The file contains 120 frames and no audio track.
 
 ## Decide what a single turn costs
 

@@ -24,11 +24,9 @@ The same box can learn an EDID from a connected receiver. With an available user
 
 Put a house still on program so that input B can go dark during rehearsal. Load the four-second bird loop below on the guest laptop. The letter **B** identifies the source, the hopping bird distinguishes playback from a frozen frame, and the four pale corner marks let the operator spot a crop. The format printed inside the picture describes the file. Read the switcher’s input display to find out what travelled down the cable.
 
-<video controls muted playsinline loop preload="metadata" width="1920" height="1080" style="display:block;max-width:100%;height:auto" aria-label="Silent guest input B test loop. A yellow bird hops across a perch and back between four inset corner marks.">
-  <source src="{{ '/media/editorial/guest-b-yellow-bird.mp4' | relative_url }}" type="video/mp4">
-</video>
+{% include vj/vjstv-link.html label="Watch the guest input B loop on VJs TV" desc="Silent guest input B test loop. A yellow bird hops across a perch and back between four inset corner marks." %}
 
-<a href="{{ '/media/editorial/guest-b-yellow-bird.mp4' | relative_url }}" download>Download the guest input B test loop (1920 × 1080, 60 fps, silent MP4)</a>
+<a href="{{ site.data.settings.vjstv_media }}guest-b-yellow-bird.mp4">Download the guest input B test loop (1920 × 1080, 60 fps, silent MP4) from VJs TV</a>
 
 1. **Establish the house picture.** Power the emulator and connect its output to B. Connect the laptop to its input. For this exercise, select preset 8 and check the guest’s external display settings. In Windows, select that display under System → Display → Advanced display to read its current resolution and refresh rate. Have the technician read the switcher’s *input* format as a second observation. Confirm the moving bird and all four marks in preview. [Microsoft’s guide to Advanced display](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows)
 2. **Unplug on the house side.** Leave the laptop and powered emulator connected. Disconnect the emulator’s HDMI output, watch whether the external display stays present in the operating system, then reconnect B. Record the format and time until the moving bird returns to preview. The booth can now say what this laptop did when the downstream connection vanished.

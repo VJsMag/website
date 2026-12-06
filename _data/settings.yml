@@ -52,3 +52,9 @@ google_analytics:
 
 # Search page suggestions
 search_suggestions: [Steina, NDI, Resolume, MUTEK, projection mapping, Hydra]
+
+
+# VJs TV: where video lives. Posts can set vjstv_url to link the exact video.
+vjstv_url: "https://vjstv.com/"
+# Video files (test loops, reference clips) used by VJs Mag stories are hosted here.
+vjstv_media: "https://vjstv.com/media/vjsmag/"

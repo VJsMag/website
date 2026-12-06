@@ -16,7 +16,7 @@ Suppose the house camera is sending **1080i50** and your show runs at **1080p50*
 
 The two files below contain the same four-second pass. A light bar stands in for the baton. It holds on the first tick for a second, travels right for two seconds, then holds on the last tick. During the crossing, its left edge advances 12 source pixels every 20 milliseconds. The first file stores those positions in alternating lines, top field first. The second stores a complete picture at each instant. Both are silent, and the still portions look alike.
 
-<a href="{{ '/media/editorial/baton-pass-1080i50-tff.mp4' | relative_url }}" download>Download the 1080i50 top-field-first test (MP4)</a> · <a href="{{ '/media/editorial/baton-pass-1080p50-reference.mp4' | relative_url }}" download>Download the matching 1080p50 reference (MP4)</a>
+<a href="{{ site.data.settings.vjstv_media }}baton-pass-1080i50-tff.mp4">Download the 1080i50 top-field-first test (MP4) from VJs TV</a> · <a href="{{ site.data.settings.vjstv_media }}baton-pass-1080p50-reference.mp4">Download the matching 1080p50 reference (MP4) from VJs TV</a>
 
 Start with the progressive reference in the show player and record its 50p output. Step through the first four samples of the crossing, beginning one second in. The bar’s left edge sits at **246, 258, 270 and 282 pixels** on the original 1920-wide raster. A crop or resize changes the numbers on your display. The edge should still advance on every step. If it already pauses or doubles back here, check the player, composition rate and recording format before putting the interlaced source into the chain.
 

@@ -24,11 +24,9 @@ At the far end, send one of the receiver’s two matching BNC outputs to the pro
 
 Loop the four-second clip below on the playback system. The square starts at twelve o’clock and travels clockwise. Assign forward and reverse playback to controls you can reach on your own rig. Check both directions on the booth monitor before calling the far end. The file supplies 50 pictures per second. Set and verify the server’s physical SDI output separately.
 
-<video controls muted playsinline loop preload="metadata" width="1920" height="1080" style="display:block;max-width:100%;height:auto" aria-label="A white square makes one clockwise orbit around a grey crescent in four seconds">
-  <source src="{{ '/media/editorial/crescent-fibre-line-check.mp4' | relative_url }}" type="video/mp4">
-</video>
+{% include vj/vjstv-link.html label="Watch the fibre line-check loop on VJs TV" desc="A white square makes one clockwise orbit around a grey crescent in four seconds." %}
 
-<a href="{{ '/media/editorial/crescent-fibre-line-check.mp4' | relative_url }}" download>Download the silent fibre line-check loop (1920 × 1080, 50 fps, MP4)</a>
+<a href="{{ site.data.settings.vjstv_media }}crescent-fibre-line-check.mp4">Download the silent fibre line-check loop (1920 × 1080, 50 fps, MP4) from VJs TV</a>
 
 With the shutter closed, ask the projectionist to call the direction of travel on the portable monitor. Reverse the square at an unannounced moment and wait for the call to change. Now open the shutter and repeat with someone looking at the projected surface. The first exchange identifies the live feed at the receiver. The second includes the final coax, selected input and projector. Neither requires the crew to judge whether two distant screens changed on exactly the same frame.
 

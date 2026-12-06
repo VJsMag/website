@@ -40,10 +40,8 @@ The useful result is a repeatable entrance and a chosen departure. Make a note o
 
 Before resetting, take the circle on the audience output. Then cover the camera lens or turn it away from the monitor to break the optical loop. Bring the camera back, establish the next image on the small monitor, and enter again when there is a place for it.
 
-<video controls muted playsinline preload="none" width="960" height="540" style="max-width:100%;height:auto" aria-label="Eight-second digital feedback study. Shrinking rectangular edges spiral inward and fade to a dark field." poster="{{ '/images/editorial/give-video-feedback-an-ending.jpg' | relative_url }}">
-  <source src="{{ '/media/editorial/feedback-ending-study.mp4' | relative_url }}" type="video/mp4">
-</video>
+{% include vj/vjstv-link.html label="Watch the eight-second feedback study on VJs TV" desc="Eight-second digital feedback study. Shrinking rectangular edges spiral inward and fade to a dark field." %}
 
-[Open the eight-second geometric feedback study (MP4)]({{ '/media/editorial/feedback-ending-study.mp4' | relative_url }})
+[Open the eight-second geometric feedback study (MP4) on VJs TV]({{ site.data.settings.vjstv_media }}feedback-ending-study.mp4)
 
 *The cover and accompanying clip are original digital studies of a shrinking, rotating feedback image. They illustrate repeated transformation and decay.*

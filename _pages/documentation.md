@@ -30,8 +30,8 @@ Welcome to VJs Mag, your platform for sharing insights, articles, and visual con
   - [Quotes](#4.6)
   - [Syntax Highlighter](#4.7)
   - [Images](#4.8)
-  - [Youtube Embed](#4.9)
-  - [Vimeo Embed](#4.10)
+  - [Video on VJs TV](#4.9)
+  - [Linking a clip from a story](#4.10)
   - [Links](#4.11)
 5. [Uploading Media](#5)
   - [Media copyrights](#5.1)
@@ -401,23 +401,27 @@ content
 ***
 <a name="4.9"></a>
 
-## Youtube Embed
+## Video on VJs TV
 
-<p><iframe title="YouTube video example for contributors" src="https://www.youtube.com/embed/I_LrJjraWKQ?si=PvR8qV-3c3UfmYjY" loading="lazy" frameborder="0" allowfullscreen></iframe></p>
+VJs Mag does not host or embed video. Performance video, clips and test loops live on [VJs TV](https://vjstv.com/). In a story, link to the video on VJs TV instead of adding a player.
 
 ```
-<p><iframe title="YouTube video example for contributors" src="https://www.youtube.com/embed/I_LrJjraWKQ?si=PvR8qV-3c3UfmYjY" loading="lazy" frameborder="0" allowfullscreen></iframe></p>
+[Watch the performance on VJs TV](https://vjstv.com/)
 ```
 
 ***
 <a name="4.10"></a>
 
-## Vimeo Embed
+## Linking a clip from a story
 
-<p><iframe title="Vimeo video example for contributors" src="https://player.vimeo.com/video/55630271?h=d36b8b4cbb" loading="lazy" width="640" height="360" frameborder="0" allowfullscreen></iframe></p>
+To show a clip as a boxed link inside a story, add the exact VJs TV address to the front matter and place the include where the clip belongs. The link falls back to the VJs TV home page if `vjstv_url` is missing.
 
 ```
-<p><iframe title="Vimeo video example for contributors" src="https://player.vimeo.com/video/55630271?h=d36b8b4cbb" loading="lazy" width="640" height="360" frameborder="0" allowfullscreen></iframe></p>
+vjstv_url: https://vjstv.com/
+```
+
+```
+{% raw %}{% include vj/vjstv-link.html label="Watch the four-second study on VJs TV" desc="What the clip shows, in one or two sentences." %}{% endraw %}
 ```
 
 ***
@@ -535,7 +539,7 @@ Go to [Title and Author Information](#3.1)
   - Caption format: See [Images](#4.8)
   - Example: _Sunset Over the Mountains [Photograph]. John Doe. 2024._
 - **Videos**:
-  - Embed or link videos.
+  - Link videos on VJs TV. VJs Mag does not embed video.
   - Caption format: "Title of the Video [Video]. Author. Year."
   - Example: _Exploring Urban Art [Video]. Jane Smith. 2024._
 

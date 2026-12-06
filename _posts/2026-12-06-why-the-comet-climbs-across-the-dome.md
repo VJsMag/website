@@ -24,7 +24,7 @@ Give the chart to the house operator. Ask someone at the centre of the audience 
 
 The dashed ring in the chart sits **30 degrees above the horizon**. On this particular projection, radius is proportional to angular distance from the zenith. Going 30 degrees up from the horizon puts you 60 degrees away from the zenith, or two thirds of the way from the centre to the rim. On the 2048-pixel chart that is about 683 pixels from centre. Any point on that ring has the same authored elevation.
 
-<a href="{{ '/media/editorial/comet-dome-arc-and-chord.mp4' | relative_url }}" download>Download the six-second arc and chord comparison (MP4, 1024 × 1024, 25 fps, silent)</a>
+<a href="{{ site.data.settings.vjstv_media }}comet-dome-arc-and-chord.mp4">Download the six-second arc and chord comparison (MP4, 1024 × 1024, 25 fps, silent) from VJs TV</a>
 
 Play the clip once. A cyan ring and an amber diamond start together at the front, hold for a second, travel for four and meet again on the right. Follow the hollow ring first. It stays on the circular guide all the way around. Now follow the diamond. It takes the straight shortcut across the square picture. Pause at three seconds. Both marks are halfway around the turn, but the diamond is visibly closer to the centre.
 
