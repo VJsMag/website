@@ -27,7 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <meta name="theme-color" content="#050505">
 
-  <link rel="stylesheet" href="{{ '/assets/css/magazine.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/magazine.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
   {% if site.data.settings.google_analytics %}
   <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.data.settings.google_analytics }}"></script>
