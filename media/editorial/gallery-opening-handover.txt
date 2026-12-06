@@ -1,0 +1,30 @@
+GALLERY OPENING SHEET
+Keep a completed copy and the reference photograph at the opening desk.
+
+Artwork and edition  ________________________________________________
+Room / screen        ________________________________________________
+Player location      ________________________________________________
+Display input name   ________________________________________________
+Playback card label  ________________________________________________
+Tested spare label and location  ____________________________________
+
+What the opening crew should see
+First recognisable moving detail  ___________________________________
+Where it appears on the screen    ___________________________________
+Reference photo filename or print location  _________________________
+Intentional black at the opening, if any  ___________________________
+Usual time from power-on to moving detail  __________________________
+Power-up order used for this timing  ________________________________
+
+What production verified
+Date and initials                         ___________________________
+Normal opening, moving detail seen after  ___________________________
+Alternate power-up order and observed time  _________________________
+Opening without venue network             ___________________________
+First and second loop joins               ___________________________
+Spare card, edition and moving detail     ___________________________
+
+If the usual moving detail does not appear, record what the screen says
+or shows before changing the setup. Include how long you waited.
+Screen message, picture or movement  ________________________________
+Artwork / venue technical contact    ________________________________
