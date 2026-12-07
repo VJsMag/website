@@ -794,3 +794,38 @@
   width: 1440
   height: 810
   alt: "A wide view locates a small platform on a giant guitarist’s shoulder. A magnified view shows the standing figure and the platform edge that a wide shot can lose."
+
+"/images/editorial/the-bass-line-beneath-bjorks-feet.jpg":
+  base: /images/story-covers/the-bass-line-beneath-bjorks-feet
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A grain pattern on a small plate is repeated at stage scale beneath a standing figure. The pattern keeps its shape while the figure’s feet establish its new size."
+
+"/images/editorial/the-night-the-olympic-stadium-blinked.jpg":
+  base: /images/story-covers/the-night-the-olympic-stadium-blinked
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Two diagrams of an eye made from separated groups of nine lights. In the open frame the pupil is visible. In the closed frame only the lid remains. An enlarged paddle shows its three-by-three layout."
+
+"/images/editorial/where-bot-and-dolly-put-the-far-corner-of-a-cube.jpg":
+  base: /images/story-covers/where-bot-and-dolly-put-the-far-corner-of-a-cube
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A top view shows two cameras looking at one bead behind a clear sheet. Their sightlines cross the sheet at different points, showing where a drawn corner would go for each camera."
+
+"/images/editorial/a-new-clip-the-same-four-corners.jpg":
+  base: /images/story-covers/a-new-clip-the-same-four-corners
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "Two source frames show a striped diagonal and a circle. Each fills the same tilted four-corner panel in the output drawings beside it."
+
+"/images/editorial/where-one-column-of-light-became-forty-nine.jpg":
+  base: /images/story-covers/where-one-column-of-light-became-forty-nine
+  widths: [480, 960]
+  width: 1440
+  height: 810
+  alt: "A distant column glows above a dark skyline. A plan beside it resolves the source into seven rows of seven lights with space for a visitor to walk between them."
